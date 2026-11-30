@@ -1,0 +1,27 @@
+{
+ "repo": "R0Y00/Xbox2Windows",
+ "realRepo": "R0Y00/Xbox2Windows",
+ "tag": "gpu-check-v0.1.0",
+ "releaseName": "Windows GPU Check v0.1.0 — native wave64 testers wanted",
+ "updated": "2026-11-21T14:57:57Z",
+ "releaseUrl": "https://github.com/R0Y00/Xbox2Windows/releases/tag/gpu-check-v0.1.0",
+ "assets": [
+  {
+   "name": "Xbox2Windows-GpuCheck-win-x64.zip",
+   "url": "https://github.com/R0Y00/Xbox2Windows/releases/download/gpu-check-v0.1.0/Xbox2Windows-GpuCheck-win-x64.zip",
+   "icon": "",
+   "sizeText": "183 KB",
+   "sha256": "cc489a34bb0d3b8af8bb4e3ce0bc9d09cfa100183da204b69784e1ac9fb9c8b9"
+  },
+  {
+   "name": "Xbox2Windows-GpuCheck-win-x64.zip.sha256",
+   "url": "https://github.com/R0Y00/Xbox2Windows/releases/download/gpu-check-v0.1.0/Xbox2Windows-GpuCheck-win-x64.zip.sha256",
+   "icon": "",
+   "sizeText": "101 Bytes",
+   "sha256": "ea8064811e46907842b0e5bf8835c6d8bca83c7959e850a3c52877d54984ea2c"
+  }
+ ],
+ "allTags": [
+  "gpu-check-v0.1.0"
+ ]
+}

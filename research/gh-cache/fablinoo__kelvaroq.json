@@ -1,0 +1,20 @@
+{
+ "repo": "fablinoo/kelvaroq",
+ "realRepo": "stellarr-studio/kelvaroq",
+ "tag": "v0.2.0",
+ "releaseName": "Kelvaroq v0.2.0",
+ "updated": "2026-11-26T03:26:25Z",
+ "releaseUrl": "https://github.com/stellarr-studio/kelvaroq/releases/tag/v0.2.0",
+ "assets": [
+  {
+   "name": "Kelvaroq-0.2.0-windows-x64.zip",
+   "url": "https://github.com/stellarr-studio/kelvaroq/releases/download/v0.2.0/Kelvaroq-0.2.0-windows-x64.zip",
+   "icon": "",
+   "sizeText": "30.4 MB",
+   "sha256": "c2f99a3cdaab06bcf025d0f5a1b0c25143dd8ce7edfd4362edbfd84f9d1d5885"
+  }
+ ],
+ "allTags": [
+  "v0.2.0"
+ ]
+}

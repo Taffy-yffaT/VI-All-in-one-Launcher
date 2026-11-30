@@ -1,0 +1,29 @@
+{
+ "repo": "DesignWithTommy/Neonbridge",
+ "realRepo": "DesignWithTommy/i95-GTA6-PC-Launcher",
+ "tag": "v0.4.14",
+ "releaseName": "i95 0.4.14",
+ "updated": "2026-11-29T03:20:51Z",
+ "releaseUrl": "https://github.com/DesignWithTommy/i95-GTA6-PC-Launcher/releases/tag/v0.4.14",
+ "assets": [
+  {
+   "name": "i95-0.4.14.zip",
+   "url": "https://github.com/DesignWithTommy/i95-GTA6-PC-Launcher/releases/download/v0.4.14/i95-0.4.14.zip",
+   "icon": "",
+   "sizeText": "17.2 MB",
+   "sha256": "a3252abcab5aa0b608a7de64c5342c316b906b37cd48cfaf468724bbd1004f7f"
+  }
+ ],
+ "allTags": [
+  "v0.4.14",
+  "v0.4.13",
+  "v0.4.12",
+  "v0.4.11",
+  "v0.4.10",
+  "v0.4.9",
+  "v0.4.8",
+  "v0.4.7",
+  "v0.4.6",
+  "v0.4.5"
+ ]
+}

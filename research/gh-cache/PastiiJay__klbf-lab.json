@@ -1,0 +1,36 @@
+{
+ "repo": "PastiiJay/klbf-lab",
+ "realRepo": "PastiiJay/klbf-lab",
+ "tag": "v26.11.10",
+ "releaseName": "KLBF Lab v26.11.10 (Pre-release, for testing)",
+ "updated": "2026-11-29T08:15:27Z",
+ "releaseUrl": "https://github.com/PastiiJay/klbf-lab/releases/tag/v26.11.10",
+ "assets": [
+  {
+   "name": "KLBF-Lab-win64.zip",
+   "url": "https://github.com/PastiiJay/klbf-lab/releases/download/v26.11.10/KLBF-Lab-win64.zip",
+   "icon": "",
+   "sizeText": "7.27 MB",
+   "sha256": "76abb89ccd8386290a7bab8a4018af5929052f0914eb1caa3f30d8e58f8c745d"
+  },
+  {
+   "name": "KLBF-Lab.zip",
+   "url": "https://github.com/PastiiJay/klbf-lab/releases/download/v26.11.10/KLBF-Lab.zip",
+   "icon": "",
+   "sizeText": "7.27 MB",
+   "sha256": "f94abed73c9a1ebd346e7d9ce9d620b02cc96fff71b6663f88bb3717e70a9d3c"
+  }
+ ],
+ "allTags": [
+  "v26.11.10",
+  "v26.11.9",
+  "v26.11.8",
+  "v26.11.7",
+  "v26.11.6",
+  "v26.11.5",
+  "v26.11.3",
+  "v26.11.2",
+  "v26.11.1",
+  "v12-stable"
+ ]
+}

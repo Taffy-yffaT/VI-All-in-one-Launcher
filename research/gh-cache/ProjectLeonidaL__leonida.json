@@ -1,0 +1,29 @@
+{
+ "repo": "ProjectLeonidaL/leonida",
+ "realRepo": "ProjectLeonidaL/leonida",
+ "tag": "build-768",
+ "releaseName": "Build 768 (79c6106a)",
+ "updated": "2026-11-29T09:32:44Z",
+ "releaseUrl": "https://github.com/ProjectLeonidaL/leonida/releases/tag/build-768",
+ "assets": [
+  {
+   "name": "leonida-windows-x64.zip",
+   "url": "https://github.com/ProjectLeonidaL/leonida/releases/download/build-768/leonida-windows-x64.zip",
+   "icon": "",
+   "sizeText": "4.64 MB",
+   "sha256": "193689cbbd3f7b1692799040407abd23cadc9639653f02d8e54fb23819ecb710"
+  }
+ ],
+ "allTags": [
+  "build-768",
+  "build-751",
+  "build-744",
+  "build-729",
+  "build-710",
+  "build-694",
+  "build-688",
+  "build-641",
+  "build-635",
+  "build-633"
+ ]
+}

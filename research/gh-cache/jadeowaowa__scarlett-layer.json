@@ -1,0 +1,36 @@
+{
+ "repo": "jadeowaowa/scarlett-layer",
+ "realRepo": "jadeowaowa/scarlett-layer",
+ "tag": "v0.69.0-pre",
+ "releaseName": "v0.69.0-pre",
+ "updated": "2026-11-22T03:06:00Z",
+ "releaseUrl": "https://github.com/jadeowaowa/scarlett-layer/releases/tag/v0.69.0-pre",
+ "assets": [
+  {
+   "name": "scarlett-layer-v0.69.0-pre-win64.zip",
+   "url": "https://github.com/jadeowaowa/scarlett-layer/releases/download/v0.69.0-pre/scarlett-layer-v0.69.0-pre-win64.zip",
+   "icon": "",
+   "sizeText": "2.56 MB",
+   "sha256": "d619a71b3afac53f66f3542a54ada8d06ca79baeddd66ede1f3c9eec5ddd27da"
+  },
+  {
+   "name": "scarlett-layer-v0.69.0-pre-win64.zip.sha256",
+   "url": "https://github.com/jadeowaowa/scarlett-layer/releases/download/v0.69.0-pre/scarlett-layer-v0.69.0-pre-win64.zip.sha256",
+   "icon": "",
+   "sizeText": "104 Bytes",
+   "sha256": "51744304efdcf274b3e91779792a41a41157863f248fef00d25515bbf9946f16"
+  }
+ ],
+ "allTags": [
+  "v0.69.0-pre",
+  "sprint-70-baseline",
+  "sprint-66-baseline",
+  "v1.0.0-scarlett-layer",
+  "sprint-65-baseline",
+  "sprint-64-baseline",
+  "sprint-63-baseline",
+  "sprint-62-baseline",
+  "sprint-61-baseline",
+  "sprint-60-baseline"
+ ]
+}

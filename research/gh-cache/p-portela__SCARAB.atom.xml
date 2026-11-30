@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" xml:lang="en-US">
+  <id>tag:github.com,2008:https://github.com/p-portela/SCARAB/releases</id>
+  <link type="text/html" rel="alternate" href="https://github.com/p-portela/SCARAB/releases"/>
+  <link type="application/atom+xml" rel="self" href="https://github.com/p-portela/SCARAB/releases.atom"/>
+  <title>Release notes from SCARAB</title>
+  <updated>2026-11-28T19:29:07Z</updated>
+  <entry>
+    <id>tag:github.com,2008:Repository/1466572492/v0.5.0</id>
+    <updated>2026-11-28T19:29:07Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/p-portela/SCARAB/releases/tag/v0.5.0"/>
+    <title>v0.5.0 -- every import binds, and the TLS fixup is proven</title>
+    <content type="html">&lt;p&gt;Since v0.4.0:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;chad.dll, xapu.dll and AcpHal.dll exist as named shims. They refuse -- the&lt;br&gt;
+hardware is not on a PC -- but they no longer vanish into anonymous trampolines,&lt;br&gt;
+so &quot;0 stubbed&quot; now means something: all 587 of the title&#39;s imports bind to a&lt;br&gt;
+named module.&lt;/li&gt;
+&lt;li&gt;--deps resolves by explicit path in argument order. AddDllDirectory let the&lt;br&gt;
+vendor&#39;s own d3d12_xs.dll outrank our bridge; G10 caught it the moment it&lt;br&gt;
+started checking which file a name resolved to, not just that it resolved.&lt;/li&gt;
+&lt;li&gt;The launcher records module paths in --list mode, and G10 asserts d3d12_xs&lt;br&gt;
+comes from the bridge and xmem from the memory adapter.&lt;/li&gt;
+&lt;li&gt;TLS slot 0 is covered by a test: slot 0 must point at that thread&#39;s own copy of&lt;br&gt;
+the title&#39;s block, in the entry thread and in a CreateThread thread. It does.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Two items from the previous gap list are closed as &quot;not a gap&quot; on evidence: the&lt;br&gt;
+title references no XAsync* symbol anywhere in its image, and the GDK family&lt;br&gt;
+vtables have no declared slot order in any shipped header -- implementing either&lt;br&gt;
+would have been invention, which is what the previous vtable bug was.&lt;/p&gt;
+&lt;p&gt;Still open: no console shader can be translated to PC (another workstream); the&lt;br&gt;
+present adapter has only been driven by a mocked swapchain; 87 of 93 extension&lt;br&gt;
+slots still refuse, now at the right indices.&lt;/p&gt;</content>
+    <author>
+      <name>p-portela</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/16177039?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/1466572492/v0.4.0</id>
+    <updated>2026-11-28T19:23:22Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/p-portela/SCARAB/releases/tag/v0.4.0"/>
+    <title>v0.4.0 -- the title executes and every import binds</title>
+    <content type="html">&lt;p&gt;Since v0.3.0:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;G10 runs the real console image instead of only listing it. It maps, binds&lt;br&gt;
+587 imports across 68 modules, calls into our GameInput shim, initialises the&lt;br&gt;
+GDK user family and terminates. The fault it dies on is reported, not hidden.&lt;/li&gt;
+&lt;li&gt;The console extension slots sit at their real ABI positions. The wrapper used&lt;br&gt;
+to declare them in its own order -- CreateCommandQueueX at slot 0 where the&lt;br&gt;
+console has slot 4 -- so a title calling an extension method jumped past the&lt;br&gt;
+end of the block. console_slots.json now records all 93 recovered slots and&lt;br&gt;
+tools/gen_console_slots.py generates from it.&lt;/li&gt;
+&lt;li&gt;The console export surface matches the header: D3D12ZeroMemoryX, the&lt;br&gt;
+process-debug-flags getter and the memory-profiling toggle all had the wrong&lt;br&gt;
+ABI, not merely untyped stubs.&lt;/li&gt;
+&lt;li&gt;chad.dll, xapu.dll and AcpHal.dll exist as named shims. They cannot work (the&lt;br&gt;
+hardware is not on a PC) but they no longer vanish into anonymous trampolines.&lt;/li&gt;
+&lt;li&gt;--deps precedence is explicit: the launcher resolves by path in argument&lt;br&gt;
+order, because AddDllDirectory let the vendor&#39;s d3d12_xs.dll shadow our bridge.&lt;/li&gt;
+&lt;li&gt;Memory: the unified-memory band model and residency manager. Shaders: the&lt;br&gt;
+cooked-PSO container parser. Present: the DXGIX surface translated onto DXGI.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Known gaps, unchanged: no console shader can be translated to PC yet, so no draw&lt;br&gt;
+is possible on a real title; the appended-slot order is fixed but 87 of the 93&lt;br&gt;
+slots still refuse; the GDK user/game/system/async families refuse; the TLS&lt;br&gt;
+index-0 handling is still a shortcut.&lt;/p&gt;</content>
+    <author>
+      <name>p-portela</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/16177039?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/1466572492/v0.3.0</id>
+    <updated>2026-11-21T13:25:06Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/p-portela/SCARAB/releases/tag/v0.3.0"/>
+    <title>v0.3.0</title>
+    <content type="html">&lt;p&gt;v0.3.0: shader target pinned to DXIL; DXC emitter proven (gate G6); r…&lt;/p&gt;</content>
+    <author>
+      <name>p-portela</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/16177039?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/1466572492/v0.2.0</id>
+    <updated>2026-11-21T13:18:55Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/p-portela/SCARAB/releases/tag/v0.2.0"/>
+    <title>v0.2.0</title>
+    <content type="html">&lt;p&gt;v0.2.0: renamed SCARAB; Windows-native build; swappable D3D12 backend&lt;/p&gt;</content>
+    <author>
+      <name>p-portela</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/16177039?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/1466572492/v0.1.0</id>
+    <updated>2026-11-21T13:12:56Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/p-portela/SCARAB/releases/tag/v0.1.0"/>
+    <title>v0.1.0</title>
+    <content type="html">&lt;p&gt;v0.1.0: bridge (contract byte-exact) + extension wrapper (integrated …&lt;/p&gt;</content>
+    <author>
+      <name>p-portela</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/16177039?s=60&amp;v=4"/>
+  </entry>
+</feed>

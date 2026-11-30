@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" xml:lang="en-US">
+  <id>tag:github.com,2008:https://github.com/realblastex/flamingo/releases</id>
+  <link type="text/html" rel="alternate" href="https://github.com/realblastex/flamingo/releases"/>
+  <link type="application/atom+xml" rel="self" href="https://github.com/realblastex/flamingo/releases.atom"/>
+  <title>Release notes from flamingo</title>
+  <updated>2026-11-25T09:47:10Z</updated>
+  <entry>
+    <id>tag:github.com,2008:Repository/1471547812/progress-2026-11-25</id>
+    <updated>2026-11-25T09:47:55Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/realblastex/flamingo/releases/tag/progress-2026-11-25"/>
+    <title>Progress 2026-11-25: about 14 fps</title>
+    <content type="html">&lt;p&gt;Progress snapshot, 2026-11-25. RTX 4070, Series S profile (&lt;code&gt;--console series-s&lt;/code&gt;).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;First gameplay scene: &lt;strong&gt;14.1 fps&lt;/strong&gt; in one view and &lt;strong&gt;13.1 fps&lt;/strong&gt; turned toward the room.&lt;/li&gt;
+&lt;li&gt;Opening cutscene: plays through. Much of it is still too dark, because the title&#39;s ray-traced bounce light and shadows do not run yet.&lt;/li&gt;
+&lt;li&gt;Stats overlay (F9) and Discord Rich Presence.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;The gameplay screenshot is from the author&#39;s own copy. The repository holds no game files: see &lt;code&gt;docs/asset-policy.md&lt;/code&gt;.&lt;/p&gt;</content>
+    <author>
+      <name>realblastex</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/54243362?s=60&amp;v=4"/>
+  </entry>
+</feed>

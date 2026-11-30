@@ -1,0 +1,43 @@
+{
+ "repo": "sammwyy/xvalkyrie",
+ "realRepo": "sammwyy/xvalkyrie",
+ "tag": "0.1.0",
+ "releaseName": "XValkyrie v0.1.0",
+ "updated": "2026-11-29T07:00:16Z",
+ "releaseUrl": "https://github.com/sammwyy/xvalkyrie/releases/tag/0.1.0",
+ "assets": [
+  {
+   "name": "XValkyrie-Linux-x86_64-Portable.tar.gz",
+   "url": "https://github.com/sammwyy/xvalkyrie/releases/download/0.1.0/XValkyrie-Linux-x86_64-Portable.tar.gz",
+   "icon": "",
+   "sizeText": "3 MB",
+   "sha256": "6b781f3d216ce4d09f02a8f734df082e2b555bbf59882d6799e29679aef50c8c"
+  },
+  {
+   "name": "XValkyrie-Win-x86_64-Portable.zip",
+   "url": "https://github.com/sammwyy/xvalkyrie/releases/download/0.1.0/XValkyrie-Win-x86_64-Portable.zip",
+   "icon": "",
+   "sizeText": "17.5 MB",
+   "sha256": "ca819a7ae293a23e95059b5323a4cf3c88c2fde2b2c951a192eaf9b9f89864c6"
+  },
+  {
+   "name": "XValkyrie-Win-x86_64.msi",
+   "url": "https://github.com/sammwyy/xvalkyrie/releases/download/0.1.0/XValkyrie-Win-x86_64.msi",
+   "icon": "",
+   "sizeText": "14 MB",
+   "sha256": "3d5c8c5f853a6b406e4c687abc6a6e42b687f2b6eb394e8b53ed4f49c6c852fe"
+  }
+ ],
+ "allTags": [
+  "0.1.0",
+  "0.0.12",
+  "0.0.11",
+  "0.0.10",
+  "0.0.9",
+  "0.0.8",
+  "0.0.6",
+  "0.0.5",
+  "0.0.4",
+  "0.0.3"
+ ]
+}

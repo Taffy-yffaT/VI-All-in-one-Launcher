@@ -1,0 +1,488 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" xml:lang="en-US">
+  <id>tag:github.com,2008:https://github.com/ZigZagBoi1/ScarlettPort/releases</id>
+  <link type="text/html" rel="alternate" href="https://github.com/ZigZagBoi1/ScarlettPort/releases"/>
+  <link type="application/atom+xml" rel="self" href="https://github.com/ZigZagBoi1/ScarlettPort/releases.atom"/>
+  <title>Release notes from ScarlettPort</title>
+  <updated>2026-11-29T00:20:53Z</updated>
+  <entry>
+    <id>tag:github.com,2008:Repository/1469938415/v0.5.8</id>
+    <updated>2026-11-29T00:28:37Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/ZigZagBoi1/ScarlettPort/releases/tag/v0.5.8"/>
+    <title>ScarlettPort v0.5.8</title>
+    <content type="html">&lt;p&gt;&lt;strong&gt;New in 0.5.8&lt;/strong&gt; (fixes merged after 0.5.7, thanks to Dune, FictionHub, ifBars, FreddyxS and TalonEye):&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Shorter frames:&lt;/strong&gt; landed lists are reset on a helper thread beside the relay, 15 to 22 percent shorter frames in two A/B runs. &lt;code&gt;SCARLETT_LAND_ASIDE=0&lt;/code&gt; turns it off (&lt;a href=&quot;https://github.com/ZigZagBoi1/ScarlettPort/pull/587&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/ZigZagBoi1/ScarlettPort/pull/587/hovercard&quot;&gt;#587&lt;/a&gt;).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Fewer first-run stutters:&lt;/strong&gt; Prepare builds the pipelines a run is most likely to need first, seeded from the game&#39;s own pipeline cache, so the first Prepare takes longer (about 20 minutes). The launcher then builds the rest while it is idle on AC power; Play, battery or the Settings toggle stops it, and Pause now pauses every process (&lt;a href=&quot;https://github.com/ZigZagBoi1/ScarlettPort/pull/641&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/ZigZagBoi1/ScarlettPort/pull/641/hovercard&quot;&gt;#641&lt;/a&gt;, &lt;a href=&quot;https://github.com/ZigZagBoi1/ScarlettPort/pull/643&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/ZigZagBoi1/ScarlettPort/pull/643/hovercard&quot;&gt;#643&lt;/a&gt;, &lt;a href=&quot;https://github.com/ZigZagBoi1/ScarlettPort/pull/623&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/ZigZagBoi1/ScarlettPort/pull/623/hovercard&quot;&gt;#623&lt;/a&gt;-&lt;a href=&quot;https://github.com/ZigZagBoi1/ScarlettPort/pull/626&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/ZigZagBoi1/ScarlettPort/pull/626/hovercard&quot;&gt;#626&lt;/a&gt;, &lt;a href=&quot;https://github.com/ZigZagBoi1/ScarlettPort/pull/664&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/ZigZagBoi1/ScarlettPort/pull/664/hovercard&quot;&gt;#664&lt;/a&gt;).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Crash and stability fixes:&lt;/strong&gt; the right graphics card on PCs with two, while laptops keep the dedicated one (&lt;a href=&quot;https://github.com/ZigZagBoi1/ScarlettPort/pull/596&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/ZigZagBoi1/ScarlettPort/pull/596/hovercard&quot;&gt;#596&lt;/a&gt;); one retry when D3D12 runs out of memory (&lt;a href=&quot;https://github.com/ZigZagBoi1/ScarlettPort/pull/612&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/ZigZagBoi1/ScarlettPort/pull/612/hovercard&quot;&gt;#612&lt;/a&gt;); a pipeline asked for by two threads is made once (&lt;a href=&quot;https://github.com/ZigZagBoi1/ScarlettPort/pull/607&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/ZigZagBoi1/ScarlettPort/pull/607/hovercard&quot;&gt;#607&lt;/a&gt;); a stuck shader warm-up stops after 120 s (&lt;a href=&quot;https://github.com/ZigZagBoi1/ScarlettPort/pull/600&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/ZigZagBoi1/ScarlettPort/pull/600/hovercard&quot;&gt;#600&lt;/a&gt;); a damaged scarlett.toml is set aside (&lt;a href=&quot;https://github.com/ZigZagBoi1/ScarlettPort/pull/606&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/ZigZagBoi1/ScarlettPort/pull/606/hovercard&quot;&gt;#606&lt;/a&gt;); a 32-bit DLL beside the game is passed over (&lt;a href=&quot;https://github.com/ZigZagBoi1/ScarlettPort/pull/601&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/ZigZagBoi1/ScarlettPort/pull/601/hovercard&quot;&gt;#601&lt;/a&gt;); clearer out-of-memory messages (&lt;a href=&quot;https://github.com/ZigZagBoi1/ScarlettPort/pull/605&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/ZigZagBoi1/ScarlettPort/pull/605/hovercard&quot;&gt;#605&lt;/a&gt;); run logs capped at 10 MB (&lt;a href=&quot;https://github.com/ZigZagBoi1/ScarlettPort/pull/611&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/ZigZagBoi1/ScarlettPort/pull/611/hovercard&quot;&gt;#611&lt;/a&gt;).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Rendering:&lt;/strong&gt; pixel shaders keep the console&#39;s early depth test (&lt;a href=&quot;https://github.com/ZigZagBoi1/ScarlettPort/pull/662&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/ZigZagBoi1/ScarlettPort/pull/662/hovercard&quot;&gt;#662&lt;/a&gt;), constant buffer views off 256 bytes (&lt;a href=&quot;https://github.com/ZigZagBoi1/ScarlettPort/pull/621&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/ZigZagBoi1/ScarlettPort/pull/621/hovercard&quot;&gt;#621&lt;/a&gt;), command queue suspend and resume (&lt;a href=&quot;https://github.com/ZigZagBoi1/ScarlettPort/pull/620&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/ZigZagBoi1/ScarlettPort/pull/620/hovercard&quot;&gt;#620&lt;/a&gt;), hull, domain and geometry shaders in the warm-up (&lt;a href=&quot;https://github.com/ZigZagBoi1/ScarlettPort/pull/613&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/ZigZagBoi1/ScarlettPort/pull/613/hovercard&quot;&gt;#613&lt;/a&gt;).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Mods folder&lt;/strong&gt; (off by default): files in a mods folder replace game files when they are read, never written into the game folder (&lt;a href=&quot;https://github.com/ZigZagBoi1/ScarlettPort/pull/629&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/ZigZagBoi1/ScarlettPort/pull/629/hovercard&quot;&gt;#629&lt;/a&gt;).&lt;/li&gt;
+&lt;li&gt;Launcher: solid scrollbars in Settings (&lt;a href=&quot;https://github.com/ZigZagBoi1/ScarlettPort/pull/591&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/ZigZagBoi1/ScarlettPort/pull/591/hovercard&quot;&gt;#591&lt;/a&gt;); the hardware report form keeps launcher details (&lt;a href=&quot;https://github.com/ZigZagBoi1/ScarlettPort/pull/599&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/ZigZagBoi1/ScarlettPort/pull/599/hovercard&quot;&gt;#599&lt;/a&gt;).&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;One ZIP: &lt;code&gt;ScarlettPort.exe&lt;/code&gt; (the launcher) and a &lt;code&gt;runtime\&lt;/code&gt; folder beside it holding &lt;code&gt;ScarlettPort-Runtime.exe&lt;/code&gt; (the World engine: the ScarlettPort runtime, GPL-3.0; lineage in UPSTREAM.md) and the Microsoft D3D12 Agility SDK DLLs. Extract the whole ZIP and keep the two side by side. Nothing is unpacked or installed at run time; an update downloads only when you click it (Settings, Options), is checked against SHA256SUMS.txt and is used from the next start. You need your own dump of your own legally obtained copy; no game files are included.&lt;/p&gt;
+&lt;p&gt;Built from &lt;code&gt;171282c3dc9719f9af6669ae641d36c70d0e10e0&lt;/code&gt; by the &lt;a href=&quot;https://github.com/ZigZagBoi1/ScarlettPort/actions/workflows/release.yml&quot;&gt;Release workflow&lt;/a&gt;.&lt;/p&gt;
+&lt;h3&gt;New in this release&lt;/h3&gt;
+&lt;p&gt;What changed is listed under this version&#39;s &quot;New in&quot; section of the README.&lt;/p&gt;
+&lt;h3&gt;Shader build&lt;/h3&gt;
+&lt;p&gt;The first run finds your game folder, then prepares the shader cache on all cores (phase, time left, Pause/Resume, or play now with live compiling). It is keyed on the engine&#39;s shader-translator fingerprint and your graphics driver, so an update that does not change the translator needs no preparation, and one that does only translates what is new. See the README FAQ if a build looks stuck.&lt;/p&gt;
+&lt;h3&gt;Verify the download&lt;/h3&gt;
+&lt;p&gt;These files are &lt;strong&gt;not code-signed&lt;/strong&gt;, so Windows SmartScreen may warn on first run (&quot;More info&quot;, then &quot;Run anyway&quot;). Compare the SHA-256 before running:&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;File&lt;/th&gt;
+&lt;th&gt;SHA-256&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;code&gt;ScarlettPort-v0.5.8-win64.zip&lt;/code&gt;&lt;/td&gt;
+&lt;td&gt;&lt;code&gt;e02e9e6d97eccf6409f9b200d0d8e24d5c768100a26936d82fc3ed6e8075de9a&lt;/code&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;code&gt;ScarlettPort.exe&lt;/code&gt;&lt;/td&gt;
+&lt;td&gt;&lt;code&gt;7713fde4cebb463083a0429276d4a47149eada15b9ec85745408f94dc00385cb&lt;/code&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;code&gt;runtime/ScarlettPort-Runtime.exe&lt;/code&gt;&lt;/td&gt;
+&lt;td&gt;&lt;code&gt;6f4311b342e8f2e0e146f1dc1c19207d4be9f71b57e7cd00e7667dd695bc041d&lt;/code&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;&lt;code&gt;SHA256SUMS.txt&lt;/code&gt; lists every file. In PowerShell: &lt;code&gt;Get-FileHash .\ScarlettPort-v0.5.8-win64.zip -Algorithm SHA256&lt;/code&gt;.&lt;/p&gt;
+&lt;h3&gt;Proof it was built from this source&lt;/h3&gt;
+&lt;p&gt;Each file in this release has a signed build attestation from GitHub Actions, tying it to commit &lt;code&gt;171282c3dc9719f9af6669ae641d36c70d0e10e0&lt;/code&gt; of this repository. With the GitHub CLI: &lt;code&gt;gh attestation verify ScarlettPort.exe --repo ZigZagBoi1/ScarlettPort&lt;/code&gt;.&lt;/p&gt;
+&lt;h3&gt;If your antivirus flags it&lt;/h3&gt;
+&lt;p&gt;Check the hashes above on VirusTotal: &lt;a href=&quot;https://www.virustotal.com/gui/file/7713fde4cebb463083a0429276d4a47149eada15b9ec85745408f94dc00385cb&quot; rel=&quot;nofollow&quot;&gt;launcher&lt;/a&gt;, &lt;a href=&quot;https://www.virustotal.com/gui/file/6f4311b342e8f2e0e146f1dc1c19207d4be9f71b57e7cd00e7667dd695bc041d&quot; rel=&quot;nofollow&quot;&gt;runtime&lt;/a&gt;. Only download from this Releases page; copies posted elsewhere may be changed. New unsigned builds can be flagged by heuristics because the runtime loads and rewrites game code in memory, which is what an emulator does. Please report it as a false positive to Microsoft at &lt;a href=&quot;https://www.microsoft.com/en-us/wdsi/filesubmission&quot; rel=&quot;nofollow&quot;&gt;https://www.microsoft.com/en-us/wdsi/filesubmission&lt;/a&gt; (choose &quot;Incorrectly detected as malware/malicious&quot;), and open an issue with the detection name and the file path so we can track it.&lt;/p&gt;</content>
+    <author>
+      <name>github-actions[bot]</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/1469938415/v0.5.7</id>
+    <updated>2026-11-28T05:53:52Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/ZigZagBoi1/ScarlettPort/releases/tag/v0.5.7"/>
+    <title>ScarlettPort v0.5.7</title>
+    <content type="html">&lt;p&gt;One ZIP: &lt;code&gt;ScarlettPort.exe&lt;/code&gt; (the launcher) and a &lt;code&gt;runtime\&lt;/code&gt; folder beside it holding &lt;code&gt;ScarlettPort-Runtime.exe&lt;/code&gt; (the World engine: the ScarlettPort runtime, GPL-3.0; lineage in UPSTREAM.md) and the Microsoft D3D12 Agility SDK DLLs. Extract the whole ZIP and keep the two side by side. Nothing is unpacked or installed at run time; an update downloads only when you click it (Settings, Options), is checked against SHA256SUMS.txt and is used from the next start. You need your own dump of your own legally obtained copy; no game files are included.&lt;/p&gt;
+&lt;p&gt;Built from &lt;code&gt;e47f23f49390fcf9741cd5af88ced88880c62659&lt;/code&gt; by the &lt;a href=&quot;https://github.com/ZigZagBoi1/ScarlettPort/actions/workflows/release.yml&quot;&gt;Release workflow&lt;/a&gt;.&lt;/p&gt;
+&lt;h3&gt;New in this release&lt;/h3&gt;
+&lt;p&gt;What changed is listed under this version&#39;s &quot;New in&quot; section of the README.&lt;/p&gt;
+&lt;h3&gt;Shader build&lt;/h3&gt;
+&lt;p&gt;The first run finds your game folder, then prepares the shader cache on all cores (phase, time left, Pause/Resume, or play now with live compiling). It is keyed on the engine&#39;s shader-translator fingerprint and your graphics driver, so an update that does not change the translator needs no preparation, and one that does only translates what is new. See the README FAQ if a build looks stuck.&lt;/p&gt;
+&lt;h3&gt;Verify the download&lt;/h3&gt;
+&lt;p&gt;These files are &lt;strong&gt;not code-signed&lt;/strong&gt;, so Windows SmartScreen may warn on first run (&quot;More info&quot;, then &quot;Run anyway&quot;). Compare the SHA-256 before running:&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;File&lt;/th&gt;
+&lt;th&gt;SHA-256&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;code&gt;ScarlettPort-v0.5.7-win64.zip&lt;/code&gt;&lt;/td&gt;
+&lt;td&gt;&lt;code&gt;fa58156a1034a12237d011f38d0307e3ffefc171aa90bdb48a550edbe0e8dcb3&lt;/code&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;code&gt;ScarlettPort.exe&lt;/code&gt;&lt;/td&gt;
+&lt;td&gt;&lt;code&gt;e279deeac084e1d1c989788f96b4b435b9ddbd9f51612334a5b72417d67ad4b9&lt;/code&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;code&gt;runtime/ScarlettPort-Runtime.exe&lt;/code&gt;&lt;/td&gt;
+&lt;td&gt;&lt;code&gt;73c33bbf29efd6bb4761ce7c13a07849010a05e79da8ee97400a4768c0cc5e36&lt;/code&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;&lt;code&gt;SHA256SUMS.txt&lt;/code&gt; lists every file. In PowerShell: &lt;code&gt;Get-FileHash .\ScarlettPort-v0.5.7-win64.zip -Algorithm SHA256&lt;/code&gt;.&lt;/p&gt;
+&lt;h3&gt;Proof it was built from this source&lt;/h3&gt;
+&lt;p&gt;Each file in this release has a signed build attestation from GitHub Actions, tying it to commit &lt;code&gt;e47f23f49390fcf9741cd5af88ced88880c62659&lt;/code&gt; of this repository. With the GitHub CLI: &lt;code&gt;gh attestation verify ScarlettPort.exe --repo ZigZagBoi1/ScarlettPort&lt;/code&gt;.&lt;/p&gt;
+&lt;h3&gt;If your antivirus flags it&lt;/h3&gt;
+&lt;p&gt;Check the hashes above on VirusTotal: &lt;a href=&quot;https://www.virustotal.com/gui/file/e279deeac084e1d1c989788f96b4b435b9ddbd9f51612334a5b72417d67ad4b9&quot; rel=&quot;nofollow&quot;&gt;launcher&lt;/a&gt;, &lt;a href=&quot;https://www.virustotal.com/gui/file/73c33bbf29efd6bb4761ce7c13a07849010a05e79da8ee97400a4768c0cc5e36&quot; rel=&quot;nofollow&quot;&gt;runtime&lt;/a&gt;. Only download from this Releases page; copies posted elsewhere may be changed. New unsigned builds can be flagged by heuristics because the runtime loads and rewrites game code in memory, which is what an emulator does. Please report it as a false positive to Microsoft at &lt;a href=&quot;https://www.microsoft.com/en-us/wdsi/filesubmission&quot; rel=&quot;nofollow&quot;&gt;https://www.microsoft.com/en-us/wdsi/filesubmission&lt;/a&gt; (choose &quot;Incorrectly detected as malware/malicious&quot;), and open an issue with the detection name and the file path so we can track it.&lt;/p&gt;</content>
+    <author>
+      <name>github-actions[bot]</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/1469938415/v0.5.6</id>
+    <updated>2026-11-28T00:26:59Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/ZigZagBoi1/ScarlettPort/releases/tag/v0.5.6"/>
+    <title>ScarlettPort v0.5.6</title>
+    <content type="html">&lt;p&gt;&lt;strong&gt;New in 0.5.6&lt;/strong&gt; (fixes merged after 0.5.5):&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;About 60% more fps:&lt;/strong&gt; the game spends a big part of every frame preparing geometry for ray tracing, which is off. That work is now skipped. On an RTX 3060, three in-session tests went from 7.4-8.1 fps to 12.2-13.6 fps with the same picture. &lt;code&gt;SCARLETT_BVH_INPUT_SKIP=0&lt;/code&gt; turns it off (&lt;a href=&quot;https://github.com/ZigZagBoi1/ScarlettPort/pull/399&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/ZigZagBoi1/ScarlettPort/pull/399/hovercard&quot;&gt;#399&lt;/a&gt;).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;13th and 14th gen Intel:&lt;/strong&gt; an AMD-only instruction the game uses was handled through a slow fault on Intel CPUs. It now runs about 570 times faster, which should fix the startup stop on those CPUs (&lt;a href=&quot;https://github.com/ZigZagBoi1/ScarlettPort/pull/377&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/ZigZagBoi1/ScarlettPort/pull/377/hovercard&quot;&gt;#377&lt;/a&gt;, &lt;a href=&quot;https://github.com/ZigZagBoi1/ScarlettPort/issues/350&quot; data-hovercard-type=&quot;issue&quot; data-hovercard-url=&quot;/ZigZagBoi1/ScarlettPort/issues/350/hovercard&quot;&gt;#350&lt;/a&gt;).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Fewer stutters on later starts:&lt;/strong&gt; the pipeline library is now saved while the game runs, not only on a clean exit, so pipelines are kept even when the game is stopped or crashes (&lt;a href=&quot;https://github.com/ZigZagBoi1/ScarlettPort/pull/367&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/ZigZagBoi1/ScarlettPort/pull/367/hovercard&quot;&gt;#367&lt;/a&gt;).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Borderless and fullscreen&lt;/strong&gt; from the launcher&#39;s Display page now work with the ScarlettPort runtime; F11 still switches back (from Lyuu17, &lt;a href=&quot;https://github.com/ZigZagBoi1/ScarlettPort/pull/386&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/ZigZagBoi1/ScarlettPort/pull/386/hovercard&quot;&gt;#386&lt;/a&gt;, &lt;a href=&quot;https://github.com/ZigZagBoi1/ScarlettPort/pull/387&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/ZigZagBoi1/ScarlettPort/pull/387/hovercard&quot;&gt;#387&lt;/a&gt;). The pointer is hidden during mouse look (&lt;a href=&quot;https://github.com/ZigZagBoi1/ScarlettPort/pull/385&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/ZigZagBoi1/ScarlettPort/pull/385/hovercard&quot;&gt;#385&lt;/a&gt;).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Crash and setup fixes:&lt;/strong&gt; FSR divide-by-zero on the loading screen, a loader bug behind &quot;malformed image&quot; errors, a cache folder that doesn&#39;t exist yet, a cache on a network drive, a missing game file shown plainly (&lt;a href=&quot;https://github.com/ZigZagBoi1/ScarlettPort/pull/358&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/ZigZagBoi1/ScarlettPort/pull/358/hovercard&quot;&gt;#358&lt;/a&gt;), and the launcher stops with a clear message when the D3D12 files are missing (&lt;a href=&quot;https://github.com/ZigZagBoi1/ScarlettPort/pull/395&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/ZigZagBoi1/ScarlettPort/pull/395/hovercard&quot;&gt;#395&lt;/a&gt;).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Proof of origin:&lt;/strong&gt; every file now has a signed GitHub build attestation, and the README explains antivirus warnings (&lt;a href=&quot;https://github.com/ZigZagBoi1/ScarlettPort/pull/416&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/ZigZagBoi1/ScarlettPort/pull/416/hovercard&quot;&gt;#416&lt;/a&gt;).&lt;/li&gt;
+&lt;li&gt;Pipelines keyed by only the blend state D3D12 reads (from Dune), and GPU test fixes (&lt;a href=&quot;https://github.com/ZigZagBoi1/ScarlettPort/pull/425&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/ZigZagBoi1/ScarlettPort/pull/425/hovercard&quot;&gt;#425&lt;/a&gt;).&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;One ZIP: &lt;code&gt;ScarlettPort.exe&lt;/code&gt; (the launcher) and a &lt;code&gt;runtime\&lt;/code&gt; folder beside it holding &lt;code&gt;ScarlettPort-Runtime.exe&lt;/code&gt; (the World engine: the ScarlettPort runtime, GPL-3.0; lineage in UPSTREAM.md) and the Microsoft D3D12 Agility SDK DLLs. Extract the whole ZIP and keep the two side by side. Nothing is unpacked or installed at run time; an update downloads only when you click it (Settings, Options), is checked against SHA256SUMS.txt and is used from the next start. You need your own dump of your own legally obtained copy; no game files are included.&lt;/p&gt;
+&lt;p&gt;Built from &lt;code&gt;3416f2fb1cd9c75f60eb10d717daad87da3ec87d&lt;/code&gt; by the &lt;a href=&quot;https://github.com/ZigZagBoi1/ScarlettPort/actions/workflows/release.yml&quot;&gt;Release workflow&lt;/a&gt;.&lt;/p&gt;
+&lt;h3&gt;New in this release&lt;/h3&gt;
+&lt;p&gt;What changed is listed under this version&#39;s &quot;New in&quot; section of the README.&lt;/p&gt;
+&lt;h3&gt;Shader build&lt;/h3&gt;
+&lt;p&gt;The first run finds your game folder, then prepares the shader cache on all cores (phase, time left, Pause/Resume, or play now with live compiling). It is keyed on the engine&#39;s shader-translator fingerprint and your graphics driver, so an update that does not change the translator needs no preparation, and one that does only translates what is new. See the README FAQ if a build looks stuck.&lt;/p&gt;
+&lt;h3&gt;Verify the download&lt;/h3&gt;
+&lt;p&gt;These files are &lt;strong&gt;not code-signed&lt;/strong&gt;, so Windows SmartScreen may warn on first run (&quot;More info&quot;, then &quot;Run anyway&quot;). Compare the SHA-256 before running:&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;File&lt;/th&gt;
+&lt;th&gt;SHA-256&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;code&gt;ScarlettPort-v0.5.6-win64.zip&lt;/code&gt;&lt;/td&gt;
+&lt;td&gt;&lt;code&gt;2bcd9fde4e9d884d360f0837522cf8f4582d478f5f3a1a35182209296cd986b5&lt;/code&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;code&gt;ScarlettPort.exe&lt;/code&gt;&lt;/td&gt;
+&lt;td&gt;&lt;code&gt;a8035947819d3367efdd6b71e4a599164881371b19ba0d140f26b8c2b7418eb1&lt;/code&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;code&gt;runtime/ScarlettPort-Runtime.exe&lt;/code&gt;&lt;/td&gt;
+&lt;td&gt;&lt;code&gt;147d7d175ef44af9af73b7a9dad902aecc34f59b68a4361728be4f21d3ab44c7&lt;/code&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;&lt;code&gt;SHA256SUMS.txt&lt;/code&gt; lists every file. In PowerShell: &lt;code&gt;Get-FileHash .\ScarlettPort-v0.5.6-win64.zip -Algorithm SHA256&lt;/code&gt;.&lt;/p&gt;
+&lt;h3&gt;Proof it was built from this source&lt;/h3&gt;
+&lt;p&gt;Each file in this release has a signed build attestation from GitHub Actions, tying it to commit &lt;code&gt;3416f2fb1cd9c75f60eb10d717daad87da3ec87d&lt;/code&gt; of this repository. With the GitHub CLI: &lt;code&gt;gh attestation verify ScarlettPort.exe --repo ZigZagBoi1/ScarlettPort&lt;/code&gt;.&lt;/p&gt;
+&lt;h3&gt;If your antivirus flags it&lt;/h3&gt;
+&lt;p&gt;Check the hashes above on VirusTotal: &lt;a href=&quot;https://www.virustotal.com/gui/file/a8035947819d3367efdd6b71e4a599164881371b19ba0d140f26b8c2b7418eb1&quot; rel=&quot;nofollow&quot;&gt;launcher&lt;/a&gt;, &lt;a href=&quot;https://www.virustotal.com/gui/file/147d7d175ef44af9af73b7a9dad902aecc34f59b68a4361728be4f21d3ab44c7&quot; rel=&quot;nofollow&quot;&gt;runtime&lt;/a&gt;. Only download from this Releases page; copies posted elsewhere may be changed. New unsigned builds can be flagged by heuristics because the runtime loads and rewrites game code in memory, which is what an emulator does. Please report it as a false positive to Microsoft at &lt;a href=&quot;https://www.microsoft.com/en-us/wdsi/filesubmission&quot; rel=&quot;nofollow&quot;&gt;https://www.microsoft.com/en-us/wdsi/filesubmission&lt;/a&gt; (choose &quot;Incorrectly detected as malware/malicious&quot;), and open an issue with the detection name and the file path so we can track it.&lt;/p&gt;</content>
+    <author>
+      <name>github-actions[bot]</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/1469938415/v0.5.5</id>
+    <updated>2026-11-27T19:14:13Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/ZigZagBoi1/ScarlettPort/releases/tag/v0.5.5"/>
+    <title>ScarlettPort v0.5.5</title>
+    <content type="html">&lt;p&gt;&lt;strong&gt;New in 0.5.5&lt;/strong&gt; (fixes merged after 0.5.4; built and unit-tested):&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Laptops with integrated and dedicated graphics: the engine now runs on the high-performance GPU and logs its name, instead of the default adapter, which is the integrated one (&lt;a href=&quot;https://github.com/ZigZagBoi1/ScarlettPort/pull/292&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/ZigZagBoi1/ScarlettPort/pull/292/hovercard&quot;&gt;#292&lt;/a&gt;, &lt;a href=&quot;https://github.com/ZigZagBoi1/ScarlettPort/issues/274&quot; data-hovercard-type=&quot;issue&quot; data-hovercard-url=&quot;/ZigZagBoi1/ScarlettPort/issues/274/hovercard&quot;&gt;#274&lt;/a&gt;).&lt;/li&gt;
+&lt;li&gt;The launcher finds FSR from the game&#39;s own AMD upscaler DLL in the game folder (&lt;a href=&quot;https://github.com/ZigZagBoi1/ScarlettPort/pull/164&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/ZigZagBoi1/ScarlettPort/pull/164/hovercard&quot;&gt;#164&lt;/a&gt;, &lt;a href=&quot;https://github.com/ZigZagBoi1/ScarlettPort/issues/160&quot; data-hovercard-type=&quot;issue&quot; data-hovercard-url=&quot;/ZigZagBoi1/ScarlettPort/issues/160/hovercard&quot;&gt;#160&lt;/a&gt;).&lt;/li&gt;
+&lt;li&gt;Ported from trustno1-coder/VIctory-NVIDIA with credit: console shader lanes spread over several host waves take their threads from a group counter (&lt;code&gt;SCARLETT_THREAD_TICKET=0&lt;/code&gt; restores the old numbering), the violet patches on lit paper are gone, dynamic descriptor slots go back only to their own heap; opt-in &lt;code&gt;SCARLETT_HELPER_PRIORITY&lt;/code&gt;, &lt;code&gt;SCARLETT_RAW_VIEW_CLAMP&lt;/code&gt; and &lt;code&gt;SCARLETT_SKIP_BINK&lt;/code&gt; (&lt;a href=&quot;https://github.com/ZigZagBoi1/ScarlettPort/pull/304&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/ZigZagBoi1/ScarlettPort/pull/304/hovercard&quot;&gt;#304&lt;/a&gt;).&lt;/li&gt;
+&lt;li&gt;Without ray tracing, the translucent back-light is cleared after the final gather (&lt;code&gt;SCARLETT_TRANSLUCENT_BACKLIGHT=1&lt;/code&gt; keeps the old look) (&lt;a href=&quot;https://github.com/ZigZagBoi1/ScarlettPort/pull/222&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/ZigZagBoi1/ScarlettPort/pull/222/hovercard&quot;&gt;#222&lt;/a&gt;).&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;scarlett pipeline-cache&lt;/code&gt; reads the game&#39;s own precompiled pipeline cache from your files and can seed and fill the pipeline library ahead of a first run (&lt;code&gt;--seed&lt;/code&gt;, &lt;code&gt;--fill&lt;/code&gt;; a command for now, not yet part of Prepare) (&lt;a href=&quot;https://github.com/ZigZagBoi1/ScarlettPort/pull/223&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/ZigZagBoi1/ScarlettPort/pull/223/hovercard&quot;&gt;#223&lt;/a&gt;, &lt;a href=&quot;https://github.com/ZigZagBoi1/ScarlettPort/pull/249&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/ZigZagBoi1/ScarlettPort/pull/249/hovercard&quot;&gt;#249&lt;/a&gt;-&lt;a href=&quot;https://github.com/ZigZagBoi1/ScarlettPort/pull/254&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/ZigZagBoi1/ScarlettPort/pull/254/hovercard&quot;&gt;#254&lt;/a&gt;).&lt;/li&gt;
+&lt;li&gt;Shader warm-up stops scanning at its deadline (&lt;a href=&quot;https://github.com/ZigZagBoi1/ScarlettPort/pull/200&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/ZigZagBoi1/ScarlettPort/pull/200/hovercard&quot;&gt;#200&lt;/a&gt;).&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;One ZIP: &lt;code&gt;ScarlettPort.exe&lt;/code&gt; (the launcher) and a &lt;code&gt;runtime\&lt;/code&gt; folder beside it holding &lt;code&gt;ScarlettPort-Runtime.exe&lt;/code&gt; (the World engine: the ScarlettPort runtime, GPL-3.0; lineage in UPSTREAM.md) and the Microsoft D3D12 Agility SDK DLLs. Extract the whole ZIP and keep the two side by side. Nothing is unpacked or installed at run time; an update downloads only when you click it (Settings, Options), is checked against SHA256SUMS.txt and is used from the next start. You need your own dump of your own legally obtained copy; no game files are included.&lt;/p&gt;
+&lt;p&gt;Built from &lt;code&gt;d519b960e0df25df26792ad5768b51faa704ffe7&lt;/code&gt; by the &lt;a href=&quot;https://github.com/ZigZagBoi1/ScarlettPort/actions/workflows/release.yml&quot;&gt;Release workflow&lt;/a&gt;.&lt;/p&gt;
+&lt;h3&gt;New in this release&lt;/h3&gt;
+&lt;p&gt;What changed is listed under this version&#39;s &quot;New in&quot; section of the README.&lt;/p&gt;
+&lt;h3&gt;Shader build&lt;/h3&gt;
+&lt;p&gt;The first run finds your game folder, then prepares the shader cache on all cores (phase, time left, Pause/Resume, or play now with live compiling). It is keyed on the engine&#39;s shader-translator fingerprint and your graphics driver, so an update that does not change the translator needs no preparation, and one that does only translates what is new. See the README FAQ if a build looks stuck.&lt;/p&gt;
+&lt;h3&gt;Verify the download&lt;/h3&gt;
+&lt;p&gt;These files are &lt;strong&gt;not code-signed&lt;/strong&gt;, so Windows SmartScreen may warn on first run (&quot;More info&quot;, then &quot;Run anyway&quot;). Compare the SHA-256 before running:&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;File&lt;/th&gt;
+&lt;th&gt;SHA-256&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;code&gt;ScarlettPort-v0.5.5-win64.zip&lt;/code&gt;&lt;/td&gt;
+&lt;td&gt;&lt;code&gt;f591b4e952ec25036ae13e7fbdaf98fa7197d20d3bb84e70fb2a2f5936f30a74&lt;/code&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;code&gt;ScarlettPort.exe&lt;/code&gt;&lt;/td&gt;
+&lt;td&gt;&lt;code&gt;3f3520d1891b294d2a59786d05741ea16e1fd660f93304a74a3043872c931ffc&lt;/code&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;code&gt;runtime/ScarlettPort-Runtime.exe&lt;/code&gt;&lt;/td&gt;
+&lt;td&gt;&lt;code&gt;9714f2ebcbbfefcae9ab823e47cd01e58bed9a4e94ffa3389feb4f42fa0b0791&lt;/code&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;&lt;code&gt;SHA256SUMS.txt&lt;/code&gt; lists every file. In PowerShell: &lt;code&gt;Get-FileHash .\ScarlettPort-v0.5.5-win64.zip -Algorithm SHA256&lt;/code&gt;.&lt;/p&gt;
+&lt;h3&gt;If your antivirus flags it&lt;/h3&gt;
+&lt;p&gt;A new unsigned build can be flagged by heuristics. Please report it as a false positive to Microsoft at &lt;a href=&quot;https://www.microsoft.com/en-us/wdsi/filesubmission&quot; rel=&quot;nofollow&quot;&gt;https://www.microsoft.com/en-us/wdsi/filesubmission&lt;/a&gt; (choose &quot;Incorrectly detected as malware/malicious&quot;), and open an issue with the detection name so we can track it.&lt;/p&gt;</content>
+    <author>
+      <name>github-actions[bot]</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/1469938415/v0.5.4</id>
+    <updated>2026-11-27T14:23:55Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/ZigZagBoi1/ScarlettPort/releases/tag/v0.5.4"/>
+    <title>ScarlettPort v0.5.4</title>
+    <content type="html">&lt;p&gt;&lt;strong&gt;New in 0.5.4&lt;/strong&gt; (fixes merged after 0.5.3; built and unit-tested):&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Black skin on AMD: a pipeline listed as bad after one crash while warming is built again on its own at every Prepare and taken off the list when it builds, so no pipeline stays skipped for good (&lt;a href=&quot;https://github.com/ZigZagBoi1/ScarlettPort/pull/146&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/ZigZagBoi1/ScarlettPort/pull/146/hovercard&quot;&gt;#146&lt;/a&gt;, &lt;a href=&quot;https://github.com/ZigZagBoi1/ScarlettPort/issues/92&quot; data-hovercard-type=&quot;issue&quot; data-hovercard-url=&quot;/ZigZagBoi1/ScarlettPort/issues/92/hovercard&quot;&gt;#92&lt;/a&gt;).&lt;/li&gt;
+&lt;li&gt;The launcher minimizes while the game runs and comes back when it closes or crashes, then offers to send a crash report (a prefilled GitHub issue you check before submitting) (&lt;a href=&quot;https://github.com/ZigZagBoi1/ScarlettPort/pull/141&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/ZigZagBoi1/ScarlettPort/pull/141/hovercard&quot;&gt;#141&lt;/a&gt;).&lt;/li&gt;
+&lt;li&gt;The launcher&#39;s main tab no longer says shaders are ready when the cache isn&#39;t prepared for the current driver and preset (&lt;a href=&quot;https://github.com/ZigZagBoi1/ScarlettPort/pull/141&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/ZigZagBoi1/ScarlettPort/pull/141/hovercard&quot;&gt;#141&lt;/a&gt;, &lt;a href=&quot;https://github.com/ZigZagBoi1/ScarlettPort/issues/135&quot; data-hovercard-type=&quot;issue&quot; data-hovercard-url=&quot;/ZigZagBoi1/ScarlettPort/issues/135/hovercard&quot;&gt;#135&lt;/a&gt;).&lt;/li&gt;
+&lt;li&gt;A damaged game file is named in the log and the crash log, with how to check it (&lt;a href=&quot;https://github.com/ZigZagBoi1/ScarlettPort/pull/127&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/ZigZagBoi1/ScarlettPort/pull/127/hovercard&quot;&gt;#127&lt;/a&gt;).&lt;/li&gt;
+&lt;li&gt;Game folders behind symbolic links are found, shader scans are faster, split-storage verify fixed (&lt;a href=&quot;https://github.com/ZigZagBoi1/ScarlettPort/pull/134&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/ZigZagBoi1/ScarlettPort/pull/134/hovercard&quot;&gt;#134&lt;/a&gt;); a CLI-built shader cache is reused only when its translator matches (&lt;a href=&quot;https://github.com/ZigZagBoi1/ScarlettPort/pull/153&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/ZigZagBoi1/ScarlettPort/pull/153/hovercard&quot;&gt;#153&lt;/a&gt;).&lt;/li&gt;
+&lt;li&gt;Read-only CLI commands no longer move old data folders (&lt;a href=&quot;https://github.com/ZigZagBoi1/ScarlettPort/pull/131&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/ZigZagBoi1/ScarlettPort/pull/131/hovercard&quot;&gt;#131&lt;/a&gt;); embedded shader containers keep their hashes (&lt;a href=&quot;https://github.com/ZigZagBoi1/ScarlettPort/pull/114&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/ZigZagBoi1/ScarlettPort/pull/114/hovercard&quot;&gt;#114&lt;/a&gt;); a misleading &quot;pipeline missing&quot; warning removed (&lt;a href=&quot;https://github.com/ZigZagBoi1/ScarlettPort/pull/147&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/ZigZagBoi1/ScarlettPort/pull/147/hovercard&quot;&gt;#147&lt;/a&gt;).&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;One ZIP: &lt;code&gt;ScarlettPort.exe&lt;/code&gt; (the launcher) and a &lt;code&gt;runtime\&lt;/code&gt; folder beside it holding &lt;code&gt;ScarlettPort-Runtime.exe&lt;/code&gt; (the World engine: the ScarlettPort runtime, GPL-3.0; lineage in UPSTREAM.md) and the Microsoft D3D12 Agility SDK DLLs. Extract the whole ZIP and keep the two side by side. Nothing is unpacked or installed at run time; an update downloads only when you click it (Settings, Options), is checked against SHA256SUMS.txt and is used from the next start. You need your own dump of your own legally obtained copy; no game files are included.&lt;/p&gt;
+&lt;p&gt;Built from &lt;code&gt;b2f7225b1bbd2ef1d931f274dd4b8e187bce79c5&lt;/code&gt; by the &lt;a href=&quot;https://github.com/ZigZagBoi1/ScarlettPort/actions/workflows/release.yml&quot;&gt;Release workflow&lt;/a&gt;.&lt;/p&gt;
+&lt;h3&gt;New in this release&lt;/h3&gt;
+&lt;p&gt;What changed is listed under this version&#39;s &quot;New in&quot; section of the README.&lt;/p&gt;
+&lt;h3&gt;Shader build&lt;/h3&gt;
+&lt;p&gt;The first run finds your game folder, then prepares the shader cache on all cores (phase, time left, Pause/Resume, or play now with live compiling). It is keyed on the engine&#39;s shader-translator fingerprint and your graphics driver, so an update that does not change the translator needs no preparation, and one that does only translates what is new. See the README FAQ if a build looks stuck.&lt;/p&gt;
+&lt;h3&gt;Verify the download&lt;/h3&gt;
+&lt;p&gt;These files are &lt;strong&gt;not code-signed&lt;/strong&gt;, so Windows SmartScreen may warn on first run (&quot;More info&quot;, then &quot;Run anyway&quot;). Compare the SHA-256 before running:&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;File&lt;/th&gt;
+&lt;th&gt;SHA-256&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;code&gt;ScarlettPort-v0.5.4-win64.zip&lt;/code&gt;&lt;/td&gt;
+&lt;td&gt;&lt;code&gt;02035b58510643fe2ba98a0ca41383cbd6a5ba7c994644e8bc12a860c18a90c3&lt;/code&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;code&gt;ScarlettPort.exe&lt;/code&gt;&lt;/td&gt;
+&lt;td&gt;&lt;code&gt;5d82bdb81b64f939bf3e0987163c8001b11c578b31f812b3a2f489e5806afda8&lt;/code&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;code&gt;runtime/ScarlettPort-Runtime.exe&lt;/code&gt;&lt;/td&gt;
+&lt;td&gt;&lt;code&gt;cb822f061412d58c13f9592831481cdbf5457fb050bd95861a2ca4f49175d8eb&lt;/code&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;&lt;code&gt;SHA256SUMS.txt&lt;/code&gt; lists every file. In PowerShell: &lt;code&gt;Get-FileHash .\ScarlettPort-v0.5.4-win64.zip -Algorithm SHA256&lt;/code&gt;.&lt;/p&gt;
+&lt;h3&gt;If your antivirus flags it&lt;/h3&gt;
+&lt;p&gt;A new unsigned build can be flagged by heuristics. Please report it as a false positive to Microsoft at &lt;a href=&quot;https://www.microsoft.com/en-us/wdsi/filesubmission&quot; rel=&quot;nofollow&quot;&gt;https://www.microsoft.com/en-us/wdsi/filesubmission&lt;/a&gt; (choose &quot;Incorrectly detected as malware/malicious&quot;), and open an issue with the detection name so we can track it.&lt;/p&gt;</content>
+    <author>
+      <name>github-actions[bot]</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/1469938415/v0.5.3</id>
+    <updated>2026-11-27T08:17:46Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/ZigZagBoi1/ScarlettPort/releases/tag/v0.5.3"/>
+    <title>ScarlettPort v0.5.3</title>
+    <content type="html">&lt;p&gt;One ZIP: &lt;code&gt;ScarlettPort.exe&lt;/code&gt; (the launcher) and a &lt;code&gt;runtime\&lt;/code&gt; folder beside it holding &lt;code&gt;ScarlettPort-Runtime.exe&lt;/code&gt; (the World engine: the ScarlettPort runtime, GPL-3.0; lineage in UPSTREAM.md) and the Microsoft D3D12 Agility SDK DLLs. Extract the whole ZIP and keep the two side by side. Nothing is unpacked or installed at run time; an update downloads only when you click it (Settings, Options), is checked against SHA256SUMS.txt and is used from the next start. You need your own dump of your own legally obtained copy; no game files are included.&lt;/p&gt;
+&lt;p&gt;Built from &lt;code&gt;e75d7e276731f7898b8932f994cd8e66679fea30&lt;/code&gt; by the &lt;a href=&quot;https://github.com/ZigZagBoi1/ScarlettPort/actions/workflows/release.yml&quot;&gt;Release workflow&lt;/a&gt;.&lt;/p&gt;
+&lt;h3&gt;New in this release&lt;/h3&gt;
+&lt;p&gt;Fixes merged since 0.5.2; built and unit-tested. The AMD fixes have not been checked on those cards by us.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;RX 6000 (RDNA 2): mesh pipelines are made one at a time on AMD and the mapped pipeline library is kept (&lt;a href=&quot;https://github.com/ZigZagBoi1/ScarlettPort/pull/88&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/ZigZagBoi1/ScarlettPort/pull/88/hovercard&quot;&gt;#88&lt;/a&gt;).&lt;/li&gt;
+&lt;li&gt;RX 9000 (RDNA 4): a raw view&#39;s size is read through its own handle, plus the newer device ids (&lt;a href=&quot;https://github.com/ZigZagBoi1/ScarlettPort/pull/93&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/ZigZagBoi1/ScarlettPort/pull/93/hovercard&quot;&gt;#93&lt;/a&gt;).&lt;/li&gt;
+&lt;li&gt;AMD driver crashes while warming shaders: a pipeline is retried alone before it is listed as bad (&lt;a href=&quot;https://github.com/ZigZagBoi1/ScarlettPort/pull/104&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/ZigZagBoi1/ScarlettPort/pull/104/hovercard&quot;&gt;#104&lt;/a&gt;).&lt;/li&gt;
+&lt;li&gt;BC7 textures: the channel rotation is read only in modes 4 and 5, which swapped alpha into a colour channel in some textures (&lt;a href=&quot;https://github.com/ZigZagBoi1/ScarlettPort/pull/108&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/ZigZagBoi1/ScarlettPort/pull/108/hovercard&quot;&gt;#108&lt;/a&gt;).&lt;/li&gt;
+&lt;li&gt;Indirect draws whose arguments were written late are clamped one by one (&lt;a href=&quot;https://github.com/ZigZagBoi1/ScarlettPort/pull/101&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/ZigZagBoi1/ScarlettPort/pull/101/hovercard&quot;&gt;#101&lt;/a&gt;); every refused pipeline logs its reason.&lt;/li&gt;
+&lt;li&gt;NVIDIA frame-time work from Belobug and avatarmanz, fewer heap re-sets; F11 toggles borderless fullscreen (&lt;a href=&quot;https://github.com/ZigZagBoi1/ScarlettPort/pull/95&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/ZigZagBoi1/ScarlettPort/pull/95/hovercard&quot;&gt;#95&lt;/a&gt;).&lt;/li&gt;
+&lt;li&gt;Launcher 0.5.3: names the discrete GPU in hardware reports and shows the right bundled runtime version.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Shader build&lt;/h3&gt;
+&lt;p&gt;The first run finds your game folder, then prepares the shader cache on all cores (phase, time left, Pause/Resume, or play now with live compiling). It is keyed on the engine&#39;s shader-translator fingerprint and your graphics driver, so an update that does not change the translator needs no preparation, and one that does only translates what is new. See the README FAQ if a build looks stuck.&lt;/p&gt;
+&lt;h3&gt;Verify the download&lt;/h3&gt;
+&lt;p&gt;These files are &lt;strong&gt;not code-signed&lt;/strong&gt;, so Windows SmartScreen may warn on first run (&quot;More info&quot;, then &quot;Run anyway&quot;). Compare the SHA-256 before running:&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;File&lt;/th&gt;
+&lt;th&gt;SHA-256&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;code&gt;ScarlettPort-v0.5.3-win64.zip&lt;/code&gt;&lt;/td&gt;
+&lt;td&gt;&lt;code&gt;6ec8c897bab8b764306458c7550df764c54dd43d732e19ebaf64435a86470bd5&lt;/code&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;code&gt;ScarlettPort.exe&lt;/code&gt;&lt;/td&gt;
+&lt;td&gt;&lt;code&gt;f0f037152116d1df32555995fc4df426d1cfa1eac739f8c5e94c79264638806b&lt;/code&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;code&gt;runtime/ScarlettPort-Runtime.exe&lt;/code&gt;&lt;/td&gt;
+&lt;td&gt;&lt;code&gt;b13c7b3a8aa8d58107fc73a5a6db9c840f955c65c06da311355beed3402b7c9e&lt;/code&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;&lt;code&gt;SHA256SUMS.txt&lt;/code&gt; lists every file. In PowerShell: &lt;code&gt;Get-FileHash .\ScarlettPort-v0.5.3-win64.zip -Algorithm SHA256&lt;/code&gt;.&lt;/p&gt;
+&lt;h3&gt;If your antivirus flags it&lt;/h3&gt;
+&lt;p&gt;A new unsigned build can be flagged by heuristics. Please report it as a false positive to Microsoft at &lt;a href=&quot;https://www.microsoft.com/en-us/wdsi/filesubmission&quot; rel=&quot;nofollow&quot;&gt;https://www.microsoft.com/en-us/wdsi/filesubmission&lt;/a&gt; (choose &quot;Incorrectly detected as malware/malicious&quot;), and open an issue with the detection name so we can track it.&lt;/p&gt;</content>
+    <author>
+      <name>github-actions[bot]</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/1469938415/v0.5.2</id>
+    <updated>2026-11-27T01:54:45Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/ZigZagBoi1/ScarlettPort/releases/tag/v0.5.2"/>
+    <title>ScarlettPort v0.5.2</title>
+    <content type="html">&lt;p&gt;One ZIP: &lt;code&gt;ScarlettPort.exe&lt;/code&gt; (the launcher) and a &lt;code&gt;runtime\&lt;/code&gt; folder beside it holding &lt;code&gt;ScarlettPort-Runtime.exe&lt;/code&gt; (the World engine: the ScarlettPort runtime, GPL-3.0; lineage in UPSTREAM.md) and the Microsoft D3D12 Agility SDK DLLs. Extract the whole ZIP and keep the two side by side. Nothing is unpacked or installed at run time; an update downloads only when you click it (Settings, Options), is checked against SHA256SUMS.txt and is used from the next start. You need your own dump of your own legally obtained copy; no game files are included.&lt;/p&gt;
+&lt;p&gt;Built from &lt;code&gt;0bb5937d4d1353fd5eacae0fd74ea3ecfb950bbc&lt;/code&gt; by the &lt;a href=&quot;https://github.com/ZigZagBoi1/ScarlettPort/actions/workflows/release.yml&quot;&gt;Release workflow&lt;/a&gt;.&lt;/p&gt;
+&lt;h3&gt;New in this release&lt;/h3&gt;
+&lt;p&gt;On by default: the save wait fix, the upscaler&#39;s network buffer in card memory, and two shader translation fixes (the first run rebuilds the shader cache). Measured on an RTX 3060 12 GB, Ryzen 5 5600X, 32 GB: world reached in 178 s (244 s before), 3.4 fps in the world (1.6 before), the upscaler&#39;s slowest pass 0.1-0.3 ms per frame (55-71 ms before). Load switches are opt-in in the Experimental preset. Details in the README.&lt;/p&gt;
+&lt;h3&gt;Shader build&lt;/h3&gt;
+&lt;p&gt;The first run finds your game folder, then prepares the shader cache on all cores (phase, time left, Pause/Resume, or play now with live compiling). It is keyed on the engine&#39;s shader-translator fingerprint and your graphics driver, so an update that does not change the translator needs no preparation, and one that does only translates what is new. See the README FAQ if a build looks stuck.&lt;/p&gt;
+&lt;h3&gt;Verify the download&lt;/h3&gt;
+&lt;p&gt;These files are &lt;strong&gt;not code-signed&lt;/strong&gt;, so Windows SmartScreen may warn on first run (&quot;More info&quot;, then &quot;Run anyway&quot;). Compare the SHA-256 before running:&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;File&lt;/th&gt;
+&lt;th&gt;SHA-256&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;code&gt;ScarlettPort-v0.5.2-win64.zip&lt;/code&gt;&lt;/td&gt;
+&lt;td&gt;&lt;code&gt;ca533e6c63dcea0e8c13511ee338566c14d70cccdec4df4d5464523b2141414f&lt;/code&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;code&gt;ScarlettPort.exe&lt;/code&gt;&lt;/td&gt;
+&lt;td&gt;&lt;code&gt;932c5172f9c2e9466eff89831ac707e04310044804aac6a48e75e95946bf70e1&lt;/code&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;code&gt;runtime/ScarlettPort-Runtime.exe&lt;/code&gt;&lt;/td&gt;
+&lt;td&gt;&lt;code&gt;608a6f203dca52bcf5ab7f033f12ab625083748e96f53ea2990088d21eb4e05d&lt;/code&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;&lt;code&gt;SHA256SUMS.txt&lt;/code&gt; lists every file. In PowerShell: &lt;code&gt;Get-FileHash .\ScarlettPort-v0.5.2-win64.zip -Algorithm SHA256&lt;/code&gt;.&lt;/p&gt;
+&lt;h3&gt;If your antivirus flags it&lt;/h3&gt;
+&lt;p&gt;A new unsigned build can be flagged by heuristics. Please report it as a false positive to Microsoft at &lt;a href=&quot;https://www.microsoft.com/en-us/wdsi/filesubmission&quot; rel=&quot;nofollow&quot;&gt;https://www.microsoft.com/en-us/wdsi/filesubmission&lt;/a&gt; (choose &quot;Incorrectly detected as malware/malicious&quot;), and open an issue with the detection name so we can track it.&lt;/p&gt;</content>
+    <author>
+      <name>github-actions[bot]</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/1469938415/v0.5.1</id>
+    <updated>2026-11-27T00:17:22Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/ZigZagBoi1/ScarlettPort/releases/tag/v0.5.1"/>
+    <title>ScarlettPort v0.5.1</title>
+    <content type="html">&lt;p&gt;One ZIP: &lt;code&gt;ScarlettPort.exe&lt;/code&gt; (the launcher) and a &lt;code&gt;runtime\&lt;/code&gt; folder beside it holding &lt;code&gt;ScarlettPort-Runtime.exe&lt;/code&gt; (the World engine: the ScarlettPort runtime, GPL-3.0; lineage in UPSTREAM.md) and the Microsoft D3D12 Agility SDK DLLs. Extract the whole ZIP and keep the two side by side. Nothing is unpacked or installed at run time; an update downloads only when you click it (Settings, Options), is checked against SHA256SUMS.txt and is used from the next start. You need your own dump of your own legally obtained copy; no game files are included.&lt;/p&gt;
+&lt;p&gt;Built from &lt;code&gt;5cc3033ddf60352e0077446455314c5f9563456f&lt;/code&gt; by the &lt;a href=&quot;https://github.com/ZigZagBoi1/ScarlettPort/actions/workflows/release.yml&quot;&gt;Release workflow&lt;/a&gt;.&lt;/p&gt;
+&lt;h3&gt;New in this release&lt;/h3&gt;
+&lt;p&gt;On by default: the save wait fix, the upscaler&#39;s network buffer in card memory, and two shader translation fixes (the first run rebuilds the shader cache). Measured on an RTX 3060 12 GB, Ryzen 5 5600X, 32 GB: world reached in 178 s (244 s before), 3.4 fps in the world (1.6 before), the upscaler&#39;s slowest pass 0.1-0.3 ms per frame (55-71 ms before). Load switches are opt-in in the Experimental preset. Details in the README.&lt;/p&gt;
+&lt;h3&gt;Shader build&lt;/h3&gt;
+&lt;p&gt;The first run finds your game folder, then prepares the shader cache on all cores (phase, time left, Pause/Resume, or play now with live compiling). It is keyed on the engine&#39;s shader-translator fingerprint and your graphics driver, so an update that does not change the translator needs no preparation, and one that does only translates what is new. See the README FAQ if a build looks stuck.&lt;/p&gt;
+&lt;h3&gt;Verify the download&lt;/h3&gt;
+&lt;p&gt;These files are &lt;strong&gt;not code-signed&lt;/strong&gt;, so Windows SmartScreen may warn on first run (&quot;More info&quot;, then &quot;Run anyway&quot;). Compare the SHA-256 before running:&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;File&lt;/th&gt;
+&lt;th&gt;SHA-256&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;code&gt;ScarlettPort-v0.5.1-win64.zip&lt;/code&gt;&lt;/td&gt;
+&lt;td&gt;&lt;code&gt;147532ccbe072e912b86543a65e2b802c8385c6fddd49df619599138d295d26f&lt;/code&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;code&gt;ScarlettPort.exe&lt;/code&gt;&lt;/td&gt;
+&lt;td&gt;&lt;code&gt;ec3ba8fc4f8ed92eac43b0561a1e7e6d6b9ad9ed2d605b46c5996dca1e00f9c5&lt;/code&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;code&gt;runtime/ScarlettPort-Runtime.exe&lt;/code&gt;&lt;/td&gt;
+&lt;td&gt;&lt;code&gt;69ddc5c549f7302309d36b0fd51e7c5d4b2db0534f24f12192a3e254685b8bcc&lt;/code&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;&lt;code&gt;SHA256SUMS.txt&lt;/code&gt; lists every file. In PowerShell: &lt;code&gt;Get-FileHash .\ScarlettPort-v0.5.1-win64.zip -Algorithm SHA256&lt;/code&gt;.&lt;/p&gt;
+&lt;h3&gt;If your antivirus flags it&lt;/h3&gt;
+&lt;p&gt;A new unsigned build can be flagged by heuristics. Please report it as a false positive to Microsoft at &lt;a href=&quot;https://www.microsoft.com/en-us/wdsi/filesubmission&quot; rel=&quot;nofollow&quot;&gt;https://www.microsoft.com/en-us/wdsi/filesubmission&lt;/a&gt; (choose &quot;Incorrectly detected as malware/malicious&quot;), and open an issue with the detection name so we can track it.&lt;/p&gt;</content>
+    <author>
+      <name>github-actions[bot]</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/1469938415/v0.5.0</id>
+    <updated>2026-11-26T23:27:12Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/ZigZagBoi1/ScarlettPort/releases/tag/v0.5.0"/>
+    <title>ScarlettPort v0.5.0</title>
+    <content type="html">&lt;p&gt;One ZIP: &lt;code&gt;ScarlettPort.exe&lt;/code&gt; (the launcher) and a &lt;code&gt;runtime\&lt;/code&gt; folder beside it holding &lt;code&gt;ScarlettPort-Runtime.exe&lt;/code&gt; (the World engine: the ScarlettPort runtime, GPL-3.0; lineage in UPSTREAM.md) and the Microsoft D3D12 Agility SDK DLLs. Extract the whole ZIP and keep the two side by side. Nothing is unpacked or installed at run time; an update downloads only when you click it (Settings, Options), is checked against SHA256SUMS.txt and is used from the next start. You need your own dump of your own legally obtained copy; no game files are included.&lt;/p&gt;
+&lt;p&gt;Built from &lt;code&gt;de83fcff64af9dcfa38999acda83a44df22847b1&lt;/code&gt; by the &lt;a href=&quot;https://github.com/ZigZagBoi1/ScarlettPort/actions/workflows/release.yml&quot;&gt;Release workflow&lt;/a&gt;.&lt;/p&gt;
+&lt;h3&gt;New in this release&lt;/h3&gt;
+&lt;p&gt;On by default: the save wait fix, the upscaler&#39;s network buffer in card memory, and two shader translation fixes (the first run rebuilds the shader cache). Measured on an RTX 3060 12 GB, Ryzen 5 5600X, 32 GB: world reached in 178 s (244 s before), 3.4 fps in the world (1.6 before), the upscaler&#39;s slowest pass 0.1-0.3 ms per frame (55-71 ms before). Load switches are opt-in in the Experimental preset. Details in the README.&lt;/p&gt;
+&lt;h3&gt;Shader build&lt;/h3&gt;
+&lt;p&gt;The first run finds your game folder, then prepares the shader cache on all cores (phase, time left, Pause/Resume, or play now with live compiling). It is keyed on the engine&#39;s shader-translator fingerprint and your graphics driver, so an update that does not change the translator needs no preparation, and one that does only translates what is new. See the README FAQ if a build looks stuck.&lt;/p&gt;
+&lt;h3&gt;Verify the download&lt;/h3&gt;
+&lt;p&gt;These files are &lt;strong&gt;not code-signed&lt;/strong&gt;, so Windows SmartScreen may warn on first run (&quot;More info&quot;, then &quot;Run anyway&quot;). Compare the SHA-256 before running:&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;File&lt;/th&gt;
+&lt;th&gt;SHA-256&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;code&gt;ScarlettPort-v0.5.0-win64.zip&lt;/code&gt;&lt;/td&gt;
+&lt;td&gt;&lt;code&gt;0072157a25aa344f1df972c7fbd6248ae22ca1f100fcd06a22bec5c48ae0b01f&lt;/code&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;code&gt;ScarlettPort.exe&lt;/code&gt;&lt;/td&gt;
+&lt;td&gt;&lt;code&gt;b6e312a9b567f5b13a0d32f245ba74f4ae10b5bfdc80b17cb2cf441be4d940f4&lt;/code&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;code&gt;runtime/ScarlettPort-Runtime.exe&lt;/code&gt;&lt;/td&gt;
+&lt;td&gt;&lt;code&gt;11bac3146121d84556c9479289f392b946ad090682e37fb9fd759152dc60bb62&lt;/code&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;&lt;code&gt;SHA256SUMS.txt&lt;/code&gt; lists every file. In PowerShell: &lt;code&gt;Get-FileHash .\ScarlettPort-v0.5.0-win64.zip -Algorithm SHA256&lt;/code&gt;.&lt;/p&gt;
+&lt;h3&gt;If your antivirus flags it&lt;/h3&gt;
+&lt;p&gt;A new unsigned build can be flagged by heuristics. Please report it as a false positive to Microsoft at &lt;a href=&quot;https://www.microsoft.com/en-us/wdsi/filesubmission&quot; rel=&quot;nofollow&quot;&gt;https://www.microsoft.com/en-us/wdsi/filesubmission&lt;/a&gt; (choose &quot;Incorrectly detected as malware/malicious&quot;), and open an issue with the detection name so we can track it.&lt;/p&gt;</content>
+    <author>
+      <name>github-actions[bot]</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/1469938415/v0.4.9</id>
+    <updated>2026-11-26T21:06:10Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/ZigZagBoi1/ScarlettPort/releases/tag/v0.4.9"/>
+    <title>ScarlettPort v0.4.9</title>
+    <content type="html">&lt;p&gt;One ZIP: &lt;code&gt;ScarlettPort.exe&lt;/code&gt; (the launcher) and a &lt;code&gt;runtime\&lt;/code&gt; folder beside it holding &lt;code&gt;ScarlettPort-Runtime.exe&lt;/code&gt; (the World engine: the ScarlettPort runtime, GPL-3.0; lineage in UPSTREAM.md) and the Microsoft D3D12 Agility SDK DLLs. Extract the whole ZIP and keep the two side by side. Nothing is unpacked or installed at run time; an update downloads only when you click it (Settings, Options), is checked against SHA256SUMS.txt and is used from the next start. You need your own dump of your own legally obtained copy; no game files are included.&lt;/p&gt;
+&lt;p&gt;Built from &lt;code&gt;5d539e9b244d635305bea56199a977054ca40cec&lt;/code&gt; by the &lt;a href=&quot;https://github.com/ZigZagBoi1/ScarlettPort/actions/workflows/release.yml&quot;&gt;Release workflow&lt;/a&gt;.&lt;/p&gt;
+&lt;h3&gt;Shader build&lt;/h3&gt;
+&lt;p&gt;Play prepares the shader cache once by itself (&lt;code&gt;scarlett shaders&lt;/code&gt;, a few minutes after a scan of the game files, then the engine&#39;s pipeline step), for each engine build, graphics driver and preset; it shows the phase, the time left and a &quot;skip this time&quot; link, and is not repeated while nothing changed. Prepare shaders (Settings) still runs it by hand. See the README FAQ if a build looks stuck.&lt;/p&gt;
+&lt;h3&gt;Verify the download&lt;/h3&gt;
+&lt;p&gt;These files are &lt;strong&gt;not code-signed&lt;/strong&gt;, so Windows SmartScreen may warn on first run (&quot;More info&quot;, then &quot;Run anyway&quot;). Compare the SHA-256 before running:&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;File&lt;/th&gt;
+&lt;th&gt;SHA-256&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;code&gt;ScarlettPort-v0.4.9-win64.zip&lt;/code&gt;&lt;/td&gt;
+&lt;td&gt;&lt;code&gt;3a8bd98893d8356d851b16d5fe375182c1bf48397e09f2c31e019b318d5a71ed&lt;/code&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;code&gt;ScarlettPort.exe&lt;/code&gt;&lt;/td&gt;
+&lt;td&gt;&lt;code&gt;83bb0ddea13dbc6539c06cc0fa85e4c8fc6b809e02313531b30ca06181f142ed&lt;/code&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;code&gt;runtime/ScarlettPort-Runtime.exe&lt;/code&gt;&lt;/td&gt;
+&lt;td&gt;&lt;code&gt;2fe55f394d79795489f3ff6e3c8a2539e681af88e788338fbdaf1b0d1525b909&lt;/code&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;&lt;code&gt;SHA256SUMS.txt&lt;/code&gt; lists every file. In PowerShell: &lt;code&gt;Get-FileHash .\ScarlettPort-v0.4.9-win64.zip -Algorithm SHA256&lt;/code&gt;.&lt;/p&gt;
+&lt;h3&gt;If your antivirus flags it&lt;/h3&gt;
+&lt;p&gt;A new unsigned build can be flagged by heuristics. Please report it as a false positive to Microsoft at &lt;a href=&quot;https://www.microsoft.com/en-us/wdsi/filesubmission&quot; rel=&quot;nofollow&quot;&gt;https://www.microsoft.com/en-us/wdsi/filesubmission&lt;/a&gt; (choose &quot;Incorrectly detected as malware/malicious&quot;), and open an issue with the detection name so we can track it.&lt;/p&gt;</content>
+    <author>
+      <name>github-actions[bot]</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4"/>
+  </entry>
+</feed>

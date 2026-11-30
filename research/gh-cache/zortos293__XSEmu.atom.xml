@@ -1,0 +1,370 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" xml:lang="en-US">
+  <id>tag:github.com,2008:https://github.com/zortos293/XSEmu/releases</id>
+  <link type="text/html" rel="alternate" href="https://github.com/zortos293/XSEmu/releases"/>
+  <link type="application/atom+xml" rel="self" href="https://github.com/zortos293/XSEmu/releases.atom"/>
+  <title>Release notes from XSEmu</title>
+  <updated>2026-11-28T22:32:06Z</updated>
+  <entry>
+    <id>tag:github.com,2008:Repository/1468767195/v0.2.2</id>
+    <updated>2026-11-28T22:42:57Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/zortos293/XSEmu/releases/tag/v0.2.2"/>
+    <title>XSEmu 0.2.2</title>
+    <content type="html">&lt;p&gt;&lt;a href=&quot;https://youtu.be/Q3aXoAC2XXs&quot; rel=&quot;nofollow&quot;&gt;Watch the launcher and Core walkthrough&lt;/a&gt;.&lt;/p&gt;
+&lt;h2&gt;XSEmu Core&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;The release includes the memory and pipeline work adapted from dmtr, updates to shader translation and depth and texture handling, and queue fixes aimed at reducing freezes.&lt;/li&gt;
+&lt;li&gt;The shader recompiler now returns zero for atomics sent to unmapped memory. A loop stopped by its safety guard can continue at the code that follows it.&lt;/li&gt;
+&lt;li&gt;Experimental memory cleanup, working-set trim, first-draw compilation, pipeline wait budgets, texture upload retries, linear sRGB UAV views, and per-list texture refresh remain off by default.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;XSEmu Launcher&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Choose from nine built-in runners in Quick Start. Badges tell you which runners can pre-cache shaders. On Windows, you can also build a pinned custom VIctory-compatible runner from a public GitHub repository you trust.&lt;/li&gt;
+&lt;li&gt;The GTA VI Saves page can import a supported native Core or VIctory save from a ZIP or folder, or import a complete Xbox connected-storage profile with a WGS v14 index. It still imports and exports XSEmu share ZIPs and backs up the destination slot before replacing it.&lt;/li&gt;
+&lt;li&gt;The launcher fits its dialogs and runner pickers inside the window, reports its complete version, and retries a partial update download before it verifies the archive.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Known limits&lt;/h2&gt;
+&lt;p&gt;Core currently targets NVIDIA GPUs on Windows. The native wave64 geometry-prefix and wave32-on-wave64 checks could not run on the RTX 3080 and remain unverified on AMD wave64 hardware. Earlier tests reached the GTA VI world at about 1.5 FPS; the ground was still dark. A combined test used some of the experimental texture switches, but it did not establish a benefit for any switch on its own. This download contains no game files, saves, or keys.&lt;/p&gt;
+&lt;h2&gt;Source and licence&lt;/h2&gt;
+&lt;p&gt;The &lt;a href=&quot;https://github.com/zortos293/XSEmu/tree/v0.2.2&quot;&gt;v0.2.2 source&lt;/a&gt; is available under GPL-3.0-or-later. See the &lt;a href=&quot;https://github.com/zortos293/XSEmu/blob/v0.2.2/LICENSE&quot;&gt;licence&lt;/a&gt; and &lt;a href=&quot;https://github.com/zortos293/XSEmu/blob/v0.2.2/THIRD_PARTY.md&quot;&gt;third-party notices&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;The GPL-3.0 sources used in Core include &lt;a href=&quot;https://github.com/xcl-dev/xcl&quot;&gt;XCL&lt;/a&gt;, &lt;a href=&quot;https://github.com/Marvisak/VIctory&quot;&gt;VIctory&lt;/a&gt; and the forks credited in the notices, &lt;a href=&quot;https://github.com/cputroll/cgbj-reupload&quot;&gt;CGBJ&lt;/a&gt; at &lt;code&gt;f4b48ad&lt;/code&gt;, and &lt;a href=&quot;https://github.com/DMTR-1337/dmtr-emulator&quot;&gt;dmtr-emulator&lt;/a&gt; at &lt;code&gt;47c9318&lt;/code&gt;. The launcher uses Qt under LGPL-3.0 and &lt;a href=&quot;https://github.com/richgel999/miniz&quot;&gt;miniz&lt;/a&gt; 3.1.2 under MIT. Core uses the Windows SDK&#39;s DXC libraries. The detailed notices name the specific files and terms.&lt;/p&gt;
+&lt;h2&gt;SHA-256 checksums&lt;/h2&gt;
+&lt;div class=&quot;snippet-clipboard-content notranslate position-relative overflow-auto&quot; data-snippet-clipboard-copy-content=&quot;e3344ebd3df75488468edd33da49f9055949fed9bb561a0f01f4ce9500438eae  XSEmu.exe
+3a863b5a1128570d347a43022b7e9d90b89a3c585a54d8dc2e1fa344dcbdc14d  XSEmuCore-windows.zip
+fc8b92ea47a50a0385e0960f21fd80003681e1cfa3cea2f720fffc38938b8164  XSEmuLauncher-windows.zip
+ad142f78f0b594a09cf03f205f690f6a14ce1d36d6af948f345622ada2844e9a  xsemu-manifest.json&quot;&gt;&lt;pre lang=&quot;text&quot; class=&quot;notranslate&quot;&gt;&lt;code&gt;e3344ebd3df75488468edd33da49f9055949fed9bb561a0f01f4ce9500438eae  XSEmu.exe
+3a863b5a1128570d347a43022b7e9d90b89a3c585a54d8dc2e1fa344dcbdc14d  XSEmuCore-windows.zip
+fc8b92ea47a50a0385e0960f21fd80003681e1cfa3cea2f720fffc38938b8164  XSEmuLauncher-windows.zip
+ad142f78f0b594a09cf03f205f690f6a14ce1d36d6af948f345622ada2844e9a  xsemu-manifest.json
+&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</content>
+    <author>
+      <name>github-actions[bot]</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/1468767195/v0.2.1</id>
+    <updated>2026-11-28T21:03:25Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/zortos293/XSEmu/releases/tag/v0.2.1"/>
+    <title>XSEmu 0.2.1</title>
+    <content type="html">&lt;h1&gt;XSEmu 0.2.1&lt;/h1&gt;
+&lt;p&gt;The launcher and XSEmu Core, built from this tag by the release workflow.&lt;/p&gt;
+&lt;h2&gt;What’s new&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Custom runners:&lt;/strong&gt; Open &lt;strong&gt;Runners → Add custom runner&lt;/strong&gt; to check a public GitHub fork with the VIctory workspace layout. The launcher shows the exact commit before building it on Windows. Only build code you trust.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Updates:&lt;/strong&gt; The launcher reports its full version and no longer offers the same release as an update. It retries a partial download once and still verifies the complete file before installing it.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Launch checks:&lt;/strong&gt; Release builds ignore the internal busy file but still wait while an emulator process is running.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Share settings:&lt;/strong&gt; Long profile text and share codes now wrap inside the dialog, keeping the Copy code button visible.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;The Core package was rebuilt from the same runtime source as v0.2.0. This release updates the launcher.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Upgrading from v0.2.0:&lt;/strong&gt; If the in-app updater showed a SHA-256 mismatch, close the launcher, download &lt;a href=&quot;https://github.com/zortos293/XSEmu/releases/download/v0.2.1/XSEmuLauncher-windows.zip&quot;&gt;XSEmuLauncher-windows.zip&lt;/a&gt; once, and extract it to a new folder. Do not bypass the checksum check.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Quick Start:&lt;/strong&gt; If it was already open when you added a custom runner, reopen the launcher to refresh its list. The runner is available from Runners, Warm-up and Game details without restarting.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Known save import issue:&lt;/strong&gt; &lt;strong&gt;Import ZIP&lt;/strong&gt; still accepts only archives created by XSEmu’s &lt;strong&gt;Share ZIP&lt;/strong&gt;. A raw runner export can be reported as damaged even if the archive is valid. Keep the original saves unchanged.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Setup video:&lt;/strong&gt; &lt;a href=&quot;https://youtu.be/Q3aXoAC2XXs&quot; rel=&quot;nofollow&quot;&gt;XSEmu Launcher setup guide&lt;/a&gt;&lt;/p&gt;
+&lt;h2&gt;Install&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;Unzip &lt;strong&gt;XSEmuLauncher-windows.zip&lt;/strong&gt; anywhere; it holds &lt;code&gt;XSEmuLauncher/bin/&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Start &lt;code&gt;XSEmuLauncher/bin/XSEmuLauncher.exe&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Add your game folder in the launcher and press Play.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;XSEmu Core is inside the launcher: &lt;code&gt;XSEmuLauncher/bin/core/XSEmu.exe&lt;/code&gt;. There is no separate download to place, and the launcher finds it there.&lt;/p&gt;
+&lt;p&gt;If Windows reports a missing runtime, run &lt;code&gt;XSEmuLauncher/bin/vc_redist.x64.exe&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;Updates: Settings → Updates checks this repository&#39;s releases and updates the launcher and XSEmu Core separately. Each asset is checked against the SHA-256 below before it is used, the previous copy is kept until the new one has started, and nothing updates while a game or a warm-up runs.&lt;/p&gt;
+&lt;h2&gt;Assets&lt;/h2&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;File&lt;/th&gt;
+&lt;th&gt;What it is&lt;/th&gt;
+&lt;th&gt;SHA-256&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;XSEmuLauncher-windows.zip&lt;/td&gt;
+&lt;td&gt;The launcher, Qt 6 / MSVC x64, with XSEmu Core in &lt;code&gt;core/&lt;/code&gt;&lt;/td&gt;
+&lt;td&gt;&lt;code&gt;4f390ff0acadd5a0128d2794e05f12a22a5c9a262e9d8d1596742b492ada5273&lt;/code&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;XSEmuCore-windows.zip&lt;/td&gt;
+&lt;td&gt;XSEmu Core alone, for a Core update&lt;/td&gt;
+&lt;td&gt;&lt;code&gt;47ad133e400d3f4432fc7822f1c42baaddf2fed2583c8d33989a91b678fc7a60&lt;/code&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h2&gt;Source and licence&lt;/h2&gt;
+&lt;p&gt;The source is this repository at tag &lt;code&gt;v0.2.1&lt;/code&gt;: &lt;strong&gt;GPL-3.0-or-later&lt;/strong&gt; (&lt;code&gt;LICENSE&lt;/code&gt;), and every file the project took from elsewhere, with its licence and how it is used, is listed in &lt;code&gt;THIRD_PARTY.md&lt;/code&gt;. Of those, the GPL-3.0 units that ship inside XSEmu Core are &lt;code&gt;crates/xcl-cgbj/&lt;/code&gt; (CGBJ&#39;s shader translator, copied at &lt;code&gt;f4b48ad&lt;/code&gt;, GPL-3.0-or-later, with &lt;code&gt;PROVENANCE.md&lt;/code&gt; and &lt;code&gt;PROVENANCE.sha256&lt;/code&gt;) and the parts of the D3D12 runtime ported from VIctory and its forks (&lt;code&gt;title_gta6.rs&lt;/code&gt;, &lt;code&gt;title_gta6_ambient.rs&lt;/code&gt;, &lt;code&gt;image_writeback.rs&lt;/code&gt;, &lt;code&gt;pso_manifest.rs&lt;/code&gt;, &lt;code&gt;pso_sched.rs&lt;/code&gt;, &lt;code&gt;warm_children.rs&lt;/code&gt;, each file&#39;s header naming its source commit), plus the XMA2 decoder after FFmpeg&#39;s &lt;code&gt;wmaprodec.c&lt;/code&gt; under the LGPL-2.1. The launcher ships Qt 6 under the LGPL-3.0 and Microsoft&#39;s DXC (&lt;code&gt;dxcompiler.dll&lt;/code&gt;, &lt;code&gt;dxil.dll&lt;/code&gt;) under its own licence. The corresponding source for everything GPL is this repository at the tag above. No game files, keys or saves are included, and none are downloaded.&lt;/p&gt;</content>
+    <author>
+      <name>github-actions[bot]</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/1468767195/v0.2.0</id>
+    <updated>2026-11-28T20:09:40Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/zortos293/XSEmu/releases/tag/v0.2.0"/>
+    <title>XSEmu 0.2.0</title>
+    <content type="html">&lt;h1&gt;XSEmu 0.2.0&lt;/h1&gt;
+&lt;p&gt;The launcher and XSEmu Core, built from this tag by the release workflow.&lt;/p&gt;
+&lt;h2&gt;Install&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;Unzip &lt;strong&gt;XSEmuLauncher-windows.zip&lt;/strong&gt; anywhere; it holds &lt;code&gt;XSEmuLauncher/bin/&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Start &lt;code&gt;XSEmuLauncher/bin/XSEmuLauncher.exe&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Add your game folder in the launcher and press Play.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;XSEmu Core is inside the launcher: &lt;code&gt;XSEmuLauncher/bin/core/XSEmu.exe&lt;/code&gt;. There is no separate download to place, and the launcher finds it there.&lt;/p&gt;
+&lt;p&gt;If Windows reports a missing runtime, run &lt;code&gt;XSEmuLauncher/bin/vc_redist.x64.exe&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;Updates: Settings → Updates checks this repository&#39;s releases and updates the launcher and XSEmu Core separately. Each asset is checked against the SHA-256 below before it is used, the previous copy is kept until the new one has started, and nothing updates while a game or a warm-up runs.&lt;/p&gt;
+&lt;h2&gt;Assets&lt;/h2&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;File&lt;/th&gt;
+&lt;th&gt;What it is&lt;/th&gt;
+&lt;th&gt;SHA-256&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;XSEmuLauncher-windows.zip&lt;/td&gt;
+&lt;td&gt;The launcher, Qt 6 / MSVC x64, with XSEmu Core in &lt;code&gt;core/&lt;/code&gt;&lt;/td&gt;
+&lt;td&gt;&lt;code&gt;902ccc43ba3ddb0e9fccfda01f318bc52f3aae6438d3f3c83a8c13dcd701f666&lt;/code&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;XSEmuCore-windows.zip&lt;/td&gt;
+&lt;td&gt;XSEmu Core alone, for a Core update&lt;/td&gt;
+&lt;td&gt;&lt;code&gt;165eece1630f4491e11831c67c6a3783df309366e13de0bf778a5e68f6f8cd9c&lt;/code&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h2&gt;Source and licence&lt;/h2&gt;
+&lt;p&gt;The source is this repository at tag &lt;code&gt;v0.2.0&lt;/code&gt;: &lt;strong&gt;GPL-3.0-or-later&lt;/strong&gt; (&lt;code&gt;LICENSE&lt;/code&gt;), and every file the project took from elsewhere, with its licence and how it is used, is listed in &lt;code&gt;THIRD_PARTY.md&lt;/code&gt;. Of those, the GPL-3.0 units that ship inside XSEmu Core are &lt;code&gt;crates/xcl-cgbj/&lt;/code&gt; (CGBJ&#39;s shader translator, copied at &lt;code&gt;f4b48ad&lt;/code&gt;, GPL-3.0-or-later, with &lt;code&gt;PROVENANCE.md&lt;/code&gt; and &lt;code&gt;PROVENANCE.sha256&lt;/code&gt;) and the parts of the D3D12 runtime ported from VIctory and its forks (&lt;code&gt;title_gta6.rs&lt;/code&gt;, &lt;code&gt;title_gta6_ambient.rs&lt;/code&gt;, &lt;code&gt;image_writeback.rs&lt;/code&gt;, &lt;code&gt;pso_manifest.rs&lt;/code&gt;, &lt;code&gt;pso_sched.rs&lt;/code&gt;, &lt;code&gt;warm_children.rs&lt;/code&gt;, each file&#39;s header naming its source commit), plus the XMA2 decoder after FFmpeg&#39;s &lt;code&gt;wmaprodec.c&lt;/code&gt; under the LGPL-2.1. The launcher ships Qt 6 under the LGPL-3.0 and Microsoft&#39;s DXC (&lt;code&gt;dxcompiler.dll&lt;/code&gt;, &lt;code&gt;dxil.dll&lt;/code&gt;) under its own licence. The corresponding source for everything GPL is this repository at the tag above. No game files, keys or saves are included, and none are downloaded.&lt;/p&gt;</content>
+    <author>
+      <name>github-actions[bot]</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/1468767195/v0.1.1-pre.3</id>
+    <updated>2026-11-27T23:48:44Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/zortos293/XSEmu/releases/tag/v0.1.1-pre.3"/>
+    <title>XSEmu 0.1.1-pre.3</title>
+    <content type="html">&lt;h1&gt;XSEmu 0.1.1-pre.3&lt;/h1&gt;
+&lt;p&gt;The launcher and XSEmu Core, built from this tag by the release workflow.&lt;/p&gt;
+&lt;h2&gt;Install&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;Unzip &lt;strong&gt;XSEmuLauncher-windows.zip&lt;/strong&gt; anywhere; it holds &lt;code&gt;XSEmuLauncher/bin/&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Start &lt;code&gt;XSEmuLauncher/bin/XSEmuLauncher.exe&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Add your game folder in the launcher and press Play.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;XSEmu Core is inside the launcher: &lt;code&gt;XSEmuLauncher/bin/core/XSEmu.exe&lt;/code&gt;. There is no separate download to place, and the launcher finds it there.&lt;/p&gt;
+&lt;p&gt;If Windows reports a missing runtime, run &lt;code&gt;XSEmuLauncher/bin/vc_redist.x64.exe&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;Updates: Settings → Updates checks this repository&#39;s releases and updates the launcher and XSEmu Core separately. Each asset is checked against the SHA-256 below before it is used, the previous copy is kept until the new one has started, and nothing updates while a game or a warm-up runs.&lt;/p&gt;
+&lt;h2&gt;Assets&lt;/h2&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;File&lt;/th&gt;
+&lt;th&gt;What it is&lt;/th&gt;
+&lt;th&gt;SHA-256&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;XSEmuLauncher-windows.zip&lt;/td&gt;
+&lt;td&gt;The launcher, Qt 6 / MSVC x64, with XSEmu Core in &lt;code&gt;core/&lt;/code&gt;&lt;/td&gt;
+&lt;td&gt;&lt;code&gt;5b57056b40225213137d7864efce03192c2d3d0095d2eb5fd802a7c754a40578&lt;/code&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;XSEmuCore-windows.zip&lt;/td&gt;
+&lt;td&gt;XSEmu Core alone, for a Core update&lt;/td&gt;
+&lt;td&gt;&lt;code&gt;377e47ffd40765711d2974dcca663d252fb6c0443cf349314f06e79768679c2a&lt;/code&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h2&gt;Source and licence&lt;/h2&gt;
+&lt;p&gt;The source is this repository at tag &lt;code&gt;v0.1.1-pre.3&lt;/code&gt;: &lt;strong&gt;GPL-3.0-or-later&lt;/strong&gt; (&lt;code&gt;LICENSE&lt;/code&gt;), and every file the project took from elsewhere, with its licence and how it is used, is listed in &lt;code&gt;THIRD_PARTY.md&lt;/code&gt;. Of those, the GPL-3.0 units that ship inside XSEmu Core are &lt;code&gt;crates/xcl-cgbj/&lt;/code&gt; (CGBJ&#39;s shader translator, copied at &lt;code&gt;f4b48ad&lt;/code&gt;, GPL-3.0-or-later, with &lt;code&gt;PROVENANCE.md&lt;/code&gt; and &lt;code&gt;PROVENANCE.sha256&lt;/code&gt;) and the parts of the D3D12 runtime ported from VIctory and its forks (&lt;code&gt;title_gta6.rs&lt;/code&gt;, &lt;code&gt;title_gta6_ambient.rs&lt;/code&gt;, &lt;code&gt;image_writeback.rs&lt;/code&gt;, &lt;code&gt;pso_manifest.rs&lt;/code&gt;, &lt;code&gt;pso_sched.rs&lt;/code&gt;, &lt;code&gt;warm_children.rs&lt;/code&gt;, each file&#39;s header naming its source commit), plus the XMA2 decoder after FFmpeg&#39;s &lt;code&gt;wmaprodec.c&lt;/code&gt; under the LGPL-2.1. The launcher ships Qt 6 under the LGPL-3.0 and Microsoft&#39;s DXC (&lt;code&gt;dxcompiler.dll&lt;/code&gt;, &lt;code&gt;dxil.dll&lt;/code&gt;) under its own licence. The corresponding source for everything GPL is this repository at the tag above. No game files, keys or saves are included, and none are downloaded.&lt;/p&gt;</content>
+    <author>
+      <name>github-actions[bot]</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/1468767195/v0.1.1-pre.2</id>
+    <updated>2026-11-27T22:56:26Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/zortos293/XSEmu/releases/tag/v0.1.1-pre.2"/>
+    <title>XSEmu 0.1.1-pre.2</title>
+    <content type="html">&lt;h1&gt;XSEmu 0.1.1-pre.2&lt;/h1&gt;
+&lt;p&gt;The launcher and XSEmu Core, built from this tag by the release workflow.&lt;/p&gt;
+&lt;h2&gt;Install&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;Unzip &lt;strong&gt;XSEmuLauncher-windows.zip&lt;/strong&gt; anywhere; it holds &lt;code&gt;XSEmuLauncher/bin/&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Start &lt;code&gt;XSEmuLauncher/bin/XSEmuLauncher.exe&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Add your game folder in the launcher and press Play.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;XSEmu Core is inside the launcher: &lt;code&gt;XSEmuLauncher/bin/core/XSEmu.exe&lt;/code&gt;. There is no separate download to place, and the launcher finds it there.&lt;/p&gt;
+&lt;p&gt;If Windows reports a missing runtime, run &lt;code&gt;XSEmuLauncher/bin/vc_redist.x64.exe&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;Updates: Settings → Updates checks this repository&#39;s releases and updates the launcher and XSEmu Core separately. Each asset is checked against the SHA-256 below before it is used, the previous copy is kept until the new one has started, and nothing updates while a game or a warm-up runs.&lt;/p&gt;
+&lt;h2&gt;Assets&lt;/h2&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;File&lt;/th&gt;
+&lt;th&gt;What it is&lt;/th&gt;
+&lt;th&gt;SHA-256&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;XSEmuLauncher-windows.zip&lt;/td&gt;
+&lt;td&gt;The launcher, Qt 6 / MSVC x64, with XSEmu Core in &lt;code&gt;core/&lt;/code&gt;&lt;/td&gt;
+&lt;td&gt;&lt;code&gt;6f94c1d8a07a215776f69a8a21b793e9db2166dfa212055153f244c7a5866f4b&lt;/code&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;XSEmuCore-windows.zip&lt;/td&gt;
+&lt;td&gt;XSEmu Core alone, for a Core update&lt;/td&gt;
+&lt;td&gt;&lt;code&gt;fd38c2f8a22d98a39321b546b6b11a6c84793c363d821799f715515583995879&lt;/code&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h2&gt;Source and licence&lt;/h2&gt;
+&lt;p&gt;The source is this repository at tag &lt;code&gt;v0.1.1-pre.2&lt;/code&gt;: &lt;strong&gt;GPL-3.0-or-later&lt;/strong&gt; (&lt;code&gt;LICENSE&lt;/code&gt;), and every file the project took from elsewhere, with its licence and how it is used, is listed in &lt;code&gt;THIRD_PARTY.md&lt;/code&gt;. Of those, the GPL-3.0 units that ship inside XSEmu Core are &lt;code&gt;crates/xcl-cgbj/&lt;/code&gt; (CGBJ&#39;s shader translator, copied at &lt;code&gt;f4b48ad&lt;/code&gt;, GPL-3.0-or-later, with &lt;code&gt;PROVENANCE.md&lt;/code&gt; and &lt;code&gt;PROVENANCE.sha256&lt;/code&gt;) and the parts of the D3D12 runtime ported from VIctory and its forks (&lt;code&gt;title_gta6.rs&lt;/code&gt;, &lt;code&gt;title_gta6_ambient.rs&lt;/code&gt;, &lt;code&gt;image_writeback.rs&lt;/code&gt;, &lt;code&gt;pso_manifest.rs&lt;/code&gt;, &lt;code&gt;pso_sched.rs&lt;/code&gt;, &lt;code&gt;warm_children.rs&lt;/code&gt;, each file&#39;s header naming its source commit), plus the XMA2 decoder after FFmpeg&#39;s &lt;code&gt;wmaprodec.c&lt;/code&gt; under the LGPL-2.1. The launcher ships Qt 6 under the LGPL-3.0 and Microsoft&#39;s DXC (&lt;code&gt;dxcompiler.dll&lt;/code&gt;, &lt;code&gt;dxil.dll&lt;/code&gt;) under its own licence. The corresponding source for everything GPL is this repository at the tag above. No game files, keys or saves are included, and none are downloaded.&lt;/p&gt;</content>
+    <author>
+      <name>github-actions[bot]</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/1468767195/v0.1.1-pre.1</id>
+    <updated>2026-11-27T22:53:02Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/zortos293/XSEmu/releases/tag/v0.1.1-pre.1"/>
+    <title>XSEmu 0.1.1-pre.1</title>
+    <content type="html">&lt;h1&gt;XSEmu 0.1.1-pre.1&lt;/h1&gt;
+&lt;p&gt;The launcher and XSEmu Core, built from this tag by the release workflow.&lt;/p&gt;
+&lt;h2&gt;Install&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;Unzip &lt;strong&gt;XSEmuLauncher-windows.zip&lt;/strong&gt; anywhere; it holds &lt;code&gt;XSEmuLauncher/bin/&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Start &lt;code&gt;XSEmuLauncher/bin/XSEmuLauncher.exe&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Add your game folder in the launcher and press Play.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;XSEmu Core is inside the launcher: &lt;code&gt;XSEmuLauncher/bin/core/XSEmu.exe&lt;/code&gt;. There is no separate download to place, and the launcher finds it there.&lt;/p&gt;
+&lt;p&gt;If Windows reports a missing runtime, run &lt;code&gt;XSEmuLauncher/bin/vc_redist.x64.exe&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;Updates: Settings → Updates checks this repository&#39;s releases and updates the launcher and XSEmu Core separately. Each asset is checked against the SHA-256 below before it is used, the previous copy is kept until the new one has started, and nothing updates while a game or a warm-up runs.&lt;/p&gt;
+&lt;h2&gt;Assets&lt;/h2&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;File&lt;/th&gt;
+&lt;th&gt;What it is&lt;/th&gt;
+&lt;th&gt;SHA-256&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;XSEmuLauncher-windows.zip&lt;/td&gt;
+&lt;td&gt;The launcher, Qt 6 / MSVC x64, with XSEmu Core in &lt;code&gt;core/&lt;/code&gt;&lt;/td&gt;
+&lt;td&gt;&lt;code&gt;aed45d68a700d9b52cc00d8acf990f9aa6eaeae8a54c29c8768861a491d24bdf&lt;/code&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;XSEmuCore-windows.zip&lt;/td&gt;
+&lt;td&gt;XSEmu Core alone, for a Core update&lt;/td&gt;
+&lt;td&gt;&lt;code&gt;4ca878609fe5fc4d42f59c40b39e2a97ad91c69f66b350e301f8580ebb2d529f&lt;/code&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h2&gt;Source and licence&lt;/h2&gt;
+&lt;p&gt;The source is this repository at tag &lt;code&gt;v0.1.1-pre.1&lt;/code&gt;: &lt;strong&gt;GPL-3.0-or-later&lt;/strong&gt; (&lt;code&gt;LICENSE&lt;/code&gt;), and every file the project took from elsewhere, with its licence and how it is used, is listed in &lt;code&gt;THIRD_PARTY.md&lt;/code&gt;. Of those, the GPL-3.0 units that ship inside XSEmu Core are &lt;code&gt;crates/xcl-cgbj/&lt;/code&gt; (CGBJ&#39;s shader translator, copied at &lt;code&gt;f4b48ad&lt;/code&gt;, GPL-3.0-or-later, with &lt;code&gt;PROVENANCE.md&lt;/code&gt; and &lt;code&gt;PROVENANCE.sha256&lt;/code&gt;) and the parts of the D3D12 runtime ported from VIctory and its forks (&lt;code&gt;title_gta6.rs&lt;/code&gt;, &lt;code&gt;title_gta6_ambient.rs&lt;/code&gt;, &lt;code&gt;image_writeback.rs&lt;/code&gt;, &lt;code&gt;pso_manifest.rs&lt;/code&gt;, &lt;code&gt;pso_sched.rs&lt;/code&gt;, &lt;code&gt;warm_children.rs&lt;/code&gt;, each file&#39;s header naming its source commit), plus the XMA2 decoder after FFmpeg&#39;s &lt;code&gt;wmaprodec.c&lt;/code&gt; under the LGPL-2.1. The launcher ships Qt 6 under the LGPL-3.0 and Microsoft&#39;s DXC (&lt;code&gt;dxcompiler.dll&lt;/code&gt;, &lt;code&gt;dxil.dll&lt;/code&gt;) under its own licence. The corresponding source for everything GPL is this repository at the tag above. No game files, keys or saves are included, and none are downloaded.&lt;/p&gt;</content>
+    <author>
+      <name>github-actions[bot]</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/1468767195/v0.1.0-pre.1</id>
+    <updated>2026-11-27T14:34:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/zortos293/XSEmu/releases/tag/v0.1.0-pre.1"/>
+    <title>XSEmu 0.1.0-pre.1</title>
+    <content type="html">&lt;h1&gt;XSEmu 0.1.0-pre.1&lt;/h1&gt;
+&lt;p&gt;An early, experimental test build. XSEmu runs Xbox Series games on a Windows PC with Direct3D 12. It is based on &lt;a href=&quot;https://github.com/xcl-dev/xcl&quot;&gt;XCL&lt;/a&gt;. XSEmu Launcher is its desktop front end: a game library, per-game settings and one-click Play.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;This is a pre-release for testing, not a finished emulator.&lt;/strong&gt; Expect crashes, missing graphics and long shader stalls.&lt;/p&gt;
+&lt;h2&gt;What you need&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Windows 10 or 11, 64-bit.&lt;/li&gt;
+&lt;li&gt;A Direct3D 12 GPU with current drivers. This build was tested on one PC with an NVIDIA GeForce RTX 3080, so other GPUs are untested.&lt;/li&gt;
+&lt;li&gt;Plenty of RAM. In testing the game process used more than 11 GB.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Your own, legally obtained copy of the game.&lt;/strong&gt; No game files, keys, saves or other game data are included, and none are downloaded.&lt;/li&gt;
+&lt;li&gt;BCPack-compressed textures need the BCPack tables at &lt;code&gt;%LOCALAPPDATA%\XCL\bcpack-tables.bin&lt;/code&gt;. They aren&#39;t included, and without them those textures stay undecoded.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;XSEmu runs &lt;strong&gt;offline only&lt;/strong&gt;. Network access is off, and store queries answer with the store&#39;s network error, so no licence is faked.&lt;/p&gt;
+&lt;h2&gt;Install&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;Unzip &lt;strong&gt;XSEmuLauncher-windows.zip&lt;/strong&gt; anywhere.&lt;/li&gt;
+&lt;li&gt;Put &lt;strong&gt;XSEmu.exe&lt;/strong&gt; in the zip&#39;s &lt;code&gt;bin&lt;/code&gt; folder, next to &lt;code&gt;XSEmuLauncher.exe&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Start &lt;code&gt;bin\XSEmuLauncher.exe&lt;/code&gt;, add your game folder and press Play. If the launcher can&#39;t find XSEmu.exe, it asks where it is and remembers the answer.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;If Windows says a runtime is missing, run &lt;code&gt;bin\vc_redist.x64.exe&lt;/code&gt;.&lt;/p&gt;
+&lt;h2&gt;What&#39;s in this build&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Run profile.&lt;/strong&gt; Settings → Run profile holds the environment XSEmu starts with, one &lt;code&gt;KEY=VALUE&lt;/code&gt; per line, and its defaults are the switches used in testing. A game can have its own profile in its details page.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Offline defaults.&lt;/strong&gt; Offline mode and the store&#39;s offline answer are on.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;One game at a time.&lt;/strong&gt; The launcher won&#39;t start a second XSEmu while one is running.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Third-party runners.&lt;/strong&gt; The Runners page can download and build other community runners from source. Nothing is installed unless you click Install, and none come with this release.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Known issues&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Warm-up is broken, so don&#39;t use it.&lt;/strong&gt; The launcher&#39;s shader warm-up exits after a few seconds without building anything and reports &quot;Warm-up failed&quot;. Play builds shaders while the game runs, so skip Warm-up. A later build hides it.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Starting a game from the launcher wasn&#39;t verified for this release.&lt;/strong&gt; The launcher&#39;s screens were checked by hand, and this XSEmu.exe was tested in direct game runs.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;GTA VI&lt;/strong&gt; reaches the game world, but the world renders unlit, and many effects are missing or wrong. Expect stalls while shaders build.&lt;/li&gt;
+&lt;li&gt;Display mode and adapter choices in Settings → Graphics are greyed out while the run profile sets them. The default profile does.&lt;/li&gt;
+&lt;li&gt;Fullscreen start, stretch scaling and low-latency present are not in this XSEmu build yet.&lt;/li&gt;
+&lt;li&gt;Only one game, on one PC, has been run with this build.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Assets&lt;/h2&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;File&lt;/th&gt;
+&lt;th&gt;What it is&lt;/th&gt;
+&lt;th&gt;SHA-256&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;XSEmuLauncher-windows.zip&lt;/td&gt;
+&lt;td&gt;The launcher, Qt 6 / MSVC x64, built by this repository&#39;s CI from the tagged commit&lt;/td&gt;
+&lt;td&gt;&lt;code&gt;f9e4513d8e8faf9293ca801b05ba1ac675e9546f0b22a69c63de18e262e2a8e6&lt;/code&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;XSEmu.exe&lt;/td&gt;
+&lt;td&gt;The emulator, built from the tagged commit&#39;s emulator source (the commit also renames a few program names in messages and docs)&lt;/td&gt;
+&lt;td&gt;&lt;code&gt;a23f570c4c68cf73e1a6c99209b6b134b85fd13fb953cc7e61026d657f16810b&lt;/code&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;XSEmu.exe has GTA VI-specific compatibility code that only runs for that game&#39;s title id: a short code pattern to find the game&#39;s watchdog, and the names of some of its shader passes. It contains no game assets.&lt;/p&gt;
+&lt;h2&gt;Source and licences&lt;/h2&gt;
+&lt;p&gt;The source for both files is this repository at the tag &lt;code&gt;v0.1.0-pre.1&lt;/code&gt; (commit &lt;code&gt;aeb15f96b051951a48031932e74b8e7fd7a5f053&lt;/code&gt;).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;XSEmu is licensed GPL-3.0-or-later from commit &lt;code&gt;45075775290a7cf228cd3dbb3fd8ba62108d074a&lt;/code&gt; on&lt;/strong&gt; (&lt;a class=&quot;issue-link js-issue-link&quot; data-error-text=&quot;Failed to load title&quot; data-id=&quot;6647974974&quot; data-permission-text=&quot;Title is private&quot; data-url=&quot;https://github.com/zortos293/XSEmu/issues/24&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/zortos293/XSEmu/pull/24/hovercard&quot; href=&quot;https://github.com/zortos293/XSEmu/pull/24&quot;&gt;#24&lt;/a&gt;). XCL, which XSEmu is based on, moved from GPL-2.0-only to GPL-3.0-or-later on 27 November 2026 in &lt;a href=&quot;https://github.com/xcl-dev/xcl/commit/06f90c1986f43698d0405eff3c2ab0af230e1ed9&quot;&gt;xcl-dev/xcl@06f90c1&lt;/a&gt;, and XSEmu followed. The tagged commit still carries the old GPL-2.0-only declaration; the same code is available under GPL-3.0-or-later at &lt;code&gt;45075775290a&lt;/code&gt; and later. Third-party sources and their licences are listed in &lt;code&gt;THIRD_PARTY.md&lt;/code&gt;.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;XSEmu.exe contains code under GPL-3.0-or-later&lt;/strong&gt;, ported from forks of &lt;a href=&quot;https://github.com/Marvisak/VIctory&quot;&gt;VIctory&lt;/a&gt;, including the cool_fox / CGBJ re-upload:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;crates/xcl/src/hle/d3d12x/title_gta6_ambient.rs&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;image_writeback.rs&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;marked sections of &lt;code&gt;title_gta6.rs&lt;/code&gt;, &lt;code&gt;pso_manifest.rs&lt;/code&gt;, &lt;code&gt;pso_sched.rs&lt;/code&gt; and &lt;code&gt;warm_children.rs&lt;/code&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Each of these files or sections names its source and carries its GPL-3.0-or-later notice. An earlier version of these notes said this code sat in a GPL-2.0-only tree and that the licensing was unsettled. Upstream&#39;s relicense resolves that: XCL and XSEmu are now GPL-3.0-or-later, the same licence as this code.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;XSEmu Launcher&lt;/strong&gt; is GPL-3.0-or-later from &lt;code&gt;45075775290a&lt;/code&gt; on, like the rest of the repository (the About page in this build still says GPL-2.0), and contains no code from the VIctory forks. It ships Qt 6 libraries under Qt&#39;s open-source licence (LGPL-3.0) and Microsoft&#39;s DXC (&lt;code&gt;dxcompiler.dll&lt;/code&gt;, &lt;code&gt;dxil.dll&lt;/code&gt;) and Visual C++ runtime installer under their own licences.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;XSEmu is not affiliated with Microsoft, Xbox or any game publisher.&lt;/p&gt;</content>
+    <author>
+      <name>capy-ai[bot]</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/in/1915919?s=60&amp;v=4"/>
+  </entry>
+</feed>

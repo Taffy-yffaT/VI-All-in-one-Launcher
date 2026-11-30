@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" xml:lang="en-US">
+  <id>tag:github.com,2008:https://github.com/LooperSalty/AnyXboxX/releases</id>
+  <link type="text/html" rel="alternate" href="https://github.com/LooperSalty/AnyXboxX/releases"/>
+  <link type="application/atom+xml" rel="self" href="https://github.com/LooperSalty/AnyXboxX/releases.atom"/>
+  <title>Release notes from AnyXboxX</title>
+  <updated>2026-11-27T22:57:55Z</updated>
+  <entry>
+    <id>tag:github.com,2008:Repository/1466028817/launcher-v0.3.1</id>
+    <updated>2026-11-27T22:58:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/LooperSalty/AnyXboxX/releases/tag/launcher-v0.3.1"/>
+    <title>AnyXboxX launcher 0.3.1</title>
+    <content type="html">&lt;p&gt;Launcher &lt;strong&gt;0.3.1&lt;/strong&gt; (&lt;code&gt;crates/anyxboxx-launcher&lt;/code&gt;, branch &lt;code&gt;main&lt;/code&gt;, commit &lt;code&gt;4bfb5bd8&lt;/code&gt;). Same install as &lt;a href=&quot;https://github.com/LooperSalty/AnyXboxX/releases/tag/launcher-v0.3.0&quot;&gt;0.3.0&lt;/a&gt;; check the exe against &lt;code&gt;anyxboxx-launcher.exe.sha256&lt;/code&gt;.&lt;/p&gt;
+&lt;h2&gt;Fixed&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;&quot;AnyXboxX folder not found ... pass --victory-exe &quot;&lt;/strong&gt; when the launcher is not inside a clone (&lt;a class=&quot;issue-link js-issue-link&quot; data-error-text=&quot;Failed to load title&quot; data-id=&quot;6655699807&quot; data-permission-text=&quot;Title is private&quot; data-url=&quot;https://github.com/LooperSalty/AnyXboxX/issues/561&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/LooperSalty/AnyXboxX/pull/561/hovercard&quot; href=&quot;https://github.com/LooperSalty/AnyXboxX/pull/561&quot;&gt;#561&lt;/a&gt;). The launcher now:
+&lt;ul&gt;
+&lt;li&gt;looks in the usual places on its own (the folder next to it, &lt;code&gt;AnyXboxX*&lt;/code&gt; folders beside it, &lt;code&gt;%USERPROFILE%\AnyXboxX&lt;/code&gt;, Documents, Desktop, Downloads, &lt;code&gt;source\repos&lt;/code&gt;);&lt;/li&gt;
+&lt;li&gt;lets you pick the clone in &lt;strong&gt;Setup → AnyXboxX folder&lt;/strong&gt; (Browse...), remembered for next time, and checks that it really is a clone (it must hold &lt;code&gt;third_party\victory\Cargo.toml&lt;/code&gt;);&lt;/li&gt;
+&lt;li&gt;says what to do when nothing is found, and opens Setup.&lt;br&gt;
+You still need a clone of the repository: &lt;code&gt;git clone https://github.com/LooperSalty/AnyXboxX&lt;/code&gt;, then &lt;code&gt;git submodule update --init&lt;/code&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;File manifest&lt;/strong&gt;: the text now says it only checks that your copy is intact. It is &lt;strong&gt;not needed to play&lt;/strong&gt; and takes about 20 minutes for 130 GB: you can skip it.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Everything from &lt;a href=&quot;https://github.com/LooperSalty/AnyXboxX/releases/tag/launcher-v0.3.0&quot;&gt;0.3.0&lt;/a&gt; (NVIDIA DLSS and Frame Generation 2x) is included.&lt;/p&gt;</content>
+    <author>
+      <name>LooperSalty</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/106304476?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/1466028817/launcher-v0.3.0</id>
+    <updated>2026-11-27T22:35:39Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/LooperSalty/AnyXboxX/releases/tag/launcher-v0.3.0"/>
+    <title>AnyXboxX launcher 0.3.0</title>
+    <content type="html">&lt;p&gt;Launcher &lt;strong&gt;0.3.0&lt;/strong&gt; (&lt;code&gt;crates/anyxboxx-launcher&lt;/code&gt;, branch &lt;code&gt;main&lt;/code&gt;, commit &lt;code&gt;ac4efc9e&lt;/code&gt;). Same install as before: put &lt;code&gt;anyxboxx-launcher.exe&lt;/code&gt; in an up-to-date clone (&lt;code&gt;git pull&lt;/code&gt;, &lt;code&gt;git submodule update --init&lt;/code&gt;) and check it against &lt;code&gt;anyxboxx-launcher.exe.sha256&lt;/code&gt;. The launcher builds VIctory from your clone, so &lt;code&gt;git pull&lt;/code&gt; also brings every game-side change below.&lt;/p&gt;
+&lt;h2&gt;New since 0.2.1&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;NVIDIA DLSS&lt;/strong&gt; (&lt;a class=&quot;issue-link js-issue-link&quot; data-error-text=&quot;Failed to load title&quot; data-id=&quot;6655144265&quot; data-permission-text=&quot;Title is private&quot; data-url=&quot;https://github.com/LooperSalty/AnyXboxX/issues/557&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/LooperSalty/AnyXboxX/pull/557/hovercard&quot; href=&quot;https://github.com/LooperSalty/AnyXboxX/pull/557&quot;&gt;#557&lt;/a&gt;): a DLSS panel on the Play page. Super Resolution (Quality, Balanced, Performance, Ultra Performance, DLAA) and &lt;strong&gt;Frame Generation 2x&lt;/strong&gt; with Reflex, through NVIDIA Streamline 2.14.16. Download the Streamline SDK from NVIDIA&#39;s releases page yourself and pick its &lt;code&gt;bin\x64&lt;/code&gt; folder: no NVIDIA file ships with AnyXboxX, and the launcher checks every DLL&#39;s NVIDIA signature before use. Measured on an RTX 4070 SUPER, Series X, 1080p: 29.4 fps rendered, about 58 shown. Guide: &lt;a href=&quot;https://github.com/LooperSalty/AnyXboxX/blob/main/docs/dlss.md&quot;&gt;docs/dlss.md&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;The launcher window is drawn with Direct3D 12 on Windows (fixes the window that never opened on some machines, &lt;a class=&quot;issue-link js-issue-link&quot; data-error-text=&quot;Failed to load title&quot; data-id=&quot;6639791073&quot; data-permission-text=&quot;Title is private&quot; data-url=&quot;https://github.com/LooperSalty/AnyXboxX/issues/483&quot; data-hovercard-type=&quot;issue&quot; data-hovercard-url=&quot;/LooperSalty/AnyXboxX/issues/483/hovercard&quot; href=&quot;https://github.com/LooperSalty/AnyXboxX/issues/483&quot;&gt;#483&lt;/a&gt;).&lt;/li&gt;
+&lt;li&gt;The Play page shows the title&#39;s saves folder.&lt;/li&gt;
+&lt;li&gt;8 GB and 12 GB card presets cap the title&#39;s textures (&lt;code&gt;VICTORY_TEXTURE_MAX_SIZE&lt;/code&gt;).&lt;/li&gt;
+&lt;li&gt;Game side, from the clone: the 23 pull requests tested together in &lt;a class=&quot;issue-link js-issue-link&quot; data-error-text=&quot;Failed to load title&quot; data-id=&quot;6653240964&quot; data-permission-text=&quot;Title is private&quot; data-url=&quot;https://github.com/LooperSalty/AnyXboxX/issues/545&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/LooperSalty/AnyXboxX/pull/545/hovercard&quot; href=&quot;https://github.com/LooperSalty/AnyXboxX/pull/545&quot;&gt;#545&lt;/a&gt; (shader, GPU and performance fixes), copies by address give their card memory back (&lt;a class=&quot;issue-link js-issue-link&quot; data-error-text=&quot;Failed to load title&quot; data-id=&quot;6654403469&quot; data-permission-text=&quot;Title is private&quot; data-url=&quot;https://github.com/LooperSalty/AnyXboxX/issues/549&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/LooperSalty/AnyXboxX/pull/549/hovercard&quot; href=&quot;https://github.com/LooperSalty/AnyXboxX/pull/549&quot;&gt;#549&lt;/a&gt;), and the PE loader checks the image layout before reserving memory (&lt;a class=&quot;issue-link js-issue-link&quot; data-error-text=&quot;Failed to load title&quot; data-id=&quot;6653222490&quot; data-permission-text=&quot;Title is private&quot; data-url=&quot;https://github.com/LooperSalty/AnyXboxX/issues/544&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/LooperSalty/AnyXboxX/pull/544/hovercard&quot; href=&quot;https://github.com/LooperSalty/AnyXboxX/pull/544&quot;&gt;#544&lt;/a&gt;).&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Only the Windows + NVIDIA profile is measured. The first run after an update recompiles shaders and pipelines: judge the speed on the second run.&lt;/p&gt;</content>
+    <author>
+      <name>LooperSalty</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/106304476?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/1466028817/launcher-v0.2.1</id>
+    <updated>2026-11-27T01:21:49Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/LooperSalty/AnyXboxX/releases/tag/launcher-v0.2.1"/>
+    <title>AnyXboxX launcher 0.2.1</title>
+    <content type="html">&lt;p&gt;Launcher &lt;strong&gt;0.2.1&lt;/strong&gt; (&lt;code&gt;crates/anyxboxx-launcher&lt;/code&gt;, branch &lt;code&gt;main&lt;/code&gt;, commit &lt;code&gt;b62053fe&lt;/code&gt;). Same install as &lt;a href=&quot;https://github.com/LooperSalty/AnyXboxX/releases/tag/launcher-v0.2.0&quot;&gt;0.2.0&lt;/a&gt;: put &lt;code&gt;anyxboxx-launcher.exe&lt;/code&gt; in an up-to-date clone (&lt;code&gt;git pull&lt;/code&gt;, &lt;code&gt;git submodule update --init&lt;/code&gt;) and check it against &lt;code&gt;anyxboxx-launcher.exe.sha256&lt;/code&gt;.&lt;/p&gt;
+&lt;div class=&quot;markdown-alert markdown-alert-important&quot;&gt;&lt;p class=&quot;markdown-alert-title&quot;&gt;&lt;svg data-component=&quot;Octicon&quot; class=&quot;octicon octicon-report mr-2&quot; viewBox=&quot;0 0 16 16&quot; version=&quot;1.1&quot; width=&quot;16&quot; height=&quot;16&quot; aria-hidden=&quot;true&quot;&gt;&lt;path d=&quot;M0 1.75C0 .784.784 0 1.75 0h12.5C15.216 0 16 .784 16 1.75v9.5A1.75 1.75 0 0 1 14.25 13H8.06l-2.573 2.573A1.458 1.458 0 0 1 3 14.543V13H1.75A1.75 1.75 0 0 1 0 11.25Zm1.75-.25a.25.25 0 0 0-.25.25v9.5c0 .138.112.25.25.25h2a.75.75 0 0 1 .75.75v2.19l2.72-2.72a.749.749 0 0 1 .53-.22h6.5a.25.25 0 0 0 .25-.25v-9.5a.25.25 0 0 0-.25-.25Zm7 2.25v2.5a.75.75 0 0 1-1.5 0v-2.5a.75.75 0 0 1 1.5 0ZM9 9a1 1 0 1 1-2 0 1 1 0 0 1 2 0Z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;Important&lt;/p&gt;&lt;p&gt;Still seeing &lt;code&gt;error: unexpected argument &#39;F:\GTA6\anim.rpf&#39; found&lt;/code&gt; under &quot;Warming the shader cache&quot;? You are on launcher 0.1.0: replace the exe with this one and update your clone.&lt;/p&gt;
+&lt;/div&gt;
+&lt;h2&gt;New since 0.2.0&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;8 landing threads on 24+ logical CPUs&lt;/strong&gt; (&lt;a class=&quot;issue-link js-issue-link&quot; data-error-text=&quot;Failed to load title&quot; data-id=&quot;6637698840&quot; data-permission-text=&quot;Title is private&quot; data-url=&quot;https://github.com/LooperSalty/AnyXboxX/issues/469&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/LooperSalty/AnyXboxX/pull/469/hovercard&quot; href=&quot;https://github.com/LooperSalty/AnyXboxX/pull/469&quot;&gt;#469&lt;/a&gt;). Measured on an i7-13700KF + RTX 4070 SUPER, Series X, 1080p: 5,000-7,000 draws a frame 17.1 -&amp;gt; 22.0 fps, over 7,000 draws 14.6 -&amp;gt; 17.8 fps, the 10th percentile 10.4 -&amp;gt; 16.1 fps; lighter scenes unchanged. 16-23 logical CPUs keep 6.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Driving keys&lt;/strong&gt; (&lt;a class=&quot;issue-link js-issue-link&quot; data-error-text=&quot;Failed to load title&quot; data-id=&quot;6637779795&quot; data-permission-text=&quot;Title is private&quot; data-url=&quot;https://github.com/LooperSalty/AnyXboxX/issues/470&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/LooperSalty/AnyXboxX/pull/470/hovercard&quot; href=&quot;https://github.com/LooperSalty/AnyXboxX/pull/470&quot;&gt;#470&lt;/a&gt;): &lt;strong&gt;Space&lt;/strong&gt; accelerates and &lt;strong&gt;Left Shift&lt;/strong&gt; brakes or reverses, on every keyboard layout (the triggers&#39; Z/C keys and the mouse buttons still work).&lt;/li&gt;
+&lt;li&gt;README: the project is focused on NVIDIA; AMD cards work too, but less well (&lt;a class=&quot;issue-link js-issue-link&quot; data-error-text=&quot;Failed to load title&quot; data-id=&quot;6637796262&quot; data-permission-text=&quot;Title is private&quot; data-url=&quot;https://github.com/LooperSalty/AnyXboxX/issues/471&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/LooperSalty/AnyXboxX/pull/471/hovercard&quot; href=&quot;https://github.com/LooperSalty/AnyXboxX/pull/471&quot;&gt;#471&lt;/a&gt;).&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Controls (keyboard and mouse, no pad connected)&lt;/h2&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;&lt;/th&gt;
+&lt;th&gt;&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;Move&lt;/td&gt;
+&lt;td&gt;W A S D (Z Q S D on AZERTY)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Camera&lt;/td&gt;
+&lt;td&gt;mouse (click the game&#39;s picture first; F9 gives the mouse back), or I J K L&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Aim / fire&lt;/td&gt;
+&lt;td&gt;right / left mouse button&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Accelerate / brake, reverse&lt;/td&gt;
+&lt;td&gt;Space / Left Shift (or C / Z)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Confirm / back / menu&lt;/td&gt;
+&lt;td&gt;Enter / Backspace / Esc&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Overlay&lt;/td&gt;
+&lt;td&gt;F10&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;Only the Windows + NVIDIA profile is measured. The game caps itself at 30 fps.&lt;/p&gt;</content>
+    <author>
+      <name>LooperSalty</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/106304476?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/1466028817/launcher-v0.2.0</id>
+    <updated>2026-11-27T00:56:18Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/LooperSalty/AnyXboxX/releases/tag/launcher-v0.2.0"/>
+    <title>AnyXboxX launcher 0.2.0</title>
+    <content type="html">&lt;div class=&quot;markdown-alert markdown-alert-important&quot;&gt;&lt;p class=&quot;markdown-alert-title&quot;&gt;&lt;svg data-component=&quot;Octicon&quot; class=&quot;octicon octicon-report mr-2&quot; viewBox=&quot;0 0 16 16&quot; version=&quot;1.1&quot; width=&quot;16&quot; height=&quot;16&quot; aria-hidden=&quot;true&quot;&gt;&lt;path d=&quot;M0 1.75C0 .784.784 0 1.75 0h12.5C15.216 0 16 .784 16 1.75v9.5A1.75 1.75 0 0 1 14.25 13H8.06l-2.573 2.573A1.458 1.458 0 0 1 3 14.543V13H1.75A1.75 1.75 0 0 1 0 11.25Zm1.75-.25a.25.25 0 0 0-.25.25v9.5c0 .138.112.25.25.25h2a.75.75 0 0 1 .75.75v2.19l2.72-2.72a.749.749 0 0 1 .53-.22h6.5a.25.25 0 0 0 .25-.25v-9.5a.25.25 0 0 0-.25-.25Zm7 2.25v2.5a.75.75 0 0 1-1.5 0v-2.5a.75.75 0 0 1 1.5 0ZM9 9a1 1 0 1 1-2 0 1 1 0 0 1 2 0Z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;Important&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Seeing &lt;code&gt;error: unexpected argument &#39;F:\GTA6\anim.rpf&#39; found&lt;/code&gt; under &quot;Warming the shader cache&quot;?&lt;/strong&gt; That is launcher 0.1.0 on the new VIctory base. Update your clone (&lt;code&gt;git pull&lt;/code&gt;, then &lt;code&gt;git submodule update --init&lt;/code&gt;) and replace &lt;code&gt;anyxboxx-launcher.exe&lt;/code&gt; with this one.&lt;/p&gt;
+&lt;/div&gt;
+&lt;p&gt;Second prebuilt release of the &lt;strong&gt;AnyXboxX graphical launcher&lt;/strong&gt; (&lt;code&gt;crates/anyxboxx-launcher&lt;/code&gt;, branch &lt;code&gt;main&lt;/code&gt;, commit &lt;code&gt;4340aac1&lt;/code&gt;).&lt;/p&gt;
+&lt;p&gt;It checks your machine, verifies your game folder, builds VIctory, warms the shader cache and starts the game with the measured settings of &lt;code&gt;anyxboxx run&lt;/code&gt;. It contains no game file and never writes into the game folder.&lt;/p&gt;
+&lt;h2&gt;Install (short version)&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;Install &lt;a href=&quot;https://git-scm.com/&quot; rel=&quot;nofollow&quot;&gt;Git&lt;/a&gt;, &lt;a href=&quot;https://rustup.rs/&quot; rel=&quot;nofollow&quot;&gt;Rust (rustup)&lt;/a&gt; and Visual Studio 2022/2026 Build Tools with &quot;Desktop development with C++&quot;. The launcher builds VIctory from source the first time you press PLAY.&lt;/li&gt;
+&lt;li&gt;Clone the repository:
+&lt;div class=&quot;highlight highlight-source-powershell notranslate position-relative overflow-auto&quot; data-snippet-clipboard-copy-content=&quot;git clone https://github.com/LooperSalty/AnyXboxX.git
+cd AnyXboxX
+git submodule update --init&quot;&gt;&lt;pre&gt;git clone https:&lt;span class=&quot;pl-k&quot;&gt;//&lt;/span&gt;&lt;span class=&quot;pl-c1&quot;&gt;github.com&lt;/span&gt;&lt;span class=&quot;pl-k&quot;&gt;/&lt;/span&gt;LooperSalty&lt;span class=&quot;pl-k&quot;&gt;/&lt;/span&gt;AnyXboxX.git
+cd AnyXboxX
+git submodule update &lt;span class=&quot;pl-k&quot;&gt;--&lt;/span&gt;init&lt;/pre&gt;&lt;/div&gt;
+&lt;/li&gt;
+&lt;li&gt;Download &lt;code&gt;anyxboxx-launcher.exe&lt;/code&gt; below, check it (&lt;code&gt;Get-FileHash .\anyxboxx-launcher.exe&lt;/code&gt; must match &lt;code&gt;anyxboxx-launcher.exe.sha256&lt;/code&gt;), and put it &lt;strong&gt;inside the &lt;code&gt;AnyXboxX&lt;/code&gt; folder&lt;/strong&gt;. If you keep it elsewhere, set &lt;code&gt;ANYXBOXX_REPO&lt;/code&gt; to that folder.&lt;/li&gt;
+&lt;li&gt;Double-click it: &lt;strong&gt;Setup&lt;/strong&gt; → &lt;strong&gt;Game folder&lt;/strong&gt; (the folder holding your own &lt;code&gt;game_scarlett_master.exe&lt;/code&gt;, not provided) → &lt;strong&gt;PLAY&lt;/strong&gt;.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;The first run builds VIctory (several minutes) and compiles hundreds of pipelines (well under 1 fps for a while). Judge the speed on the second run.&lt;/p&gt;
+&lt;p&gt;Full guide: &lt;a href=&quot;https://github.com/LooperSalty/AnyXboxX/blob/main/docs/launcher.md&quot;&gt;docs/launcher.md&lt;/a&gt; · French: &lt;a href=&quot;https://github.com/LooperSalty/AnyXboxX/blob/main/docs/fr/lanceur.md&quot;&gt;docs/fr/lanceur.md&lt;/a&gt;.&lt;/p&gt;
+&lt;h2&gt;New: the Vice-Tay base, 24-30 fps in Full HD&lt;/h2&gt;
+&lt;p&gt;&lt;code&gt;third_party/victory&lt;/code&gt; now builds on &lt;a href=&quot;https://github.com/TaynanGT/Vice-Tay&quot;&gt;Vice-Tay&lt;/a&gt; (&lt;a class=&quot;issue-link js-issue-link&quot; data-error-text=&quot;Failed to load title&quot; data-id=&quot;6636326615&quot; data-permission-text=&quot;Title is private&quot; data-url=&quot;https://github.com/LooperSalty/AnyXboxX/issues/454&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/LooperSalty/AnyXboxX/pull/454/hovercard&quot; href=&quot;https://github.com/LooperSalty/AnyXboxX/pull/454&quot;&gt;#454&lt;/a&gt;), and the launcher follows it:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Full HD by default&lt;/strong&gt; (&lt;a class=&quot;issue-link js-issue-link&quot; data-error-text=&quot;Failed to load title&quot; data-id=&quot;6636993631&quot; data-permission-text=&quot;Title is private&quot; data-url=&quot;https://github.com/LooperSalty/AnyXboxX/issues/460&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/LooperSalty/AnyXboxX/pull/460/hovercard&quot; href=&quot;https://github.com/LooperSalty/AnyXboxX/pull/460&quot;&gt;#460&lt;/a&gt;): the Resolution option now sets &lt;code&gt;VICTORY_OUTPUT&lt;/code&gt;, the size the title really renders at (it used to keep the 4K a Series X wrote in its settings). 1920x1080 renders at 1280x720 inside instead of 2560x1440.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Bigger worker pools on 16+ logical CPUs&lt;/strong&gt; (&lt;a class=&quot;issue-link js-issue-link&quot; data-error-text=&quot;Failed to load title&quot; data-id=&quot;6637071916&quot; data-permission-text=&quot;Title is private&quot; data-url=&quot;https://github.com/LooperSalty/AnyXboxX/issues/462&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/LooperSalty/AnyXboxX/pull/462/hovercard&quot; href=&quot;https://github.com/LooperSalty/AnyXboxX/pull/462&quot;&gt;#462&lt;/a&gt;): list translation 12 threads, memory updates 8, landing 6 (instead of 8/6/4). On an i7-13700KF: 19.6 -&amp;gt; 23.8 fps median in the world.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Warm step fixed&lt;/strong&gt; (&lt;a class=&quot;issue-link js-issue-link&quot; data-error-text=&quot;Failed to load title&quot; data-id=&quot;6637200209&quot; data-permission-text=&quot;Title is private&quot; data-url=&quot;https://github.com/LooperSalty/AnyXboxX/issues/464&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/LooperSalty/AnyXboxX/pull/464/hovercard&quot; href=&quot;https://github.com/LooperSalty/AnyXboxX/pull/464&quot;&gt;#464&lt;/a&gt;): Vice-Tay&#39;s &lt;code&gt;victory warm&lt;/code&gt; takes no archives (it remakes the pipelines earlier runs noted); the step no longer fails with &lt;code&gt;unexpected argument &#39;F:\GTA6\anim.rpf&#39;&lt;/code&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;And in VIctory, built by the launcher from your clone:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Overlay&lt;/strong&gt; (F10) with per-core CPU bars and the worker pools&#39; parallelism (lists, landing, submission thread, pipeline workers) (&lt;a class=&quot;issue-link js-issue-link&quot; data-error-text=&quot;Failed to load title&quot; data-id=&quot;6636769462&quot; data-permission-text=&quot;Title is private&quot; data-url=&quot;https://github.com/LooperSalty/AnyXboxX/issues/455&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/LooperSalty/AnyXboxX/pull/455/hovercard&quot; href=&quot;https://github.com/LooperSalty/AnyXboxX/pull/455&quot;&gt;#455&lt;/a&gt;).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Mouse camera&lt;/strong&gt; again (&lt;a class=&quot;issue-link js-issue-link&quot; data-error-text=&quot;Failed to load title&quot; data-id=&quot;6636997228&quot; data-permission-text=&quot;Title is private&quot; data-url=&quot;https://github.com/LooperSalty/AnyXboxX/issues/461&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/LooperSalty/AnyXboxX/pull/461/hovercard&quot; href=&quot;https://github.com/LooperSalty/AnyXboxX/pull/461&quot;&gt;#461&lt;/a&gt;): click the game&#39;s picture to give it the mouse, F9 to take it back; right button aims, left button fires; &lt;code&gt;VICTORY_MOUSE&lt;/code&gt; scales it.&lt;/li&gt;
+&lt;li&gt;The window is named &lt;strong&gt;AnyXboxX&lt;/strong&gt; and shows &lt;strong&gt;the game&#39;s own icon&lt;/strong&gt;, read from your game folder at run time (&lt;a class=&quot;issue-link js-issue-link&quot; data-error-text=&quot;Failed to load title&quot; data-id=&quot;6636992647&quot; data-permission-text=&quot;Title is private&quot; data-url=&quot;https://github.com/LooperSalty/AnyXboxX/issues/459&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/LooperSalty/AnyXboxX/pull/459/hovercard&quot; href=&quot;https://github.com/LooperSalty/AnyXboxX/pull/459&quot;&gt;#459&lt;/a&gt;).&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Measured with this launcher (RTX 4070 SUPER, i7-13700KF, 32 GB, Series X, 1920x1080, warm cache, a 14-minute session): &lt;strong&gt;24.4 fps median in the world&lt;/strong&gt;, 30 fps (the game&#39;s own cap) held for 30 s in scenes of 3,000-4,000 draws, no lost device. Heavy scenes (7,000-11,000 draws) still fall to 10-18 fps. The game uses 20-25 GB of RAM: close what you can on a 32 GB PC.&lt;/p&gt;
+&lt;h2&gt;Also new since 0.1.0&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Card presets&lt;/strong&gt;: 12 GB card and 8 GB card profiles next to Fast and Quality. They shrink VIctory&#39;s reserves on the card so the game fits on 8 GB cards (the texture cap they set is not read by the Vice-Tay base yet). The 12 GB preset is not measured on a 12 GB card yet.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;NVIDIA Smooth Motion&lt;/strong&gt; switch (RTX 40 and 50 series): the driver&#39;s own frame generation, written into the driver profile of &lt;code&gt;victory.exe&lt;/code&gt; through NVAPI. No administrator rights needed.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Faster defaults&lt;/strong&gt;: the Fast profile turns on the copy-batch switches and the three fxceless switches measured in &lt;a class=&quot;issue-link js-issue-link&quot; data-error-text=&quot;Failed to load title&quot; data-id=&quot;6628906157&quot; data-permission-text=&quot;Title is private&quot; data-url=&quot;https://github.com/LooperSalty/AnyXboxX/issues/383&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/LooperSalty/AnyXboxX/pull/383/hovercard&quot; href=&quot;https://github.com/LooperSalty/AnyXboxX/pull/383&quot;&gt;#383&lt;/a&gt;, and scans kept heap slots every 16 passes.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;code&gt;--victory-exe&lt;/code&gt;&lt;/strong&gt;: run a VIctory you already built, without cargo.&lt;/li&gt;
+&lt;li&gt;Fixes: warm-up runs again after a cache clean or a VIctory rebuild; empty &lt;code&gt;LOCALAPPDATA&lt;/code&gt; no longer breaks the detached launch or the warm state; overridden variables are no longer passed twice; Windows SDK versions sorted numerically when looking for &lt;code&gt;dxc&lt;/code&gt;; no more panic when skipping the splash screen; manifest archives deduplicated regardless of case, and Cancel honoured on cache hits.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Only the Windows + NVIDIA profile is measured (RTX 4070 SUPER, Series X mode). Under Proton or Wine, use &lt;code&gt;anyxboxx run --profile linux-amd&lt;/code&gt; instead.&lt;/p&gt;
+&lt;p&gt;GPL-3.0-or-later.&lt;/p&gt;</content>
+    <author>
+      <name>LooperSalty</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/106304476?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/1466028817/launcher-v0.1.0</id>
+    <updated>2026-11-26T10:40:36Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/LooperSalty/AnyXboxX/releases/tag/launcher-v0.1.0"/>
+    <title>AnyXboxX launcher 0.1.0</title>
+    <content type="html">&lt;p&gt;First prebuilt release of the &lt;strong&gt;AnyXboxX graphical launcher&lt;/strong&gt; (&lt;code&gt;crates/anyxboxx-launcher&lt;/code&gt;, branch &lt;code&gt;rust/full&lt;/code&gt;, commit &lt;code&gt;89ab0f5b&lt;/code&gt;).&lt;/p&gt;
+&lt;p&gt;It checks your machine, verifies your game folder, builds VIctory, warms the shader cache and starts the game with the measured settings of &lt;code&gt;anyxboxx run&lt;/code&gt;. It contains no game file and never writes into the game folder.&lt;/p&gt;
+&lt;h2&gt;Install (short version)&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;Install &lt;a href=&quot;https://git-scm.com/&quot; rel=&quot;nofollow&quot;&gt;Git&lt;/a&gt;, &lt;a href=&quot;https://rustup.rs/&quot; rel=&quot;nofollow&quot;&gt;Rust (rustup)&lt;/a&gt; and Visual Studio 2022/2026 Build Tools with &quot;Desktop development with C++&quot;. The launcher builds VIctory from source the first time you press PLAY.&lt;/li&gt;
+&lt;li&gt;Clone the branch:
+&lt;div class=&quot;highlight highlight-source-powershell notranslate position-relative overflow-auto&quot; data-snippet-clipboard-copy-content=&quot;git clone --branch rust/full https://github.com/LooperSalty/AnyXboxX.git
+cd AnyXboxX
+git submodule update --init&quot;&gt;&lt;pre&gt;git clone &lt;span class=&quot;pl-k&quot;&gt;--&lt;/span&gt;branch rust&lt;span class=&quot;pl-k&quot;&gt;/&lt;/span&gt;full https:&lt;span class=&quot;pl-k&quot;&gt;//&lt;/span&gt;&lt;span class=&quot;pl-c1&quot;&gt;github.com&lt;/span&gt;&lt;span class=&quot;pl-k&quot;&gt;/&lt;/span&gt;LooperSalty&lt;span class=&quot;pl-k&quot;&gt;/&lt;/span&gt;AnyXboxX.git
+cd AnyXboxX
+git submodule update &lt;span class=&quot;pl-k&quot;&gt;--&lt;/span&gt;init&lt;/pre&gt;&lt;/div&gt;
+&lt;/li&gt;
+&lt;li&gt;Download &lt;code&gt;anyxboxx-launcher.exe&lt;/code&gt; below, check it (&lt;code&gt;Get-FileHash .\anyxboxx-launcher.exe&lt;/code&gt; must match &lt;code&gt;anyxboxx-launcher.exe.sha256&lt;/code&gt;), and put it &lt;strong&gt;inside the &lt;code&gt;AnyXboxX&lt;/code&gt; folder&lt;/strong&gt;. If you keep it elsewhere, set &lt;code&gt;ANYXBOXX_REPO&lt;/code&gt; to that folder.&lt;/li&gt;
+&lt;li&gt;Double-click it: &lt;strong&gt;Setup&lt;/strong&gt; → &lt;strong&gt;Game folder&lt;/strong&gt; (the folder holding your own &lt;code&gt;game_scarlett_master.exe&lt;/code&gt;, not provided) → &lt;strong&gt;PLAY&lt;/strong&gt;.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;The first run builds VIctory (several minutes) and compiles hundreds of pipelines (well under 1 fps for a while). Judge the speed on the second run.&lt;/p&gt;
+&lt;p&gt;Full guide: &lt;a href=&quot;https://github.com/LooperSalty/AnyXboxX/blob/docs/launcher-install/docs/launcher.md&quot;&gt;docs/launcher.md&lt;/a&gt; · French: &lt;a href=&quot;https://github.com/LooperSalty/AnyXboxX/blob/docs/launcher-install/docs/fr/lanceur.md&quot;&gt;docs/fr/lanceur.md&lt;/a&gt; (PR &lt;a class=&quot;issue-link js-issue-link&quot; data-error-text=&quot;Failed to load title&quot; data-id=&quot;6624783541&quot; data-permission-text=&quot;Title is private&quot; data-url=&quot;https://github.com/LooperSalty/AnyXboxX/issues/346&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/LooperSalty/AnyXboxX/pull/346/hovercard&quot; href=&quot;https://github.com/LooperSalty/AnyXboxX/pull/346&quot;&gt;#346&lt;/a&gt;).&lt;/p&gt;
+&lt;h2&gt;What&#39;s in it&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Setup checklist (Rust, Direct3D 12, VC++ redistributable, GPU driver), links to official pages only.&lt;/li&gt;
+&lt;li&gt;Folder picker with automatic detection, plus a quick check of the game folder.&lt;/li&gt;
+&lt;li&gt;Automatic shader warm-up, and a full-window launch screen with progress, time left and Cancel.&lt;/li&gt;
+&lt;li&gt;Options: resolution, windowed or borderless, keyboard layout (auto/QWERTY/AZERTY/QWERTZ), Fast or Quality, frame counter, auto-A, frame time CSV, advanced overrides.&lt;/li&gt;
+&lt;li&gt;Detached launch: the game log goes to &lt;code&gt;%LOCALAPPDATA%\AnyXboxX\logs\&lt;/code&gt;, and the launcher closes once the game is up.&lt;/li&gt;
+&lt;li&gt;Optional slideshow of your own pictures from &lt;code&gt;%LOCALAPPDATA%\AnyXboxX\launcher\splash\&lt;/code&gt; (none shipped).&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Measured on Windows 11, RTX 4070 SUPER, Series X mode: the game starts, no crash in a short run, 11.6 fps median. Only the Windows + NVIDIA profile is measured. Under Proton or Wine, use &lt;code&gt;anyxboxx run&lt;/code&gt; instead.&lt;/p&gt;
+&lt;p&gt;GPL-3.0-or-later.&lt;/p&gt;</content>
+    <author>
+      <name>LooperSalty</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/106304476?s=60&amp;v=4"/>
+  </entry>
+</feed>

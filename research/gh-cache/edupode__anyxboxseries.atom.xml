@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" xml:lang="en-US">
+  <id>tag:github.com,2008:https://github.com/edupode/anyxboxseries/releases</id>
+  <link type="text/html" rel="alternate" href="https://github.com/edupode/anyxboxseries/releases"/>
+  <link type="application/atom+xml" rel="self" href="https://github.com/edupode/anyxboxseries/releases.atom"/>
+  <title>Release notes from anyxboxseries</title>
+  <updated>2026-11-21T21:54:46Z</updated>
+  <entry>
+    <id>tag:github.com,2008:Repository/1465981395/v0.4.0-preview.4</id>
+    <updated>2026-11-21T22:09:05Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/edupode/anyxboxseries/releases/tag/v0.4.0-preview.4"/>
+    <title>AnyXboxSeries v0.4.0-preview.4</title>
+    <content type="html">&lt;h2&gt;Windows x64 portable preview&lt;/h2&gt;
+&lt;p&gt;Includes the Signal Run Windows sample, GameInput device hot-plug tracking for up to four gamepads, and a read-only index of GTA RPF UI resource metadata.&lt;/p&gt;
+&lt;h3&gt;Verified&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Windows Release regression: CTest 19/19, covering the hardware adapter and WARP; Python tools 13/13.&lt;/li&gt;
+&lt;li&gt;Hardware D3D12 probe: NVIDIA GeForce RTX 5070 Ti Laptop GPU, diagnostic frame 160 × 120, exit 0.&lt;/li&gt;
+&lt;li&gt;Extracted ZIP WARP self-test: menu, movement, collisions, signals, restart, button mapping, exit, and four frame readbacks passed.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Limits&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;No GDKX installation or authorized Scarlett sample executable was available; no Scarlett boot is claimed.&lt;/li&gt;
+&lt;li&gt;No physical controller was connected; live GameInput events from hardware remain unverified.&lt;/li&gt;
+&lt;li&gt;The local GTA package declares game_scarlett_master.exe, which is absent from the examined folder. This release does not boot GTA VI.&lt;/li&gt;
+&lt;li&gt;The ZIP includes LICENSE and CREDITS.md with edupode attribution.&lt;/li&gt;
+&lt;/ul&gt;</content>
+    <author>
+      <name>edupode</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/30982306?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/1465981395/v0.4.0-preview.3</id>
+    <updated>2026-11-21T20:35:42Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/edupode/anyxboxseries/releases/tag/v0.4.0-preview.3"/>
+    <title>AnyXboxSeries v0.4.0-preview.3</title>
+    <content type="html">&lt;h2&gt;Windows x64 portable preview&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Signal Run reads D-pad and A/B/Y input through Windows GameInput, with XInput fallback.&lt;/li&gt;
+&lt;li&gt;Added GameInput button mapping and startup tracing coverage.&lt;/li&gt;
+&lt;li&gt;The portable package includes the edupode attribution and Microsoft sample API-reference credits.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Verified&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Windows x64 Release build; CTest 18/18 and Python tests 13/13.&lt;/li&gt;
+&lt;li&gt;Extracted ZIP passed the WARP self-test and startup trace. The visible menu opened, keyboard navigation started a run, movement collected a signal, and Escape exited cleanly.&lt;/li&gt;
+&lt;li&gt;Tested on a GeForce RTX 5070 Ti Laptop GPU and Microsoft Basic Render Driver (WARP).&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Limits&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;No physical controller was connected, so live controller events through GameInput remain unverified.&lt;/li&gt;
+&lt;li&gt;This is the Windows sample, not a Scarlett build. No usable GDKX console build or authorized game_scarlett_master.exe was available; no Xbox or GTA VI boot is claimed.&lt;/li&gt;
+&lt;/ul&gt;</content>
+    <author>
+      <name>edupode</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/30982306?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/1465981395/v0.4.0-preview.2</id>
+    <updated>2026-11-21T19:59:42Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/edupode/anyxboxseries/releases/tag/v0.4.0-preview.2"/>
+    <title>AnyXboxSeries Windows x64 preview 2</title>
+    <content type="html">&lt;h2&gt;AnyXboxSeries Windows x64 preview&lt;/h2&gt;
+&lt;p&gt;This portable package contains the Direct3D 12 startup and presentation probes, the Signal Run sample, shader diagnostics, documentation, and attribution/license files.&lt;/p&gt;
+&lt;h3&gt;Verified on this build&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;CTest: 16/16 passed.&lt;/li&gt;
+&lt;li&gt;Python tooling: 13/13 passed.&lt;/li&gt;
+&lt;li&gt;The extracted package ran Signal Run and presented a DXGI triangle on an NVIDIA GeForce RTX 5070 Ti Laptop GPU and on Microsoft WARP.&lt;/li&gt;
+&lt;li&gt;The startup tracer captured loaded DLL paths and debug output, and observed a clean child-process exit.&lt;/li&gt;
+&lt;li&gt;DUMPBIN identified the graphics probe as AMD64 and confirmed its direct d3d12_xs.dll import.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;This is a Windows compatibility-layer research preview, not a GTA VI executable or a complete Xbox console runtime. The unpushed FSSM translator/cache described separately is not part of this source tree or package. Console-title startup still requires an authorized GDKX build and a matching executable.&lt;/p&gt;</content>
+    <author>
+      <name>edupode</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/30982306?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/1465981395/v0.4.0-preview.1</id>
+    <updated>2026-11-21T19:07:55Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/edupode/anyxboxseries/releases/tag/v0.4.0-preview.1"/>
+    <title>AnyXboxSeries v0.4.0-preview.1 Windows x64</title>
+    <content type="html">&lt;h2&gt;Windows x64 preview&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Inspect DXBC and DXIL parts, extract FSSM, and translate a bounded subset of RDNA 2 scalar instructions to HLSL.&lt;/li&gt;
+&lt;li&gt;Compile and run cs_6_6 compute on Direct3D 12 using Microsoft DXC. The DXR probe builds and clones a triangle BLAS, builds its TLAS, and checks an inline ray hit and miss.&lt;/li&gt;
+&lt;li&gt;Select the launch executable from the build manifest and use DUMPBIN to report the AMD64 entry point, SHA-256 and visible direct import gaps.&lt;/li&gt;
+&lt;li&gt;Signal Run is available through Start-SignalRun.cmd. The shader probe accepts an x64 DXC directory containing dxcompiler.dll and dxil.dll. See docs/SHADERS.md inside the ZIP.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Verified on NVIDIA GeForce RTX 5070 Ti Laptop GPU and WARP using MSVC 19.51.36263.0, Windows SDK 10.0.26100.0 and DXC 1.9.2602.17. Passed 13 CTest tests and 13 Python tests. The extracted ZIP ran the translated shader and DXR checks with zero D3D12 debug layer errors.&lt;/p&gt;
+&lt;p&gt;The translation test uses original synthetic shader data. The Scarlett and GTA VI boot milestones still require authorized console executables and dependencies.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;AnyXboxSeries by edupode.&lt;/strong&gt; Technical references and project licence are included in CREDITS.md and LICENSE.&lt;/p&gt;</content>
+    <author>
+      <name>edupode</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/30982306?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/1465981395/v0.3.1</id>
+    <updated>2026-11-21T08:28:06Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/edupode/anyxboxseries/releases/tag/v0.3.1"/>
+    <title>AnyXboxSeries v0.3.1 — Windows x64 preview</title>
+    <content type="html">&lt;h2&gt;Portable Windows x64 preview&lt;/h2&gt;
+&lt;p&gt;This portable build adds a one-click &lt;code&gt;Start-SignalRun.cmd&lt;/code&gt; launcher. Extract the ZIP and double-click it to open the interactive Signal Run sample.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Built with MSVC 19.51.36263.0 and Windows SDK 10.0.26100.0.&lt;/li&gt;
+&lt;li&gt;7/7 CTest and 3/3 Python tests passed.&lt;/li&gt;
+&lt;li&gt;The extracted ZIP launcher opened Signal Run from a folder path containing spaces.&lt;/li&gt;
+&lt;li&gt;Signal Run passed its hardware and WARP self-tests, including menu, gameplay, input mapping, clean exit and four frame pixel readbacks.&lt;/li&gt;
+&lt;li&gt;DUMPBIN reports Windows x64 / AMD64.&lt;/li&gt;
+&lt;li&gt;The GTA VI compatibility target still needs the matching &lt;code&gt;game_scarlett_master.exe&lt;/code&gt; and authorized GDKX/sample inputs before Scarlett startup can be tested.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Attribution:&lt;/strong&gt; AnyXboxSeries by edupode.&lt;/p&gt;</content>
+    <author>
+      <name>edupode</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/30982306?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/1465981395/v0.3.0</id>
+    <updated>2026-11-21T08:06:02Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/edupode/anyxboxseries/releases/tag/v0.3.0"/>
+    <title>AnyXboxSeries v0.3.0 — Windows x64 preview</title>
+    <content type="html">&lt;h2&gt;Portable Windows x64 preview&lt;/h2&gt;
+&lt;p&gt;Experimental AnyXboxSeries Windows x64 build. The ZIP contains the runtime, build and compatibility notes, license, attribution and verified frame image.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;MSVC 19.51.36263.0 and Windows SDK 10.0.26100.0.&lt;/li&gt;
+&lt;li&gt;7/7 CTest and 2/2 Python tests passed.&lt;/li&gt;
+&lt;li&gt;Signal Run self-test passed on NVIDIA GeForce RTX 5070 Ti Laptop GPU and WARP. Each run verified the menu, gameplay loop, input mapping, clean exit and four presented-frame pixel readbacks.&lt;/li&gt;
+&lt;li&gt;DUMPBIN reports AMD64 Windows x64. This is not a Scarlett executable or a GTA VI launcher.&lt;/li&gt;
+&lt;li&gt;Scarlett and GTA VI startup remain pending authorized GDKX and matching console executables. The workspace copy does not contain the manifest-declared &lt;code&gt;game_scarlett_master.exe&lt;/code&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Attribution:&lt;/strong&gt; AnyXboxSeries by edupode.&lt;/p&gt;</content>
+    <author>
+      <name>edupode</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/30982306?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/1465981395/v0.2.0</id>
+    <updated>2026-11-21T01:19:12Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/edupode/anyxboxseries/releases/tag/v0.2.0"/>
+    <title>AnyXboxSeries 0.2.0 Windows Preview</title>
+    <content type="html">&lt;p&gt;Extract the Windows x64 ZIP and run &lt;code&gt;bin\wsx_bootstrap.exe --sample&lt;/code&gt; to play Signal Run. The sample exercises the loader, a Direct3D 12 swap chain and keyboard and controller button mapping. Use &lt;code&gt;--warp&lt;/code&gt; for software rendering.&lt;/p&gt;
+&lt;p&gt;The import inspector now accepts &lt;code&gt;--shims&lt;/code&gt; to report matching exports, forwarded exports and missing symbols by name or ordinal.&lt;/p&gt;
+&lt;p&gt;All seven native tests and both import parser tests passed. The extracted ZIP also passed the Signal Run test in WARP. Native Scarlett game startup is still pending a console executable.&lt;/p&gt;
+&lt;p&gt;AnyXboxSeries by edupode. The source is available under CPAL 1.0. The code is AI assisted.&lt;/p&gt;
+&lt;p&gt;SHA256 &lt;code&gt;B5DA14096E2CB6C406C3AD3FDDBCFE2C9DBEB2FF83A5CDA32496E990E26D4AE4&lt;/code&gt;&lt;/p&gt;</content>
+    <author>
+      <name>edupode</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/30982306?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/1465981395/v0.1.0</id>
+    <updated>2026-11-21T01:14:02Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/edupode/anyxboxseries/releases/tag/v0.1.0"/>
+    <title>v0.1.0</title>
+    <content type="html">&lt;p&gt;Initial AnyXboxSeries release snapshot&lt;/p&gt;</content>
+    <author>
+      <name>edupode</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/30982306?s=60&amp;v=4"/>
+  </entry>
+</feed>

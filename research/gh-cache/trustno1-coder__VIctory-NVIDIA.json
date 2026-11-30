@@ -1,0 +1,29 @@
+{
+ "repo": "trustno1-coder/VIctory-NVIDIA",
+ "realRepo": "trustno1-coder/VIctory-NVIDIA",
+ "tag": "v2026.11.29.01",
+ "releaseName": "v2026.11.29.01",
+ "updated": "2026-11-29T08:27:17Z",
+ "releaseUrl": "https://github.com/trustno1-coder/VIctory-NVIDIA/releases/tag/v2026.11.29.01",
+ "assets": [
+  {
+   "name": "victory.exe",
+   "url": "https://github.com/trustno1-coder/VIctory-NVIDIA/releases/download/v2026.11.29.01/victory.exe",
+   "icon": "",
+   "sizeText": "15.1 MB",
+   "sha256": "0d3dae51870bad44aa529c9fddd762a513d677ff8d08147134968ba7ed67dffd"
+  }
+ ],
+ "allTags": [
+  "v2026.11.29.01",
+  "v2026.11.28.03",
+  "v2026.11.28.02",
+  "v2026.11.28.01",
+  "v2026.11.27.10",
+  "v2026.11.27.9",
+  "v2026.11.27.8",
+  "v2026.11.27.7",
+  "v2026.11.27.6",
+  "v2026.11.27.5"
+ ]
+}

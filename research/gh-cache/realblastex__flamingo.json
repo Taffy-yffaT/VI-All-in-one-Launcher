@@ -1,0 +1,34 @@
+{
+ "repo": "realblastex/flamingo",
+ "realRepo": "realblastex/flamingo",
+ "tag": "progress-2026-11-25",
+ "releaseName": "Progress 2026-11-25: about 14 fps",
+ "updated": "2026-11-25T09:47:55Z",
+ "releaseUrl": "https://github.com/realblastex/flamingo/releases/tag/progress-2026-11-25",
+ "assets": [
+  {
+   "name": "flamingo-512.png",
+   "url": "https://github.com/realblastex/flamingo/releases/download/progress-2026-11-25/flamingo-512.png",
+   "icon": "",
+   "sizeText": "46.5 KB",
+   "sha256": "d82a8abb9b79c63fb61a649b65854f8ae79654ba1839d0fbbec6edc53cff86aa"
+  },
+  {
+   "name": "prologue-window.png",
+   "url": "https://github.com/realblastex/flamingo/releases/download/progress-2026-11-25/prologue-window.png",
+   "icon": "",
+   "sizeText": "1.38 MB",
+   "sha256": "80ffee3a98e2a9d9f704ceb7f49588b7e9ed5e2387ac77f91c3e995128814ec2"
+  },
+  {
+   "name": "stats-overlay.png",
+   "url": "https://github.com/realblastex/flamingo/releases/download/progress-2026-11-25/stats-overlay.png",
+   "icon": "",
+   "sizeText": "6.42 KB",
+   "sha256": "c625d32390e0083990af8cde2203e56054403e83efa1606537a85172881265ab"
+  }
+ ],
+ "allTags": [
+  "progress-2026-11-25"
+ ]
+}

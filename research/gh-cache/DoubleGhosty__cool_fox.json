@@ -1,0 +1,28 @@
+{
+ "repo": "DoubleGhosty/cool_fox",
+ "realRepo": "DoubleGhosty/cool_fox",
+ "tag": "v2026.11.29.02",
+ "releaseName": "v2026.11.29.02",
+ "updated": "2026-11-29T02:17:40Z",
+ "releaseUrl": "https://github.com/DoubleGhosty/cool_fox/releases/tag/v2026.11.29.02",
+ "assets": [
+  {
+   "name": "cool_fox-windows-x64.zip",
+   "url": "https://github.com/DoubleGhosty/cool_fox/releases/download/v2026.11.29.02/cool_fox-windows-x64.zip",
+   "icon": "",
+   "sizeText": "4.15 MB",
+   "sha256": "9d26ab1b3e66a83f793b4d4c8b689f240a479d22daffd431c21915dfa36ea59c"
+  },
+  {
+   "name": "cool_fox-windows-x64.zip.sha256",
+   "url": "https://github.com/DoubleGhosty/cool_fox/releases/download/v2026.11.29.02/cool_fox-windows-x64.zip.sha256",
+   "icon": "",
+   "sizeText": "90 Bytes",
+   "sha256": "ff44dc27085f960352d5be8b7cf44859ae0e1f422f270933eae50042b56fb080"
+  }
+ ],
+ "allTags": [
+  "v2026.11.29.02",
+  "v2026.11.29.01"
+ ]
+}

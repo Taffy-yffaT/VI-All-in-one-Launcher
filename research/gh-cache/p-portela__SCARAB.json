@@ -1,0 +1,16 @@
+{
+ "repo": "p-portela/SCARAB",
+ "realRepo": "p-portela/SCARAB",
+ "tag": "v0.5.0",
+ "releaseName": "v0.5.0 -- every import binds, and the TLS fixup is proven",
+ "updated": "2026-11-28T19:29:07Z",
+ "releaseUrl": "https://github.com/p-portela/SCARAB/releases/tag/v0.5.0",
+ "assets": [],
+ "allTags": [
+  "v0.5.0",
+  "v0.4.0",
+  "v0.3.0",
+  "v0.2.0",
+  "v0.1.0"
+ ]
+}

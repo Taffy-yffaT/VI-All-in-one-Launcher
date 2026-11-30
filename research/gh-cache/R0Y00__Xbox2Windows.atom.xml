@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" xml:lang="en-US">
+  <id>tag:github.com,2008:https://github.com/R0Y00/Xbox2Windows/releases</id>
+  <link type="text/html" rel="alternate" href="https://github.com/R0Y00/Xbox2Windows/releases"/>
+  <link type="application/atom+xml" rel="self" href="https://github.com/R0Y00/Xbox2Windows/releases.atom"/>
+  <title>Release notes from Xbox2Windows</title>
+  <updated>2026-11-20T20:51:09Z</updated>
+  <entry>
+    <id>tag:github.com,2008:Repository/1465728637/gpu-check-v0.1.0</id>
+    <updated>2026-11-21T14:57:57Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/R0Y00/Xbox2Windows/releases/tag/gpu-check-v0.1.0"/>
+    <title>Windows GPU Check v0.1.0 — native wave64 testers wanted</title>
+    <content type="html">&lt;p&gt;We are looking for Windows GPU testers, especially Radeon owners with a wave64-capable adapter. The RTX 2060 and WARP baselines both passed the BVH differential check and skipped forced wave64. An independent run can fill that gap. This set of synthetic D3D12 tests supports the Xbox Series X|S compatibility research.&lt;/p&gt;
+&lt;h2&gt;Run and share&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;Download &lt;code&gt;Xbox2Windows-GpuCheck-win-x64.zip&lt;/code&gt; and its SHA-256 file from the release assets.&lt;/li&gt;
+&lt;li&gt;Compare the checksum with &lt;code&gt;Get-FileHash .\Xbox2Windows-GpuCheck-win-x64.zip -Algorithm SHA256&lt;/code&gt;, extract the ZIP, and open PowerShell in the extracted directory.&lt;/li&gt;
+&lt;li&gt;Run &lt;code&gt;.\Run-GpuCheck.ps1&lt;/code&gt;. Review &lt;code&gt;gpu-report-hardware.md&lt;/code&gt; and paste its contents in &lt;a href=&quot;https://github.com/R0Y00/Xbox2Windows/issues/1&quot; data-hovercard-type=&quot;issue&quot; data-hovercard-url=&quot;/R0Y00/Xbox2Windows/issues/1/hovercard&quot;&gt;the hardware coverage thread&lt;/a&gt;. Failures and capability skips are welcome. Mention if you would like credit by name or handle.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Tests run locally using embedded shaders. The package includes the exact source commit, MIT license and instructions. A Windows PC is enough. Source builders can help separately by &lt;a href=&quot;https://github.com/R0Y00/Xbox2Windows/issues/2&quot; data-hovercard-type=&quot;issue&quot; data-hovercard-url=&quot;/R0Y00/Xbox2Windows/issues/2/hovercard&quot;&gt;checking the first build from a clean checkout&lt;/a&gt;.&lt;/p&gt;</content>
+    <author>
+      <name>R0Y00</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/128987794?s=60&amp;v=4"/>
+  </entry>
+</feed>

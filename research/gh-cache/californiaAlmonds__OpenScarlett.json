@@ -1,0 +1,34 @@
+{
+ "repo": "californiaAlmonds/OpenScarlett",
+ "realRepo": "californiaAlmonds/OpenScarlett",
+ "tag": "v0.6.0-alpha",
+ "releaseName": "OpenScarlett v0.6.0-alpha (Early Portable Hardware Test Bundle)",
+ "updated": "2026-11-22T19:53:11Z",
+ "releaseUrl": "https://github.com/californiaAlmonds/OpenScarlett/releases/tag/v0.6.0-alpha",
+ "assets": [
+  {
+   "name": "OpenScarlett-v0.6.0-alpha-win64.zip",
+   "url": "https://github.com/californiaAlmonds/OpenScarlett/releases/download/v0.6.0-alpha/OpenScarlett-v0.6.0-alpha-win64.zip",
+   "icon": "",
+   "sizeText": "26.7 MB",
+   "sha256": "9d846a59db9cd2d87d9f531ff2d45b2ddb4b7bf0a6a9a47b3c907769e9090c14"
+  },
+  {
+   "name": "OpenScarlett-v0.6.0-alpha-win64.zip.sha256",
+   "url": "https://github.com/californiaAlmonds/OpenScarlett/releases/download/v0.6.0-alpha/OpenScarlett-v0.6.0-alpha-win64.zip.sha256",
+   "icon": "",
+   "sizeText": "103 Bytes",
+   "sha256": "883bd486ac40d8bbc8203c45e2cb4d53256e069976825789c41bd6a958d69267"
+  }
+ ],
+ "allTags": [
+  "v0.6.0-alpha",
+  "v0.5.0-alpha",
+  "v0.4.1-alpha",
+  "v0.4.0-alpha",
+  "v0.3.1-alpha",
+  "v0.3.0-alpha",
+  "v0.2.1-alpha",
+  "v0.2.0-alpha"
+ ]
+}

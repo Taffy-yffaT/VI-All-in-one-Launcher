@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" xml:lang="en-US">
+  <id>tag:github.com,2008:https://github.com/jadeowaowa/scarlett-layer/releases</id>
+  <link type="text/html" rel="alternate" href="https://github.com/jadeowaowa/scarlett-layer/releases"/>
+  <link type="application/atom+xml" rel="self" href="https://github.com/jadeowaowa/scarlett-layer/releases.atom"/>
+  <title>Release notes from scarlett-layer</title>
+  <updated>2026-11-22T02:45:42Z</updated>
+  <entry>
+    <id>tag:github.com,2008:Repository/1466014709/v0.69.0-pre</id>
+    <updated>2026-11-22T03:06:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/jadeowaowa/scarlett-layer/releases/tag/v0.69.0-pre"/>
+    <title>v0.69.0-pre</title>
+    <content type="html">&lt;p&gt;Scarlett Layer v0.69.0-pre (Pre-Release)&lt;br&gt;
+Highlights&lt;/p&gt;
+&lt;div class=&quot;snippet-clipboard-content notranslate position-relative overflow-auto&quot; data-snippet-clipboard-copy-content=&quot;Liquid Glass Scarlett Studio Desktop Launcher (scarlett_studio.exe): Upgraded to a Direct2D 1.1, DirectWrite, and DirectComposition UI layered over Windows 11 DWM Acrylic (DWMSBT_TRANSIENTWINDOW), dark mode, and rounded window corners with Per-Monitor DPI v2 scaling.
+
+Unmodified Microsoft GDK Sample Boot: Booted unmodified SimpleTriangleDesktop.exe (GDK 261000) through loader.exe --boot using shims/libHttpClient.dll and shims/xgameruntime.dll, rendering and exiting cleanly (code=0) with zero auto-stub hits.
+
+72/72 Automated CTest Suite: All 72 individual CTest targets (40 cpu, 32 gpu) pass with a warning-free /W4 build across hardware GPU and Microsoft WARP (SCARLETT_USE_WARP=1), including GitHub Actions Windows CI.&quot;&gt;&lt;pre class=&quot;notranslate&quot;&gt;&lt;code&gt;Liquid Glass Scarlett Studio Desktop Launcher (scarlett_studio.exe): Upgraded to a Direct2D 1.1, DirectWrite, and DirectComposition UI layered over Windows 11 DWM Acrylic (DWMSBT_TRANSIENTWINDOW), dark mode, and rounded window corners with Per-Monitor DPI v2 scaling.
+
+Unmodified Microsoft GDK Sample Boot: Booted unmodified SimpleTriangleDesktop.exe (GDK 261000) through loader.exe --boot using shims/libHttpClient.dll and shims/xgameruntime.dll, rendering and exiting cleanly (code=0) with zero auto-stub hits.
+
+72/72 Automated CTest Suite: All 72 individual CTest targets (40 cpu, 32 gpu) pass with a warning-free /W4 build across hardware GPU and Microsoft WARP (SCARLETT_USE_WARP=1), including GitHub Actions Windows CI.
+&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;p&gt;What&#39;s New&lt;/p&gt;
+&lt;div class=&quot;snippet-clipboard-content notranslate position-relative overflow-auto&quot; data-snippet-clipboard-copy-content=&quot;xgameruntime.dll COM Service Broker (src/shims/xgameruntime/api_broker.cpp):
+
+    Implemented the GDK 261000 bootstrap and broker exports (DllCanUnloadNow, InitializeApiImpl, InitializeApiImplEx, InitializeApiImplEx2, QueryApiImpl, UninitializeApiImpl, XErrorReport) alongside existing flat X* exports.
+
+    Added COM service vtable implementations for XAsync / XTaskQueue / XThread, XSystem, XAnalyticsInfo (144-byte hidden-sret return), XGame, XUser + XUserGamertag, XGameSave, XError, and XFeature.
+
+Scarlett Studio Liquid Glass UI &amp;amp; Telemetry (src/gui/scarlett_studio.cpp, src/gui/studio_model.hpp):
+
+    Frosted squircle cards with top specular sheen, prismatic refraction rims, and ambient aurora lighting.
+
+    Pill action buttons (Launch, Stop, Scan Folder, Add Target, Refresh, Inspect, Tests (GPU), Tests (WARP), Copy Log, Clear) and animated capsule switches (WARP Software GPU, Headless Mode, Strict D3D12, Auto-Stub Engine, Stub Hotlist Log).
+
+    Title &amp;amp; corpus scanner (MicrosoftGame.Config, PE64 executables, and read-only .xvd/.xvc header audits) with per-row coverage progress bars, a Pre-Flight Inspector hero header, and a syntax-colored scrollable live console.
+
+libHttpClient &amp;amp; d3d12_xs GDK Alignment:
+
+    Updated HCHttpCallPerformAsync to complete and invoke XAsyncBlock::callback cleanly (src/shims/libhttpclient/libhttpclient.cpp), and exported HCHttpCallRequestSetRequestBodyString (10/10 symbol coverage on SimpleTriangleDesktop.exe).
+
+    Added SCARLETT_USE_WARP=1 adapter routing (src/shims/d3d12_xs/d3d12_xs.cpp) and aligned PresentX(0), 5-argument WaitFrameEventX, SuspendX/ResumeX, and upper-16-bit Xbox resource-flag stripping.&quot;&gt;&lt;pre class=&quot;notranslate&quot;&gt;&lt;code&gt;xgameruntime.dll COM Service Broker (src/shims/xgameruntime/api_broker.cpp):
+
+    Implemented the GDK 261000 bootstrap and broker exports (DllCanUnloadNow, InitializeApiImpl, InitializeApiImplEx, InitializeApiImplEx2, QueryApiImpl, UninitializeApiImpl, XErrorReport) alongside existing flat X* exports.
+
+    Added COM service vtable implementations for XAsync / XTaskQueue / XThread, XSystem, XAnalyticsInfo (144-byte hidden-sret return), XGame, XUser + XUserGamertag, XGameSave, XError, and XFeature.
+
+Scarlett Studio Liquid Glass UI &amp;amp; Telemetry (src/gui/scarlett_studio.cpp, src/gui/studio_model.hpp):
+
+    Frosted squircle cards with top specular sheen, prismatic refraction rims, and ambient aurora lighting.
+
+    Pill action buttons (Launch, Stop, Scan Folder, Add Target, Refresh, Inspect, Tests (GPU), Tests (WARP), Copy Log, Clear) and animated capsule switches (WARP Software GPU, Headless Mode, Strict D3D12, Auto-Stub Engine, Stub Hotlist Log).
+
+    Title &amp;amp; corpus scanner (MicrosoftGame.Config, PE64 executables, and read-only .xvd/.xvc header audits) with per-row coverage progress bars, a Pre-Flight Inspector hero header, and a syntax-colored scrollable live console.
+
+libHttpClient &amp;amp; d3d12_xs GDK Alignment:
+
+    Updated HCHttpCallPerformAsync to complete and invoke XAsyncBlock::callback cleanly (src/shims/libhttpclient/libhttpclient.cpp), and exported HCHttpCallRequestSetRequestBodyString (10/10 symbol coverage on SimpleTriangleDesktop.exe).
+
+    Added SCARLETT_USE_WARP=1 adapter routing (src/shims/d3d12_xs/d3d12_xs.cpp) and aligned PresentX(0), 5-argument WaitFrameEventX, SuspendX/ResumeX, and upper-16-bit Xbox resource-flag stripping.
+&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;p&gt;Verification &amp;amp; Notes&lt;/p&gt;
+&lt;div class=&quot;snippet-clipboard-content notranslate position-relative overflow-auto&quot; data-snippet-clipboard-copy-content=&quot;Test Coverage: 72/72 CTest checks (40 cpu, 32 gpu), including XGameRuntimeComBrokerE2E (#71) and ScarlettStudioSelfTest (#72).
+
+Pre-Release Status: This build is a v0.x pre-release intended for testing and development. Encrypted .xvd/.xvc payloads are strictly rejected by read-only header inspection (no decryption or DRM circumvention).&quot;&gt;&lt;pre class=&quot;notranslate&quot;&gt;&lt;code&gt;Test Coverage: 72/72 CTest checks (40 cpu, 32 gpu), including XGameRuntimeComBrokerE2E (#71) and ScarlettStudioSelfTest (#72).
+
+Pre-Release Status: This build is a v0.x pre-release intended for testing and development. Encrypted .xvd/.xvc payloads are strictly rejected by read-only header inspection (no decryption or DRM circumvention).
+&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</content>
+    <author>
+      <name>jadeowaowa</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/130124102?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/1466014709/sprint-70-baseline</id>
+    <updated>2026-11-22T08:04:39Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/jadeowaowa/scarlett-layer/releases/tag/sprint-70-baseline"/>
+    <title>sprint-70-baseline</title>
+    <content type="html">&lt;p&gt;Sprint 70 baseline: 74/74 Tier 1 CTests (42 cpu / 32 gpu) on RTX 5070…&lt;/p&gt;</content>
+    <author>
+      <name>Vampiiblood</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/359321515?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/1466014709/sprint-66-baseline</id>
+    <updated>2026-11-22T01:20:01Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/jadeowaowa/scarlett-layer/releases/tag/sprint-66-baseline"/>
+    <title>sprint-66-baseline</title>
+    <content type="html">&lt;p&gt;Sprint 66 baseline: security/correctness fixes, 67 individual CTests,…&lt;/p&gt;</content>
+    <author>
+      <name>Vampiiblood</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/359321515?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/1466014709/v1.0.0-scarlett-layer</id>
+    <updated>2026-11-21T05:23:02Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/jadeowaowa/scarlett-layer/releases/tag/v1.0.0-scarlett-layer"/>
+    <title>Scarlett Layer v1.0.0 — Golden Master</title>
+    <content type="html">&lt;p&gt;first release of a compatibility layer for xbox series for windows. everything is hypothetical and has only been tested on my system&lt;/p&gt;</content>
+    <author>
+      <name>jadeowaowa</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/130124102?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/1466014709/sprint-65-baseline</id>
+    <updated>2026-11-21T15:51:23Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/jadeowaowa/scarlett-layer/releases/tag/sprint-65-baseline"/>
+    <title>sprint-65-baseline</title>
+    <content type="html">&lt;p&gt;Sprint 65: 64/64 CTests passing, DXBC Xbox-chunk stripper + Enhanced …&lt;/p&gt;</content>
+    <author>
+      <name>Vampiiblood</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/359321515?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/1466014709/sprint-64-baseline</id>
+    <updated>2026-11-21T15:15:21Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/jadeowaowa/scarlett-layer/releases/tag/sprint-64-baseline"/>
+    <title>sprint-64-baseline</title>
+    <content type="html">&lt;p&gt;Sprint 64: 61/61 CTests passing, JIT x64 auto-stub thunks + symbol co…&lt;/p&gt;</content>
+    <author>
+      <name>Vampiiblood</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/359321515?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/1466014709/sprint-63-baseline</id>
+    <updated>2026-11-21T15:01:33Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/jadeowaowa/scarlett-layer/releases/tag/sprint-63-baseline"/>
+    <title>sprint-63-baseline</title>
+    <content type="html">&lt;p&gt;Sprint 63: 59/59 CTests passing, PE64 implicit TLS + XMem 16-byte ali…&lt;/p&gt;</content>
+    <author>
+      <name>Vampiiblood</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/359321515?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/1466014709/sprint-62-baseline</id>
+    <updated>2026-11-21T09:59:13Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/jadeowaowa/scarlett-layer/releases/tag/sprint-62-baseline"/>
+    <title>sprint-62-baseline</title>
+    <content type="html">&lt;p&gt;Sprint 62: 57/57 CTests passing, zero /W4 &amp;amp; D3D12 warnings&lt;/p&gt;</content>
+    <author>
+      <name>Vampiiblood</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/359321515?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/1466014709/sprint-61-baseline</id>
+    <updated>2026-11-21T09:53:36Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/jadeowaowa/scarlett-layer/releases/tag/sprint-61-baseline"/>
+    <title>sprint-61-baseline</title>
+    <content type="html">&lt;p&gt;Sprint 61: 57/57 CTests passing, modular scarlett_tests&lt;/p&gt;</content>
+    <author>
+      <name>Vampiiblood</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/359321515?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/1466014709/sprint-60-baseline</id>
+    <updated>2026-11-21T09:48:56Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/jadeowaowa/scarlett-layer/releases/tag/sprint-60-baseline"/>
+    <title>sprint-60-baseline</title>
+    <content type="html">&lt;p&gt;Sprint 60: 57/57 CTests passing, modular d3d12_xs&lt;/p&gt;</content>
+    <author>
+      <name>Vampiiblood</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/359321515?s=60&amp;v=4"/>
+  </entry>
+</feed>

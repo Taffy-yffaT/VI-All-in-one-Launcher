@@ -1,0 +1,31 @@
+{
+ "repo": "LooperSalty/AnyXboxX",
+ "realRepo": "LooperSalty/AnyXboxX",
+ "tag": "launcher-v0.3.1",
+ "releaseName": "AnyXboxX launcher 0.3.1",
+ "updated": "2026-11-27T22:58:00Z",
+ "releaseUrl": "https://github.com/LooperSalty/AnyXboxX/releases/tag/launcher-v0.3.1",
+ "assets": [
+  {
+   "name": "anyxboxx-launcher.exe",
+   "url": "https://github.com/LooperSalty/AnyXboxX/releases/download/launcher-v0.3.1/anyxboxx-launcher.exe",
+   "icon": "",
+   "sizeText": "12.4 MB",
+   "sha256": "6982ca62dac42d5ce7a02984c8d0d7afa1ae4c00ec442a066716706588ba7546"
+  },
+  {
+   "name": "anyxboxx-launcher.exe.sha256",
+   "url": "https://github.com/LooperSalty/AnyXboxX/releases/download/launcher-v0.3.1/anyxboxx-launcher.exe.sha256",
+   "icon": "",
+   "sizeText": "88 Bytes",
+   "sha256": "fb7ffb3a117b534272bfffe6cd338cc4101827efbe55a1ec6b5925d2924040c7"
+  }
+ ],
+ "allTags": [
+  "launcher-v0.3.1",
+  "launcher-v0.3.0",
+  "launcher-v0.2.1",
+  "launcher-v0.2.0",
+  "launcher-v0.1.0"
+ ]
+}

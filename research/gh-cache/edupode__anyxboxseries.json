@@ -1,0 +1,27 @@
+{
+ "repo": "edupode/anyxboxseries",
+ "realRepo": "edupode/anyxboxseries",
+ "tag": "v0.4.0-preview.4",
+ "releaseName": "AnyXboxSeries v0.4.0-preview.4",
+ "updated": "2026-11-21T22:09:05Z",
+ "releaseUrl": "https://github.com/edupode/anyxboxseries/releases/tag/v0.4.0-preview.4",
+ "assets": [
+  {
+   "name": "AnyXboxSeries-v0.4.0-preview.4-win-x64.zip",
+   "url": "https://github.com/edupode/anyxboxseries/releases/download/v0.4.0-preview.4/AnyXboxSeries-v0.4.0-preview.4-win-x64.zip",
+   "icon": "",
+   "sizeText": "848 KB",
+   "sha256": "e6e430df9f7a738f93983c840519641533e2509e8c4e2c01a271620a7b042a2d"
+  }
+ ],
+ "allTags": [
+  "v0.4.0-preview.4",
+  "v0.4.0-preview.3",
+  "v0.4.0-preview.2",
+  "v0.4.0-preview.1",
+  "v0.3.1",
+  "v0.3.0",
+  "v0.2.0",
+  "v0.1.0"
+ ]
+}

@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" xml:lang="en-US">
+  <id>tag:github.com,2008:https://github.com/ProjectLeonidaL/leonida/releases</id>
+  <link type="text/html" rel="alternate" href="https://github.com/ProjectLeonidaL/leonida/releases"/>
+  <link type="application/atom+xml" rel="self" href="https://github.com/ProjectLeonidaL/leonida/releases.atom"/>
+  <title>Release notes from leonida</title>
+  <updated>2026-11-29T09:24:19Z</updated>
+  <entry>
+    <id>tag:github.com,2008:Repository/1469549145/build-768</id>
+    <updated>2026-11-29T09:32:44Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/ProjectLeonidaL/leonida/releases/tag/build-768"/>
+    <title>Build 768 (79c6106a)</title>
+    <content type="html">&lt;p&gt;Built from &lt;a class=&quot;commit-link&quot; data-hovercard-type=&quot;commit&quot; data-hovercard-url=&quot;https://github.com/ProjectLeonidaL/leonida/commit/79c6106aa877c24c7f076af8d38b73508ea67b26/hovercard&quot; href=&quot;https://github.com/ProjectLeonidaL/leonida/commit/79c6106aa877c24c7f076af8d38b73508ea67b26&quot;&gt;&lt;tt&gt;79c6106&lt;/tt&gt;&lt;/a&gt; on main by the Release workflow.&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Download leonida-windows-x64.zip below and unpack it.&lt;/li&gt;
+&lt;li&gt;Double-click leonida.exe in the leonida folder.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Windows 10/11 x64, a CPU with AVX2 and a Direct3D 12 card with shader model 6.6&lt;br&gt;
+and mesh shaders. You need your own copy of the game. Windows may warn that the&lt;br&gt;
+file is not signed: More info, then Run anyway. With Smart App Control on&lt;br&gt;
+(Windows 11), Windows blocks it outright, with no Run anyway.&lt;/p&gt;</content>
+    <author>
+      <name>github-actions[bot]</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/1469549145/build-751</id>
+    <updated>2026-11-29T03:31:30Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/ProjectLeonidaL/leonida/releases/tag/build-751"/>
+    <title>Build 751 (0996bc37)</title>
+    <content type="html">&lt;p&gt;Built from &lt;a class=&quot;commit-link&quot; data-hovercard-type=&quot;commit&quot; data-hovercard-url=&quot;https://github.com/ProjectLeonidaL/leonida/commit/0996bc37aa6a0daac5107946c977663f4d8a9889/hovercard&quot; href=&quot;https://github.com/ProjectLeonidaL/leonida/commit/0996bc37aa6a0daac5107946c977663f4d8a9889&quot;&gt;&lt;tt&gt;0996bc3&lt;/tt&gt;&lt;/a&gt; on main by the Release workflow.&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Download leonida-windows-x64.zip below and unpack it.&lt;/li&gt;
+&lt;li&gt;Double-click leonida.exe in the leonida folder.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Windows 10/11 x64, a CPU with AVX2 and a Direct3D 12 card with shader model 6.6&lt;br&gt;
+and mesh shaders. You need your own copy of the game. Windows may warn that the&lt;br&gt;
+file is not signed: More info, then Run anyway. With Smart App Control on&lt;br&gt;
+(Windows 11), Windows blocks it outright, with no Run anyway.&lt;/p&gt;</content>
+    <author>
+      <name>github-actions[bot]</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/1469549145/build-744</id>
+    <updated>2026-11-28T22:03:30Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/ProjectLeonidaL/leonida/releases/tag/build-744"/>
+    <title>Build 744 (30ab54a0)</title>
+    <content type="html">&lt;p&gt;Built from &lt;a class=&quot;commit-link&quot; data-hovercard-type=&quot;commit&quot; data-hovercard-url=&quot;https://github.com/ProjectLeonidaL/leonida/commit/30ab54a06c5126f4ad7c27943f49ffe7a6953b9a/hovercard&quot; href=&quot;https://github.com/ProjectLeonidaL/leonida/commit/30ab54a06c5126f4ad7c27943f49ffe7a6953b9a&quot;&gt;&lt;tt&gt;30ab54a&lt;/tt&gt;&lt;/a&gt; on main by the Release workflow.&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Download leonida-windows-x64.zip below and unpack it.&lt;/li&gt;
+&lt;li&gt;Double-click leonida.exe in the leonida folder.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Windows 10/11 x64, a CPU with AVX2 and a Direct3D 12 card with shader model 6.6&lt;br&gt;
+and mesh shaders. You need your own copy of the game. Windows may warn that the&lt;br&gt;
+file is not signed: More info, then Run anyway. With Smart App Control on&lt;br&gt;
+(Windows 11), Windows blocks it outright, with no Run anyway.&lt;/p&gt;</content>
+    <author>
+      <name>github-actions[bot]</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/1469549145/build-729</id>
+    <updated>2026-11-28T20:22:05Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/ProjectLeonidaL/leonida/releases/tag/build-729"/>
+    <title>Build 729 (e57a26ab)</title>
+    <content type="html">&lt;p&gt;Built from &lt;a class=&quot;commit-link&quot; data-hovercard-type=&quot;commit&quot; data-hovercard-url=&quot;https://github.com/ProjectLeonidaL/leonida/commit/e57a26aba8ae75c264d7f666c53f4a5052a64863/hovercard&quot; href=&quot;https://github.com/ProjectLeonidaL/leonida/commit/e57a26aba8ae75c264d7f666c53f4a5052a64863&quot;&gt;&lt;tt&gt;e57a26a&lt;/tt&gt;&lt;/a&gt; on main by the Release workflow.&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Download leonida-windows-x64.zip below and unpack it.&lt;/li&gt;
+&lt;li&gt;Double-click leonida.exe in the leonida folder.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Windows 10/11 x64, a CPU with AVX2 and a Direct3D 12 card with shader model 6.6&lt;br&gt;
+and mesh shaders. You need your own copy of the game. Windows may warn that the&lt;br&gt;
+file is not signed: More info, then Run anyway. With Smart App Control on&lt;br&gt;
+(Windows 11), Windows blocks it outright, with no Run anyway.&lt;/p&gt;</content>
+    <author>
+      <name>github-actions[bot]</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/1469549145/build-710</id>
+    <updated>2026-11-28T19:42:51Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/ProjectLeonidaL/leonida/releases/tag/build-710"/>
+    <title>Build 710 (4fbfe765)</title>
+    <content type="html">&lt;p&gt;Built from &lt;a class=&quot;commit-link&quot; data-hovercard-type=&quot;commit&quot; data-hovercard-url=&quot;https://github.com/ProjectLeonidaL/leonida/commit/4fbfe76545a71890f8cafe46d49d262ecbd2fdb1/hovercard&quot; href=&quot;https://github.com/ProjectLeonidaL/leonida/commit/4fbfe76545a71890f8cafe46d49d262ecbd2fdb1&quot;&gt;&lt;tt&gt;4fbfe76&lt;/tt&gt;&lt;/a&gt; on main by the Release workflow.&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Download leonida-windows-x64.zip below and unpack it.&lt;/li&gt;
+&lt;li&gt;Double-click leonida.exe in the leonida folder.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Windows 10/11 x64, a CPU with AVX2 and a Direct3D 12 card with shader model 6.6&lt;br&gt;
+and mesh shaders. You need your own copy of the game. Windows may warn that the&lt;br&gt;
+file is not signed: More info, then Run anyway. With Smart App Control on&lt;br&gt;
+(Windows 11), Windows blocks it outright, with no Run anyway.&lt;/p&gt;</content>
+    <author>
+      <name>github-actions[bot]</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/1469549145/build-694</id>
+    <updated>2026-11-28T19:37:21Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/ProjectLeonidaL/leonida/releases/tag/build-694"/>
+    <title>Build 694 (10d403dc)</title>
+    <content type="html">&lt;p&gt;Built from &lt;a class=&quot;commit-link&quot; data-hovercard-type=&quot;commit&quot; data-hovercard-url=&quot;https://github.com/ProjectLeonidaL/leonida/commit/10d403dc4e977ae931b24aba0611ef4ef995e82e/hovercard&quot; href=&quot;https://github.com/ProjectLeonidaL/leonida/commit/10d403dc4e977ae931b24aba0611ef4ef995e82e&quot;&gt;&lt;tt&gt;10d403d&lt;/tt&gt;&lt;/a&gt; on main by the Release workflow.&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Download leonida-windows-x64.zip below and unpack it.&lt;/li&gt;
+&lt;li&gt;Double-click leonida.exe in the leonida folder.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Windows 10/11 x64, a CPU with AVX2 and a Direct3D 12 card with shader model 6.6&lt;br&gt;
+and mesh shaders. You need your own copy of the game. Windows may warn that the&lt;br&gt;
+file is not signed: More info, then Run anyway. With Smart App Control on&lt;br&gt;
+(Windows 11), Windows blocks it outright, with no Run anyway.&lt;/p&gt;</content>
+    <author>
+      <name>github-actions[bot]</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/1469549145/build-688</id>
+    <updated>2026-11-28T18:54:44Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/ProjectLeonidaL/leonida/releases/tag/build-688"/>
+    <title>Build 688 (47ed7c5b)</title>
+    <content type="html">&lt;p&gt;Built from &lt;a class=&quot;commit-link&quot; data-hovercard-type=&quot;commit&quot; data-hovercard-url=&quot;https://github.com/ProjectLeonidaL/leonida/commit/47ed7c5b4d24b91a7324e1f773c5349b13b4e2e3/hovercard&quot; href=&quot;https://github.com/ProjectLeonidaL/leonida/commit/47ed7c5b4d24b91a7324e1f773c5349b13b4e2e3&quot;&gt;&lt;tt&gt;47ed7c5&lt;/tt&gt;&lt;/a&gt; on main by the Release workflow.&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Download leonida-windows-x64.zip below and unpack it.&lt;/li&gt;
+&lt;li&gt;Double-click leonida.exe in the leonida folder.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Windows 10/11 x64, a CPU with AVX2 and a Direct3D 12 card with shader model 6.6&lt;br&gt;
+and mesh shaders. You need your own copy of the game. Windows may warn that the&lt;br&gt;
+file is not signed: More info, then Run anyway. With Smart App Control on&lt;br&gt;
+(Windows 11), Windows blocks it outright, with no Run anyway.&lt;/p&gt;</content>
+    <author>
+      <name>github-actions[bot]</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/1469549145/build-641</id>
+    <updated>2026-11-28T15:56:14Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/ProjectLeonidaL/leonida/releases/tag/build-641"/>
+    <title>Build 641 (369106b0)</title>
+    <content type="html">&lt;p&gt;Built from &lt;a class=&quot;commit-link&quot; data-hovercard-type=&quot;commit&quot; data-hovercard-url=&quot;https://github.com/ProjectLeonidaL/leonida/commit/369106b0a3b50122305c499d41598d3f8e9b191b/hovercard&quot; href=&quot;https://github.com/ProjectLeonidaL/leonida/commit/369106b0a3b50122305c499d41598d3f8e9b191b&quot;&gt;&lt;tt&gt;369106b&lt;/tt&gt;&lt;/a&gt; on main by the Release workflow.&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Download leonida-windows-x64.zip below and unpack it.&lt;/li&gt;
+&lt;li&gt;Double-click leonida.exe in the leonida folder.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Windows 10/11 x64, a CPU with AVX2 and a Direct3D 12 card with shader model 6.6&lt;br&gt;
+and mesh shaders. You need your own copy of the game. Windows may warn that the&lt;br&gt;
+file is not signed: More info, then Run anyway. With Smart App Control on&lt;br&gt;
+(Windows 11), Windows blocks it outright, with no Run anyway.&lt;/p&gt;</content>
+    <author>
+      <name>github-actions[bot]</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/1469549145/build-635</id>
+    <updated>2026-11-28T13:54:58Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/ProjectLeonidaL/leonida/releases/tag/build-635"/>
+    <title>Build 635 (f2ca2703)</title>
+    <content type="html">&lt;p&gt;Built from &lt;a class=&quot;commit-link&quot; data-hovercard-type=&quot;commit&quot; data-hovercard-url=&quot;https://github.com/ProjectLeonidaL/leonida/commit/f2ca27036b6b96c9c8a35cb4272d6dbcb62f153c/hovercard&quot; href=&quot;https://github.com/ProjectLeonidaL/leonida/commit/f2ca27036b6b96c9c8a35cb4272d6dbcb62f153c&quot;&gt;&lt;tt&gt;f2ca270&lt;/tt&gt;&lt;/a&gt; on main by the Release workflow.&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Download leonida-windows-x64.zip below and unpack it.&lt;/li&gt;
+&lt;li&gt;Double-click leonida.exe in the leonida folder.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Windows 10/11 x64, a CPU with AVX2 and a Direct3D 12 card with shader model 6.6&lt;br&gt;
+and mesh shaders. You need your own copy of the game. Windows may warn that the&lt;br&gt;
+file is not signed: More info, then Run anyway. With Smart App Control on&lt;br&gt;
+(Windows 11), Windows blocks it outright, with no Run anyway.&lt;/p&gt;</content>
+    <author>
+      <name>github-actions[bot]</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/1469549145/build-633</id>
+    <updated>2026-11-28T13:48:02Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/ProjectLeonidaL/leonida/releases/tag/build-633"/>
+    <title>Build 633 (fefb042b)</title>
+    <content type="html">&lt;p&gt;Built from &lt;a class=&quot;commit-link&quot; data-hovercard-type=&quot;commit&quot; data-hovercard-url=&quot;https://github.com/ProjectLeonidaL/leonida/commit/fefb042bc854c7351c027fcf597749e498f5b0cc/hovercard&quot; href=&quot;https://github.com/ProjectLeonidaL/leonida/commit/fefb042bc854c7351c027fcf597749e498f5b0cc&quot;&gt;&lt;tt&gt;fefb042&lt;/tt&gt;&lt;/a&gt; on main by the Release workflow.&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Download leonida-windows-x64.zip below and unpack it.&lt;/li&gt;
+&lt;li&gt;Double-click leonida.exe in the leonida folder.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Windows 10/11 x64, a CPU with AVX2 and a Direct3D 12 card with shader model 6.6&lt;br&gt;
+and mesh shaders. You need your own copy of the game. Windows may warn that the&lt;br&gt;
+file is not signed: More info, then Run anyway. With Smart App Control on&lt;br&gt;
+(Windows 11), Windows blocks it outright, with no Run anyway.&lt;/p&gt;</content>
+    <author>
+      <name>github-actions[bot]</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4"/>
+  </entry>
+</feed>

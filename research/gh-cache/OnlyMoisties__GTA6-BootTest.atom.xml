@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" xml:lang="en-US">
+  <id>tag:github.com,2008:https://github.com/OnlyMoisties/GTA6-BootTest/releases</id>
+  <link type="text/html" rel="alternate" href="https://github.com/OnlyMoisties/GTA6-BootTest/releases"/>
+  <link type="application/atom+xml" rel="self" href="https://github.com/OnlyMoisties/GTA6-BootTest/releases.atom"/>
+  <title>Release notes from GTA6-BootTest</title>
+  <updated>2026-11-23T16:34:14Z</updated>
+  <entry>
+    <id>tag:github.com,2008:Repository/1469022902/v0.1.0</id>
+    <updated>2026-11-23T17:26:58Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/OnlyMoisties/GTA6-BootTest/releases/tag/v0.1.0"/>
+    <title>v0.1.0: boots to the frame loop</title>
+    <content type="html">&lt;p&gt;Prebuilt stand-in DLLs and the debugger harness for the Xbox Series X|S GTA VI build (&lt;code&gt;game_scarlett_master.exe&lt;/code&gt;, v1.0.2.1).&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;No game code or data is included.&lt;/strong&gt; You need your own copy of the build. This is not playable: the game boots, streams its archives, gets past sign-in with a local offline user, runs audio and its frame loop, and presents black frames. The title&#39;s shaders are native RDNA2 code and no translator exists yet. See &lt;code&gt;REPORT.md&lt;/code&gt; for the details.&lt;/p&gt;
+&lt;h3&gt;Requirements&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Windows 10/11 x64&lt;/li&gt;
+&lt;li&gt;Gaming Services installed (provides &lt;code&gt;xgameruntime.dll&lt;/code&gt;)&lt;/li&gt;
+&lt;li&gt;The game folder, containing &lt;code&gt;game_scarlett_master.exe&lt;/code&gt; and its &lt;code&gt;.rpf&lt;/code&gt; / &lt;code&gt;data&lt;/code&gt; files&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Use&lt;/h3&gt;
+&lt;ol&gt;
+&lt;li&gt;Unzip anywhere.&lt;/li&gt;
+&lt;li&gt;Run &lt;code&gt;run.bat &quot;X:\path\to\game_scarlett_master.exe&quot;&lt;/code&gt;. It starts the game under the harness, borderless full screen, and stops it after 60 s.&lt;/li&gt;
+&lt;li&gt;For longer runs: &lt;code&gt;powershell -ExecutionPolicy Bypass -File go.ps1 -NoBuild -Game &quot;X:\path\to\game_scarlett_master.exe&quot; -Timeout 300 -Flags &quot;-skip&quot;&lt;/code&gt;&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Logs are written to &lt;code&gt;logs\harness.log&lt;/code&gt; and &lt;code&gt;logs\stubs.log&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;Nothing is copied into the game folder; the stand-ins are loaded from &lt;code&gt;bin\stubs&lt;/code&gt; through &lt;code&gt;PATH&lt;/code&gt;. The game creates three empty folders under &lt;code&gt;%LOCALAPPDATA%&lt;/code&gt; (&lt;code&gt;RockstarGamesInc.28872443D20A7settings&lt;/code&gt;, &lt;code&gt;...cloudpers&lt;/code&gt;, &lt;code&gt;...cloudcache&lt;/code&gt;), which are safe to delete.&lt;/p&gt;
+&lt;h3&gt;Contents&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;bin\harness.exe&lt;/code&gt;: launcher and debugger&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;bin\stubs\&lt;/code&gt;: &lt;code&gt;xmem.dll&lt;/code&gt;, &lt;code&gt;d3d12_xs.dll&lt;/code&gt;, &lt;code&gt;XCRDAPI.dll&lt;/code&gt;, &lt;code&gt;xg_xs.dll&lt;/code&gt;, &lt;code&gt;AcpHal.dll&lt;/code&gt;, &lt;code&gt;xapu.dll&lt;/code&gt;, &lt;code&gt;chad.dll&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;run.bat&lt;/code&gt;, &lt;code&gt;go.ps1&lt;/code&gt;, &lt;code&gt;README.md&lt;/code&gt;, &lt;code&gt;REPORT.md&lt;/code&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;SHA-256 of the zip: &lt;code&gt;9d193b66e71dc31173001e45c578e7382808a2d259efd62d1cb043798c53e8e9&lt;/code&gt;&lt;/p&gt;</content>
+    <author>
+      <name>OnlyMoisties</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/193108222?s=60&amp;v=4"/>
+  </entry>
+</feed>

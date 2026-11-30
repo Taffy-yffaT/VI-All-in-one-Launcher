@@ -1,0 +1,36 @@
+{
+ "repo": "ZigZagBoi1/ScarlettPort",
+ "realRepo": "ZigZagBoi1/ScarlettPort",
+ "tag": "v0.5.8",
+ "releaseName": "ScarlettPort v0.5.8",
+ "updated": "2026-11-29T00:28:37Z",
+ "releaseUrl": "https://github.com/ZigZagBoi1/ScarlettPort/releases/tag/v0.5.8",
+ "assets": [
+  {
+   "name": "ScarlettPort-v0.5.8-win64.zip",
+   "url": "https://github.com/ZigZagBoi1/ScarlettPort/releases/download/v0.5.8/ScarlettPort-v0.5.8-win64.zip",
+   "icon": "",
+   "sizeText": "13.6 MB",
+   "sha256": "e02e9e6d97eccf6409f9b200d0d8e24d5c768100a26936d82fc3ed6e8075de9a"
+  },
+  {
+   "name": "SHA256SUMS.txt",
+   "url": "https://github.com/ZigZagBoi1/ScarlettPort/releases/download/v0.5.8/SHA256SUMS.txt",
+   "icon": "",
+   "sizeText": "900 Bytes",
+   "sha256": "875e6bec905dfd91a0a24be3e5bd79b47cdac365aa081cd17e855527af5c7d65"
+  }
+ ],
+ "allTags": [
+  "v0.5.8",
+  "v0.5.7",
+  "v0.5.6",
+  "v0.5.5",
+  "v0.5.4",
+  "v0.5.3",
+  "v0.5.2",
+  "v0.5.1",
+  "v0.5.0",
+  "v0.4.9"
+ ]
+}

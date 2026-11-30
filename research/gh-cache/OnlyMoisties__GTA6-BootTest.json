@@ -1,0 +1,20 @@
+{
+ "repo": "OnlyMoisties/GTA6-BootTest",
+ "realRepo": "OnlyMoisties/GTA6-BootTest",
+ "tag": "v0.1.0",
+ "releaseName": "v0.1.0: boots to the frame loop",
+ "updated": "2026-11-23T17:26:58Z",
+ "releaseUrl": "https://github.com/OnlyMoisties/GTA6-BootTest/releases/tag/v0.1.0",
+ "assets": [
+  {
+   "name": "GTA6-BootTest-v0.1.0-win64.zip",
+   "url": "https://github.com/OnlyMoisties/GTA6-BootTest/releases/download/v0.1.0/GTA6-BootTest-v0.1.0-win64.zip",
+   "icon": "",
+   "sizeText": "641 KB",
+   "sha256": "9d193b66e71dc31173001e45c578e7382808a2d259efd62d1cb043798c53e8e9"
+  }
+ ],
+ "allTags": [
+  "v0.1.0"
+ ]
+}

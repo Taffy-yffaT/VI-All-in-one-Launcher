@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" xml:lang="en-US">
+  <id>tag:github.com,2008:https://github.com/rpatty-dev/PercyScarlett/releases</id>
+  <link type="text/html" rel="alternate" href="https://github.com/rpatty-dev/PercyScarlett/releases"/>
+  <link type="application/atom+xml" rel="self" href="https://github.com/rpatty-dev/PercyScarlett/releases.atom"/>
+  <title>Release notes from PercyScarlett</title>
+  <updated>2026-11-25T09:54:59Z</updated>
+  <entry>
+    <id>tag:github.com,2008:Repository/1466755883/v1.0.0</id>
+    <updated>2026-11-25T09:55:57Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/rpatty-dev/PercyScarlett/releases/tag/v1.0.0"/>
+    <title>PercyScarlett v1.0.0</title>
+    <content type="html">&lt;h2&gt;PercyScarlett v1.0.0&lt;/h2&gt;
+&lt;p&gt;TheBig6 😉 now reaches its opening prison scene: the yard, lit and textured, on the Series S profile with an 8 GB card.&lt;/p&gt;
+&lt;h3&gt;Getting there&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Prebuilt: unzip &lt;code&gt;PercyScarlett_v1.0.0_runtime_Win64.zip&lt;/code&gt; and run &lt;code&gt;play.bat &quot;D:\path\to\your\dump&quot;&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;From source: &lt;code&gt;.\scripts\play-prologue.ps1 -Game &quot;D:\path\to\your\dump&quot;&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Full guide, expected speed and switches: &lt;a href=&quot;https://github.com/rpatty-dev/PercyScarlett/blob/main/docs/PROLOGUE.md&quot;&gt;docs/PROLOGUE.md&lt;/a&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;The first visit to a scene compiles its GPU pipelines, so the picture can be black or incomplete for a few minutes. Later runs use the cache.&lt;/p&gt;
+&lt;h3&gt;What&#39;s new&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;runtime/victory&lt;/code&gt;: the runtime that reaches the scene, built on VIctory and fxceless&#39; victory-fork, with our changes and community work on top.&lt;/li&gt;
+&lt;li&gt;Series S black world fixed: the console FSR 4 upscale is replaced by a stretch of the colour image.&lt;/li&gt;
+&lt;li&gt;Series S overlay plane blending, a hold on the game&#39;s stall watchdog, DirectStorage failure logging, pipeline worker control and new diagnostics.&lt;/li&gt;
+&lt;li&gt;PercyPort layer work: DirectStorage BCPack tables, XMem, D3D12.X CPU write tracking and PSO fixes.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Known issues&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Shaded areas and interiors are too dark (ray-traced lighting is off).&lt;/li&gt;
+&lt;li&gt;About 2-3 fps on the Series S profile, about 1 fps on Series X (RTX 2060 SUPER).&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Credits&lt;/h3&gt;
+&lt;p&gt;Huge thanks to Marvisak and the VIctory contributors, fxceless (victory-fork), zigzagboi1 (ScarlettPort) and xcl-dev (XCL). Full list in &lt;a href=&quot;https://github.com/rpatty-dev/PercyScarlett/blob/main/CREDITS.md&quot;&gt;CREDITS.md&lt;/a&gt;.&lt;/p&gt;</content>
+    <author>
+      <name>rpatty-dev</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/108372609?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/1466755883/v0.9.0</id>
+    <updated>2026-11-23T14:16:12Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/rpatty-dev/PercyScarlett/releases/tag/v0.9.0"/>
+    <title>PercyScarlett v0.9.0 — ready for TheBig6 😉</title>
+    <content type="html">&lt;h2&gt;v0.9.0 — 2026-11-23&lt;/h2&gt;
+&lt;p&gt;First retail Scarlett title running: Minecraft (Xbox Series X|S build) reaches the main menu and plays in-world. Pipeline ready for TheBig6 😉.&lt;/p&gt;
+&lt;h3&gt;New&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Library&lt;/strong&gt; tab (now the start page): add a package folder before its exe exists, Check (plain PE + unresolved-import report), Register, Launch, per-game options (VRAM mirror, audio, offline sign-in token, D3D12 debug layer, save folder) and a filtered run log.&lt;/li&gt;
+&lt;li&gt;Identity overlay generates placeholder store art when a dump lacks the images &lt;code&gt;MicrosoftGame.Config&lt;/code&gt; references (registration used to fail).&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;d3d12_xs&lt;/code&gt;: D3D12.X command-list proxy with inline record replay (draws, dispatches, root parameters, vertex/index buffers, PSOs), console present into a DXGI flip swap chain, barrier and resolve fixes.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;d3d12_xs&lt;/code&gt; VRAM mirror: console UMA buffers get a VRAM twin; CPU writes are tracked per 64 KiB page and copied before each direct-queue submit, so a discrete GPU no longer fetches geometry over PCIe.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;xcurl&lt;/code&gt;: offline XCurl (loopback transfers, PlayFab offline login reply, empty Xbox Live collections).&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;acphal&lt;/code&gt; / &lt;code&gt;xapu&lt;/code&gt;: audio control processor and APU memory, enough for console audio middleware to initialise.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;xgameruntime&lt;/code&gt;: offline XUser (local signed-in user, gamertag, optional synthetic token), persistent local storage, local XGameSave provider, device association, networking hints.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;gameinput&lt;/code&gt;: virtual gamepad driven by a script file.&lt;/li&gt;
+&lt;li&gt;Loader: file-system virtualization for console user paths (directories, attributes, enumeration, moves, deletes, disk space) including the C/C++ runtime import tables, so saves are written.&lt;/li&gt;
+&lt;li&gt;Loader crash log: true stack unwinding for access violations, fast-fail and heap corruption (with the heap failure record and memory around the bad block).&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Fixed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Random boot abort: titles load &lt;code&gt;xgameruntime.dll&lt;/code&gt; with &lt;code&gt;LOAD_LIBRARY_SEARCH_SYSTEM32&lt;/code&gt;, bypassing the shim; the loader now always redirects it.&lt;/li&gt;
+&lt;li&gt;Device-association callbacks are delivered through the title&#39;s task queue instead of a raw thread.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Known issues&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Intermittent heap corruption during asset loading (about half of launches). Relaunch if the title closes on the loading screen.&lt;/li&gt;
+&lt;li&gt;VRAM mirror is new; disable it per game in Library → Options if a title misrenders.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Housekeeping&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Version 0.9.0. Self-test script moved to &lt;code&gt;scripts/&lt;/code&gt;, TheBig6 notes to &lt;code&gt;docs/TheBig6.md&lt;/code&gt;. README rewritten.&lt;/li&gt;
+&lt;/ul&gt;</content>
+    <author>
+      <name>rpatty-dev</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/108372609?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/1466755883/v0.4.0</id>
+    <updated>2026-11-22T22:31:29Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/rpatty-dev/PercyScarlett/releases/tag/v0.4.0"/>
+    <title>PercyScarlett v0.4.0</title>
+    <content type="html">&lt;h2&gt;What&#39;s New in v0.4.0&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;6/6 Unmodified Scarlett GDKX Samples Booted Live (\percyscarlett run)&lt;/strong&gt;: \SimpleCompute_GDKX, \SimpleTriangle_GDKX, \SimpleLighting_GDKX, \SimpleTexture_GDKX, \SimpleBezier_GDKX, and \SimpleInstancing_GDKX\ all map and enter live render loops on Windows 11 (\DeviceXProxy\ x64 \ID3D12Device\ forwarders, \DxgiDeviceProxy\ \IDXGIDevice/\1/\2, \XSystemGetDeviceType() = 7, \XGameRuntimeInitialize, \RegisterAppStateChangeNotification).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Strict RDNA2 -&amp;gt; SM 6.6 DXIL (&lt;br&gt;
+dna2_hlsl::lift_to_hlsl_strict)&lt;/strong&gt;: Rejects unrecognized instructions instead of emitting silent fallbacks; decodes \VINTRP\ (\&lt;/li&gt;
+&lt;/ul&gt;</content>
+    <author>
+      <name>rpatty-dev</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/108372609?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/1466755883/v0.3.11</id>
+    <updated>2026-11-22T19:04:01Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/rpatty-dev/PercyScarlett/releases/tag/v0.3.11"/>
+    <title>PercyScarlett v0.3.11</title>
+    <content type="html">&lt;h2&gt;PercyScarlett v0.3.11&lt;/h2&gt;
+&lt;h3&gt;Highlights&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Fixed &lt;code&gt;D3D12_FEATURE_D3D12_OPTIONS1&lt;/code&gt; Probe (&lt;code&gt;src/self_test.rs&lt;/code&gt;)&lt;/strong&gt;:
+&lt;ul&gt;
+&lt;li&gt;Corrected &lt;code&gt;CheckFeatureSupport&lt;/code&gt; feature index from &lt;code&gt;18&lt;/code&gt; to &lt;code&gt;8&lt;/code&gt; (&lt;code&gt;D3D12_FEATURE_D3D12_OPTIONS1&lt;/code&gt;), so &lt;code&gt;Wave 32-32&lt;/code&gt; / &lt;code&gt;Wave 64-64&lt;/code&gt; reports accurately on NVIDIA/AMD GPUs.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Verification&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;cargo test --workspace&lt;/code&gt;: &lt;strong&gt;24/24 passing, 0 warnings&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;self-test&lt;/code&gt;: &lt;strong&gt;8/8 PASS&lt;/strong&gt; (&lt;code&gt;FL12_0, SM 6.6, Wave 32-32, MeshTier 10&lt;/code&gt;)&lt;/li&gt;
+&lt;/ul&gt;</content>
+    <author>
+      <name>rpatty-dev</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/108372609?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/1466755883/v0.3.10</id>
+    <updated>2026-11-22T18:48:04Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/rpatty-dev/PercyScarlett/releases/tag/v0.3.10"/>
+    <title>PercyScarlett v0.3.10</title>
+    <content type="html">&lt;h2&gt;PercyScarlett v0.3.10&lt;/h2&gt;
+&lt;h3&gt;Highlights&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Privacy-Safe Support &amp;amp; Donations (&lt;code&gt;src/gui.rs&lt;/code&gt;, &lt;code&gt;.github/FUNDING.yml&lt;/code&gt;, &lt;code&gt;README.md&lt;/code&gt;)&lt;/strong&gt;:
+&lt;ul&gt;
+&lt;li&gt;Added &lt;code&gt;.github/FUNDING.yml&lt;/code&gt; (&lt;code&gt;github: rpatty-dev&lt;/code&gt;) and a polite &lt;strong&gt;Support Development&lt;/strong&gt; section in Settings (&lt;code&gt;Support via GitHub Sponsors (@rpatty-dev)&lt;/code&gt;) + &lt;code&gt;README.md&lt;/code&gt; with zero personal info exposed.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Verification&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;cargo test --workspace&lt;/code&gt;: &lt;strong&gt;24/24 passing, 0 warnings&lt;/strong&gt;&lt;/li&gt;
+&lt;/ul&gt;</content>
+    <author>
+      <name>rpatty-dev</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/108372609?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/1466755883/v0.3.9</id>
+    <updated>2026-11-22T18:42:41Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/rpatty-dev/PercyScarlett/releases/tag/v0.3.9"/>
+    <title>PercyScarlett v0.3.9</title>
+    <content type="html">&lt;h2&gt;PercyScarlett v0.3.9&lt;/h2&gt;
+&lt;h3&gt;Highlights&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Resilient &lt;code&gt;Run_SelfTest_And_Report.bat&lt;/code&gt; Fallbacks&lt;/strong&gt;:
+&lt;ul&gt;
+&lt;li&gt;Checks local folder, &lt;code&gt;target\release\&lt;/code&gt;, and &lt;code&gt;%LOCALAPPDATA%\PercyScarlett\runtime&lt;/code&gt; for &lt;code&gt;percyscarlett.exe&lt;/code&gt; + &lt;code&gt;d3d12_xs.dll&lt;/code&gt; + &lt;code&gt;dxcompiler.dll&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;3-tier download fallback:&lt;/strong&gt; &lt;code&gt;curl.exe&lt;/code&gt; HEAD redirect (no API rate limit) -&amp;gt; PowerShell TLS 1.2 GitHub API -&amp;gt; &lt;code&gt;curl.exe&lt;/code&gt;/&lt;code&gt;certutil&lt;/code&gt; standalone &lt;code&gt;.exe&lt;/code&gt; fallback.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;2-tier extract fallback:&lt;/strong&gt; Windows &lt;code&gt;tar.exe&lt;/code&gt; -&amp;gt; PowerShell &lt;code&gt;Expand-Archive&lt;/code&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Verification&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;cargo test --workspace&lt;/code&gt;: &lt;strong&gt;24/24 passing, 0 warnings&lt;/strong&gt;&lt;/li&gt;
+&lt;/ul&gt;</content>
+    <author>
+      <name>rpatty-dev</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/108372609?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/1466755883/v0.3.8</id>
+    <updated>2026-11-22T18:40:12Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/rpatty-dev/PercyScarlett/releases/tag/v0.3.8"/>
+    <title>PercyScarlett v0.3.8</title>
+    <content type="html">&lt;h2&gt;PercyScarlett v0.3.8&lt;/h2&gt;
+&lt;h3&gt;Highlights&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Fixed &lt;code&gt;s_mov_b64&lt;/code&gt; High-Register Bounds (&lt;code&gt;crates/d3d12_xs/src/rdna2_hlsl.rs&lt;/code&gt;)&lt;/strong&gt;:
+&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;s_mov_b64&lt;/code&gt; (&lt;code&gt;SOP1 0x04&lt;/code&gt;) now resolves the upper register via &lt;code&gt;fmt_sdst(sdst + 1)&lt;/code&gt; (&lt;code&gt;exec_hi&lt;/code&gt; for &lt;code&gt;sdst=126&lt;/code&gt;, &lt;code&gt;vcc&lt;/code&gt;, or &lt;code&gt;_s_sink&lt;/code&gt;) instead of emitting out-of-bounds &lt;code&gt;s[126 + 1]&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Live &lt;code&gt;bench-shaders --limit 500 --dxil&lt;/code&gt; on GTA VI &lt;code&gt;shaders.rpf&lt;/code&gt;: &lt;strong&gt;500/500 (100.0%, &lt;code&gt;fail=0&lt;/code&gt;)&lt;/strong&gt; in &lt;code&gt;5.99s&lt;/code&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Clickable Version Update Check (&lt;code&gt;src/gui.rs&lt;/code&gt;)&lt;/strong&gt;:
+&lt;ul&gt;
+&lt;li&gt;Clicking &lt;code&gt;v0.3.8&lt;/code&gt; in the top bar runs a manual update check with the FaceID modal (&lt;code&gt;Up to date&lt;/code&gt; or opens the update prompt immediately).&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Verification&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;cargo test --workspace&lt;/code&gt;: &lt;strong&gt;24/24 passing, 0 warnings&lt;/strong&gt;&lt;/li&gt;
+&lt;/ul&gt;</content>
+    <author>
+      <name>rpatty-dev</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/108372609?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/1466755883/v0.3.7</id>
+    <updated>2026-11-22T18:37:35Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/rpatty-dev/PercyScarlett/releases/tag/v0.3.7"/>
+    <title>PercyScarlett v0.3.7</title>
+    <content type="html">&lt;h2&gt;PercyScarlett v0.3.7&lt;/h2&gt;
+&lt;h3&gt;Highlights&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Transparent Centered Splash Screen (&lt;code&gt;src/gui.rs&lt;/code&gt;)&lt;/strong&gt;:
+&lt;ul&gt;
+&lt;li&gt;Opens as a frameless, transparent, always-on-top centered mascot splash (0.7s smooth fade-in/out + Xbox green ring), then transitions seamlessly into the main Dashboard window.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Verification&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;cargo test --workspace&lt;/code&gt;: &lt;strong&gt;24/24 passing, 0 warnings&lt;/strong&gt;&lt;/li&gt;
+&lt;/ul&gt;</content>
+    <author>
+      <name>rpatty-dev</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/108372609?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/1466755883/v0.3.6</id>
+    <updated>2026-11-22T18:33:50Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/rpatty-dev/PercyScarlett/releases/tag/v0.3.6"/>
+    <title>PercyScarlett v0.3.6</title>
+    <content type="html">&lt;h2&gt;PercyScarlett v0.3.6&lt;/h2&gt;
+&lt;h3&gt;Highlights&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Apple FaceID-Style Animated Action Modals (&lt;code&gt;src/gui.rs&lt;/code&gt;)&lt;/strong&gt;:
+&lt;ul&gt;
+&lt;li&gt;Every action button &amp;amp; tile (&lt;strong&gt;Verify Sidecars&lt;/strong&gt;, &lt;strong&gt;Launch Overlay&lt;/strong&gt;, &lt;strong&gt;Run In-Process&lt;/strong&gt;, &lt;strong&gt;Inspect PE32+&lt;/strong&gt;, &lt;strong&gt;Plan Bring-Up&lt;/strong&gt;, &lt;strong&gt;Benchmark Shaders&lt;/strong&gt;, &lt;strong&gt;Probe XMem&lt;/strong&gt;, &lt;strong&gt;Run Self-Test&lt;/strong&gt;) opens a centered animated modal:
+&lt;ul&gt;
+&lt;li&gt;Spinning green ring while working&lt;/li&gt;
+&lt;li&gt;Animated green checkmark (&lt;code&gt;Verified&lt;/code&gt;) on success&lt;/li&gt;
+&lt;li&gt;Red cross (&lt;code&gt;Action Failed&lt;/code&gt;) + &lt;strong&gt;Submit GitHub Issue&lt;/strong&gt; button pre-filled with command + output on failure&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Top-Bar &lt;code&gt;Feedback&lt;/code&gt; Button (&lt;code&gt;src/gui.rs&lt;/code&gt;)&lt;/strong&gt;:
+&lt;ul&gt;
+&lt;li&gt;Added &lt;strong&gt;Feedback&lt;/strong&gt; button right beside the version number to send feedback/bugs straight to GitHub.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Simple 3-Step Testing Guide (&lt;code&gt;README.md&lt;/code&gt;)&lt;/strong&gt;:
+&lt;ul&gt;
+&lt;li&gt;Added dead-simple 30-second test instructions at the top of &lt;code&gt;README.md&lt;/code&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Verification&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;cargo test --workspace&lt;/code&gt;: &lt;strong&gt;24/24 passing, 0 warnings&lt;/strong&gt;&lt;/li&gt;
+&lt;/ul&gt;</content>
+    <author>
+      <name>rpatty-dev</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/108372609?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/1466755883/v0.3.5</id>
+    <updated>2026-11-22T18:22:29Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/rpatty-dev/PercyScarlett/releases/tag/v0.3.5"/>
+    <title>PercyScarlett v0.3.5</title>
+    <content type="html">&lt;h2&gt;PercyScarlett v0.3.5&lt;/h2&gt;
+&lt;h3&gt;Highlights&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Discreet 15s Auto-Update Polling (&lt;code&gt;src/gui.rs&lt;/code&gt;)&lt;/strong&gt;:
+&lt;ul&gt;
+&lt;li&gt;Checks &lt;code&gt;releases/latest&lt;/code&gt; every 15s using a 0-byte &lt;code&gt;HEAD&lt;/code&gt; redirect probe (&lt;code&gt;curl -fsSIL --max-time 6&lt;/code&gt;), avoiding GitHub API rate limits and body downloads.&lt;/li&gt;
+&lt;li&gt;Silent until a newer version is found, then surfaces the &lt;strong&gt;Update to vX.Y.Z&lt;/strong&gt; pill and stops polling.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Verification&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;cargo test --workspace&lt;/code&gt;: &lt;strong&gt;24/24 passing, 0 warnings&lt;/strong&gt;&lt;/li&gt;
+&lt;/ul&gt;</content>
+    <author>
+      <name>rpatty-dev</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/108372609?s=60&amp;v=4"/>
+  </entry>
+</feed>

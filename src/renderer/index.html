@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; img-src 'self' data: https: we-media: we-scene:; media-src we-media:; frame-src we-scene:; style-src 'self' 'unsafe-inline'; script-src 'self'; font-src 'self'; connect-src 'none';"
+    />
+    <title>VI All-in-one Launcher</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- wallpaper layers: a still image, a muted looping video for Wallpaper
+         Engine video wallpapers, or an offscreen we-scene:// page that renders
+         scene / web projects with the bundled webwallgl engine -->
+    <div class="wallpaper" id="wallpaper" aria-hidden="true">
+      <div class="wallpaper-image" id="wallpaper-image"></div>
+      <video class="wallpaper-video" id="wallpaper-video" muted loop playsinline preload="auto" hidden></video>
+      <iframe class="wallpaper-scene" id="wallpaper-scene" title="动态壁纸" allow="autoplay" hidden></iframe>
+      <div class="wallpaper-scrim" id="wallpaper-scrim"></div>
+    </div>
+
+    <!-- ───────────────────────────── title bar ───────────────────────────── -->
+    <header class="titlebar">
+      <button class="titlebar-back" id="btn-back" title="返回" aria-label="返回" hidden>
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M15 5l-7 7 7 7" />
+        </svg>
+      </button>
+      <div class="brand">VI All-in-one Launcher</div>
+      <span class="version-pill" id="version-pill">v1.0.1</span>
+      <span class="update-chip" id="update-chip" hidden></span>
+      <div class="titlebar-spacer"></div>
+      <div class="win-controls">
+        <button class="win-btn" id="btn-min" title="最小化" aria-label="最小化">
+          <svg viewBox="0 0 12 12" width="11" height="11"><path d="M1 6h10" stroke="currentColor" stroke-width="1.1" /></svg>
+        </button>
+        <button class="win-btn" id="btn-max" title="最大化" aria-label="最大化">
+          <svg viewBox="0 0 12 12" width="11" height="11" fill="none" stroke="currentColor" stroke-width="1.1">
+            <rect x="1.6" y="1.6" width="8.8" height="8.8" rx="1.2" />
+          </svg>
+        </button>
+        <button class="win-btn win-btn-close" id="btn-close" title="关闭" aria-label="关闭">
+          <svg viewBox="0 0 12 12" width="11" height="11" fill="none" stroke="currentColor" stroke-width="1.1">
+            <path d="M2 2l8 8M10 2l-8 8" />
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <main class="stage">
+      <!-- ───────────────────────────── home ───────────────────────────── -->
+      <section class="view view-home" id="view-home">
+        <div class="home-dock">
+          <!-- site news timeline (replaces the old account block) -->
+          <div class="news" id="news">
+            <div class="news-head">
+              <span class="news-title">工程动态</span>
+              <span class="news-source">vi.ramirinko.top</span>
+              <button class="news-more" id="btn-news-more" title="在浏览器中打开时间线">全部</button>
+            </div>
+            <div class="news-list" id="news-list">
+              <div class="news-empty">正在获取站点动态…</div>
+            </div>
+          </div>
+
+          <div class="home-actions">
+            <button class="repo-select" id="repo-select" aria-haspopup="listbox" aria-expanded="false">
+              <span class="repo-icon" id="repo-select-icon" hidden></span>
+              <span class="repo-select-label" id="repo-select-label">选择游戏仓库</span>
+              <svg class="chevron" viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 6.5L8 10.5l4-4" />
+              </svg>
+            </button>
+
+            <div class="launch-row">
+              <button class="icon-btn gear" id="btn-settings" title="设置" aria-label="设置">
+                <svg viewBox="0 0 30 30" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="15" cy="15" r="3.6" />
+                  <path d="M11.86 6.13Q13.25 5.56 12.98 4.09L12.87 3.5Q12.59 2.02 14.09 2.02L15.91 2.02Q17.41 2.02 17.13 3.5L17.02 4.09Q16.75 5.56 18.14 6.13L19.05 6.51Q20.44 7.09 21.29 5.85L21.63 5.36Q22.48 4.12 23.54 5.18L24.82 6.46Q25.88 7.52 24.64 8.37L24.15 8.71Q22.91 9.56 23.49 10.95L23.87 11.86Q24.44 13.25 25.91 12.98L26.5 12.87Q27.98 12.59 27.98 14.09L27.98 15.91Q27.98 17.41 26.5 17.13L25.91 17.02Q24.44 16.75 23.87 18.14L23.49 19.05Q22.91 20.44 24.15 21.29L24.64 21.63Q25.88 22.48 24.82 23.54L23.54 24.82Q22.48 25.88 21.63 24.64L21.29 24.15Q20.44 22.91 19.05 23.49L18.14 23.87Q16.75 24.44 17.02 25.91L17.13 26.5Q17.41 27.98 15.91 27.98L14.09 27.98Q12.59 27.98 12.87 26.5L12.98 25.91Q13.25 24.44 11.86 23.87L10.95 23.49Q9.56 22.91 8.71 24.15L8.37 24.64Q7.52 25.88 6.46 24.82L5.18 23.54Q4.12 22.48 5.36 21.63L5.85 21.29Q7.09 20.44 6.51 19.05L6.13 18.14Q5.56 16.75 4.09 17.02L3.5 17.13Q2.02 17.41 2.02 15.91L2.02 14.09Q2.02 12.59 3.5 12.87L4.09 12.98Q5.56 13.25 6.13 11.86L6.51 10.95Q7.09 9.56 5.85 8.71L5.36 8.37Q4.12 7.52 5.18 6.46L6.46 5.18Q7.52 4.12 8.37 5.36L8.71 5.85Q9.56 7.09 10.95 6.51Z" />
+                </svg>
+              </button>
+              <button class="launch-btn" id="btn-launch">
+                <span class="launch-title" id="launch-title">启动游戏</span>
+                <span class="launch-sub" id="launch-sub">选择仓库后继续</span>
+              </button>
+              <button class="expand-btn" id="btn-expand" title="快速参数" aria-label="快速参数" aria-expanded="false">
+                <svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 10.5L8 6.5l4 4" />
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- repo dropdown -->
+        <div class="popover repo-popover" id="repo-popover" hidden>
+          <div class="popover-head">
+            <input class="search-input" id="repo-search" type="search" placeholder="搜索仓库 / 作者 / 说明" autocomplete="off" spellcheck="false" />
+            <button class="ghost-btn" id="btn-open-library">全部仓库</button>
+          </div>
+          <div class="repo-list" id="repo-list" role="listbox"></div>
+          <div class="popover-foot" id="repo-popover-foot"></div>
+        </div>
+
+        <!-- quick params -->
+        <div class="popover quick-popover" id="quick-popover" hidden>
+          <div class="quick-head">
+            <span>启动参数</span>
+            <button class="ghost-btn" id="btn-quick-more">更多设置</button>
+          </div>
+          <div class="quick-body" id="quick-body"></div>
+        </div>
+
+        <!-- running job strip -->
+        <div class="task-strip" id="task-strip" hidden>
+          <div class="task-strip-main">
+            <div class="task-strip-label" id="task-strip-label">正在部署…</div>
+            <div class="task-strip-bar"><div class="task-strip-fill" id="task-strip-fill"></div></div>
+            <div class="task-strip-detail" id="task-strip-detail"></div>
+          </div>
+          <button class="ghost-btn" id="btn-task-console">控制台</button>
+          <button class="ghost-btn danger" id="btn-task-cancel">取消</button>
+        </div>
+      </section>
+
+      <!-- ─────────────────────────── library ─────────────────────────── -->
+      <section class="view view-library" id="view-library" hidden>
+        <div class="view-head">
+          <h2>仓库档案</h2>
+          <p id="library-sub">来自 vi.ramirinko.top 的工程档案，可部署的直接一键部署，没有发布产物的自动跳过。</p>
+          <div class="library-tools">
+            <input class="search-input" id="library-search" type="search" placeholder="搜索仓库" spellcheck="false" />
+            <div class="segmented" id="library-filter">
+              <button data-filter="deployable" class="active">可部署</button>
+              <button data-filter="all">全部</button>
+              <button data-filter="skip">已跳过</button>
+            </div>
+            <button class="ghost-btn" id="btn-library-refresh">刷新档案</button>
+          </div>
+        </div>
+        <div class="library-grid" id="library-grid"></div>
+      </section>
+
+      <!-- ─────────────────────────── settings ─────────────────────────── -->
+      <section class="view view-settings" id="view-settings" hidden>
+        <div class="settings-wrap">
+          <nav class="settings-nav" id="settings-nav">
+            <button data-panel="game" class="active">游戏目录</button>
+            <button data-panel="params">启动参数</button>
+            <button data-panel="precompile">预编译与缓存</button>
+            <button data-panel="appearance">外观与背景</button>
+            <button data-panel="cloud">云控与适配源</button>
+            <button data-panel="about">关于</button>
+          </nav>
+          <div class="settings-panels" id="settings-panels"></div>
+        </div>
+      </section>
+
+      <!-- ─────────────────────────── console ─────────────────────────── -->
+      <section class="view view-console" id="view-console" hidden>
+        <div class="console-head">
+          <h2 id="console-title">控制台</h2>
+          <div class="console-tools">
+            <label class="tiny-check"><input type="checkbox" id="console-follow" checked /> 自动滚动</label>
+            <button class="ghost-btn" id="btn-console-clear">清空</button>
+            <button class="ghost-btn" id="btn-console-close">关闭</button>
+          </div>
+        </div>
+        <pre class="console-body" id="console-body"></pre>
+      </section>
+    </main>
+
+    <div class="toast-stack" id="toast-stack"></div>
+
+    <script src="app.js"></script>
+  </body>
+</html>

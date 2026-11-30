@@ -1,0 +1,18 @@
+{
+  "name": "vi-all-in-one-launcher",
+  "productName": "VI All-in-one Launcher",
+  "version": "1.0.1",
+  "description": "VI All-in-one Launcher — 云控多仓库 GTA6 PC 一键部署与启动器",
+  "main": "src/main/main.js",
+  "author": "VI All-in-one Launcher",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron . --dev",
+    "pack": "node tools/pack.js"
+  },
+  "devDependencies": {
+    "electron": "^33.4.11",
+    "resedit": "^3.1.1"
+  }
+}

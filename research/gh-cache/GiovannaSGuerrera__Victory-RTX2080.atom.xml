@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" xml:lang="en-US">
+  <id>tag:github.com,2008:https://github.com/GiovannaSGuerrera/Victory-RTX2080/releases</id>
+  <link type="text/html" rel="alternate" href="https://github.com/GiovannaSGuerrera/Victory-RTX2080/releases"/>
+  <link type="application/atom+xml" rel="self" href="https://github.com/GiovannaSGuerrera/Victory-RTX2080/releases.atom"/>
+  <title>Release notes from Victory-RTX2080</title>
+  <updated>2026-11-26T01:20:12Z</updated>
+  <entry>
+    <id>tag:github.com,2008:Repository/1472533416/checkpoint-jogavel-2026-11-25</id>
+    <updated>2026-11-26T01:20:12Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/GiovannaSGuerrera/Victory-RTX2080/releases/tag/checkpoint-jogavel-2026-11-25"/>
+    <title>checkpoint-jogavel-2026-11-25</title>
+    <content type="html">&lt;p&gt;Local playable checkpoint; user-confirmed gameplay, preserved launche…&lt;/p&gt;</content>
+    <author>
+      <name>GiovannaSGuerrera</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/244573273?s=60&amp;v=4"/>
+  </entry>
+</feed>

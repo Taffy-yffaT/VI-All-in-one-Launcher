@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" xml:lang="en-US">
+  <id>tag:github.com,2008:https://github.com/californiaAlmonds/OpenScarlett/releases</id>
+  <link type="text/html" rel="alternate" href="https://github.com/californiaAlmonds/OpenScarlett/releases"/>
+  <link type="application/atom+xml" rel="self" href="https://github.com/californiaAlmonds/OpenScarlett/releases.atom"/>
+  <title>Release notes from OpenScarlett</title>
+  <updated>2026-11-22T19:41:00Z</updated>
+  <entry>
+    <id>tag:github.com,2008:Repository/1466630994/v0.6.0-alpha</id>
+    <updated>2026-11-22T19:53:11Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/californiaAlmonds/OpenScarlett/releases/tag/v0.6.0-alpha"/>
+    <title>OpenScarlett v0.6.0-alpha (Early Portable Hardware Test Bundle)</title>
+    <content type="html">&lt;h2&gt;OpenScarlett v0.6.0-alpha — All-in-One Native GUI + Portable Windows x64 Hardware Test Bundle&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;Zero coding or Visual Studio required!&lt;/strong&gt; Launch unpacked Xbox GDK packages, inspect PE32+ binaries, or run the 60-second hardware compatibility suite right from our brand-new native Windows GUI:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Download &lt;strong&gt;$zipName&lt;/strong&gt; below and extract it anywhere.&lt;/li&gt;
+&lt;li&gt;Double-click &lt;strong&gt;OpenScarlettLauncher.exe&lt;/strong&gt; (dark native Win32/Direct2D GUI with live GPU telemetry strip, Play &amp;amp; Launch tab, integrated 60-second Hardware Self-Test tab, PE32+ Binary Inspector tab, and opt-in SHA-256 verified GitHub updater) — &lt;strong&gt;OR&lt;/strong&gt; run **&lt;br&gt;
+un_hardware_test.bat** / **&lt;br&gt;
+un_hardware_test.ps1** for CLI/headless testing.&lt;/li&gt;
+&lt;li&gt;Click &lt;strong&gt;Run 60s Hardware Test&lt;/strong&gt; → &lt;strong&gt;Open Pre-Filled GitHub Hardware Report&lt;/strong&gt; (usernames &amp;amp; local paths are automatically stripped before saving or sharing) and click &lt;strong&gt;Create&lt;/strong&gt;!&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h3&gt;What&#39;s New in v0.6.0-alpha (Sprints 11–13 — 6 Untouched GDKX Samples, 764/779 Real-GPU RDNA2 &amp;amp; AAA Infrastructure)&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;6/6 Untouched MIT Microsoft _GAMING_XBOX_SCARLETT Samples Running Live at 4K&lt;/strong&gt;: Zero-modification SimpleTriangle, SimpleLighting, SimpleTexture, SimpleInstancing, SimpleBezier (Hull/Domain tessellation), and SimpleCompute (async compute fractal) compile under /D_GAMING_XBOX_SCARLETT, launch via suspended-process APC injection with zero .dll files in the package directory, and verify 4K PNG pixel output with � stubs/errors on both hardware GPU and WARP.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;764/779 (98.1%) Real GPU-Verified RDNA2 Opcodes &amp;amp; Live Xbox Shader Pipeline&lt;/strong&gt;: Real Xbox dxc_xs DXBC/PM4/SH/RTS0 shader container parser + SGPR root-binding maps wired live into DeviceX, hardened CFG structurization (nested EXEC-mask loops, irreducible state-machine lowering, OpKill, s_swappc_b64, SCRATCH spilling, VS→PS interpolation linkage), SPIR-V 1.6 TaskEXT Amplification shaders (3,120/3,120 5-stage corpus), in-process dxcompiler.dll CRC32 self-healing cache, NVIDIA LDS ds_sub CAS loop (&lt;a class=&quot;issue-link js-issue-link&quot; data-error-text=&quot;Failed to load title&quot; data-id=&quot;6545723468&quot; data-permission-text=&quot;Title is private&quot; data-url=&quot;https://github.com/californiaAlmonds/OpenScarlett/issues/26&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/californiaAlmonds/OpenScarlett/pull/26/hovercard&quot; href=&quot;https://github.com/californiaAlmonds/OpenScarlett/pull/26&quot;&gt;#26&lt;/a&gt;), and AMD RDNA2 �_mul_lo_u16 accuracy fix.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Live D3D12X Island Wiring, DXR RayQuery &amp;amp; Vulkan Parity&lt;/strong&gt;: Live wiring of SamplerFeedbackManager, QueryAccumulatorX + GPU-QPC clock calibration, TitleVAMirror, DescriptorSgprBridge, and XgGpuUntiler inside DeviceX/CommandQueueX/CommandListX; GXDK extensions (KickoffX, Write32BitValueX, Wait32BitValueX/Wait64BitValueX, RSSetDepthBiasX, SetPredicationX, FlushGpuCacheRange, 3D DispatchMesh, PresentX --fcap pacing + Alt+Enter); live RDNA2 image_bvh*_intersect_ray → DXR 1.1 SM 6.5 RayQuery / SPV_KHR_ray_query + 64-bit multi-window BVH4 fallback; and Vulkan OPTIONS2/OPTIONS7, custom border colors, tiled placed textures, and xg_xs stencil/HTILE parity.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;DirectStorage Streaming, BCPack &amp;amp; Unified-Memory VRAM Residency&lt;/strong&gt;: Xbox dstorage_xs.h ABI layout (&lt;a class=&quot;issue-link js-issue-link&quot; data-error-text=&quot;Failed to load title&quot; data-id=&quot;6545510844&quot; data-permission-text=&quot;Title is private&quot; data-url=&quot;https://github.com/californiaAlmonds/OpenScarlett/issues/25&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/californiaAlmonds/OpenScarlett/pull/25/hovercard&quot; href=&quot;https://github.com/californiaAlmonds/OpenScarlett/pull/25&quot;&gt;#25&lt;/a&gt;), priority-scheduled async queues (REALTIME &amp;gt; HIGH &amp;gt; NORMAL &amp;gt; LOW) with half-full auto-submit, error-isolated cancel, custom decompressors, and automatic BCPack→XgGpuUntiler GPU texture uploads; BC1–BC7 multi-mip/array fuzz hardening; 64 KB / 2 MB / 4 MB physical page double-mapping; and LRU VramResidencyManager eviction/page-in.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;OS/Loader, GDK Runtime &amp;amp; Audio&lt;/strong&gt;: Live PeForwarder, 12 KiB XvdInspector, openscarlett probe &amp;lt;exe|dir|xvd&amp;gt;, ConsoleLsaPolicy, TLS slot 0 preservation, NtCreateFile/NtOpenFile nested VFS mounts, XSystemHandleTrack / XSystemIsHandleValid (&lt;a class=&quot;issue-link js-issue-link&quot; data-error-text=&quot;Failed to load title&quot; data-id=&quot;6541272157&quot; data-permission-text=&quot;Title is private&quot; data-url=&quot;https://github.com/californiaAlmonds/OpenScarlett/issues/24&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/californiaAlmonds/OpenScarlett/pull/24/hovercard&quot; href=&quot;https://github.com/californiaAlmonds/OpenScarlett/pull/24&quot;&gt;#24&lt;/a&gt;), offline-first XSTS + XTaskQueue waiter re-arm + UMS/wldp shims, GameInput user-before-connect + rumble/impulse triggers + KB/mouse virtual pad, and lock-free 128-voice XAudio2_9 mixing (67/67 CTest, 30 DLLs / 1,012 PE exports).&lt;/li&gt;
+&lt;/ul&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;Bundled Toolchain:&lt;/strong&gt; 100% MIT open-source code. Contains bundled open-source Microsoft &lt;code&gt;dxc.exe&lt;/code&gt;/&lt;code&gt;dxcompiler.dll&lt;/code&gt;/&lt;code&gt;dxil.dll&lt;/code&gt; so no Windows SDK is required.&lt;/p&gt;
+&lt;/blockquote&gt;</content>
+    <author>
+      <name>github-actions[bot]</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/1466630994/v0.5.0-alpha</id>
+    <updated>2026-11-22T10:02:08Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/californiaAlmonds/OpenScarlett/releases/tag/v0.5.0-alpha"/>
+    <title>OpenScarlett v0.5.0-alpha (Early Portable Hardware Test Bundle)</title>
+    <content type="html">&lt;h2&gt;OpenScarlett v0.5.0-alpha — All-in-One Native GUI + Portable Windows x64 Hardware Test Bundle&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;Zero coding or Visual Studio required!&lt;/strong&gt; Launch unpacked Xbox GDK packages, inspect PE32+ binaries, or run the 60-second hardware compatibility suite right from our brand-new native Windows GUI:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Download &lt;strong&gt;$zipName&lt;/strong&gt; below and extract it anywhere.&lt;/li&gt;
+&lt;li&gt;Double-click &lt;strong&gt;OpenScarlettLauncher.exe&lt;/strong&gt; (dark native Win32/Direct2D GUI with live GPU telemetry strip, Play &amp;amp; Launch tab, integrated 60-second Hardware Self-Test tab, PE32+ Binary Inspector tab, and opt-in SHA-256 verified GitHub updater) — &lt;strong&gt;OR&lt;/strong&gt; run **&lt;br&gt;
+un_hardware_test.bat** / **&lt;br&gt;
+un_hardware_test.ps1** for CLI/headless testing.&lt;/li&gt;
+&lt;li&gt;Click &lt;strong&gt;Run 60s Hardware Test&lt;/strong&gt; → &lt;strong&gt;Open Pre-Filled GitHub Hardware Report&lt;/strong&gt; (usernames &amp;amp; local paths are automatically stripped before saving or sharing) and click &lt;strong&gt;Create&lt;/strong&gt;!&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h3&gt;What&#39;s New in v0.5.0-alpha (Sprint 9 + Sprint 10 — Full Compatibility Engine)&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Full d3d12_xs COM Proxying &amp;amp; Multi-Queue MT Execution&lt;/strong&gt;: Adds all 10 remaining Xbox-ABI COM proxies (ResourceX, HeapX, DescriptorHeapX, PipelineStateX, RootSignatureX, FenceX, CommandAllocatorX, QueryHeapX, CommandSignatureX, StateObjectX), Xbox extensions (WriteBufferImmediate, SetViewInstanceMask, OMSetDepthBounds, SetSamplePositions, GetCopyableFootprints), and verified 6-thread Direct + Async Compute + Copy multi-queue FenceX sync.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;64-Bit Title-VA Unified Memory Mirror &amp;amp; Raw V#/T#/S# Bindless Bridge&lt;/strong&gt;: Win32 MEM_WRITE_WATCH / GetWriteWatch CPU-to-VRAM dirty-page flushing and fence-synced GPU readback, plus hardware GFX10.3 V#/T#/S# &amp;amp; root-SGPR s0..s15 translation to D3D12 SM 6.6 and Vulkan VK_EXT_descriptor_indexing.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;GPU Compute Untiling, HS/DS/GS Stages, DXR SBT &amp;amp; Exact Wave64-on-Wave32&lt;/strong&gt;: Real-time cs_6_5 DXIL + SPIR-V GFX10 untiler/retiler (64KB_S/64KB_D/64KB_R_X, 3D thick, mip-tails, BC1–BC7, DCC/HTILE/CMASK fast-clear), Hull/Domain/Geometry shader lifting, DXR SBT shader-table mapping, exact cross-half Wave64-on-32 emulation, and an async background PSO pre-compilation pool.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Commercial-Engine OS, WinRT, Offline Auth &amp;amp; Media Stack&lt;/strong&gt;: kernelx 7-core/14-thread CPU affinity remapping, WinRT CoreApplication/CoreWindow/ApplicationView/DisplayInformation lifecycle + IReferenceTracker E_NOINTERFACE refusal, non-blocking offline XSTS/JWT &amp;amp; XStore auth, mfplat_xs H.264/HEVC D3D12 video decode, 64+ concurrent XAudio2_9 voices with submix/reverb/meter APOs, multi-frame Bink2 streaming, and GameInput hot-plug &amp;amp; impulse-trigger rings.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;First-Boot Probe Mode, VEH Crash Diagnostics &amp;amp; Frame Capture&lt;/strong&gt;: --probe-unknown-imports x64 E_NOTIMPL trampoline pool, portable Win32 VEH crash/50-call API ring buffer with PII sanitization, OPENSCARLETT_CAPTURE_DIR frame/shader dumper, and Launcher First-Boot Probe + Copy Sanitized Telemetry controls (51/51 CTest).&lt;/li&gt;
+&lt;/ul&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;Open-Source Policy:&lt;/strong&gt; 100% MIT open-source code. Contains bundled open-source Microsoft &lt;code&gt;dxc.exe&lt;/code&gt;/&lt;code&gt;dxcompiler.dll&lt;/code&gt;/&lt;code&gt;dxil.dll&lt;/code&gt; so no Windows SDK is required. Never decrypts retail &lt;code&gt;.xvc&lt;/code&gt;/&lt;code&gt;.xvd&lt;/code&gt; packages.&lt;/p&gt;
+&lt;/blockquote&gt;</content>
+    <author>
+      <name>github-actions[bot]</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/1466630994/v0.4.1-alpha</id>
+    <updated>2026-11-22T08:06:24Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/californiaAlmonds/OpenScarlett/releases/tag/v0.4.1-alpha"/>
+    <title>OpenScarlett v0.4.1-alpha (Early Portable Hardware Test Bundle)</title>
+    <content type="html">&lt;h2&gt;OpenScarlett v0.4.1-alpha — All-in-One Native GUI + Portable Windows x64 Hardware Test Bundle&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;Zero coding or Visual Studio required!&lt;/strong&gt; Launch unpacked Xbox GDK packages, inspect PE32+ binaries, or run the 60-second hardware compatibility suite right from our brand-new native Windows GUI:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Download &lt;strong&gt;$zipName&lt;/strong&gt; below and extract it anywhere.&lt;/li&gt;
+&lt;li&gt;Double-click &lt;strong&gt;OpenScarlettLauncher.exe&lt;/strong&gt; (dark native Win32/Direct2D GUI with live GPU telemetry strip, Play &amp;amp; Launch tab, integrated 60-second Hardware Self-Test tab, PE32+ Binary Inspector tab, and opt-in SHA-256 verified GitHub updater) — &lt;strong&gt;OR&lt;/strong&gt; run **&lt;br&gt;
+un_hardware_test.bat** / **&lt;br&gt;
+un_hardware_test.ps1** for CLI/headless testing.&lt;/li&gt;
+&lt;li&gt;Click &lt;strong&gt;Run 60s Hardware Test&lt;/strong&gt; → &lt;strong&gt;Open Pre-Filled GitHub Hardware Report&lt;/strong&gt; (usernames &amp;amp; local paths are automatically stripped before saving or sharing) and click &lt;strong&gt;Create&lt;/strong&gt;!&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h3&gt;What&#39;s New in v0.4.1-alpha (Sprint 7)&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;All-in-One Native Windows GUI (OpenScarlettLauncher.exe)&lt;/strong&gt;: Zero external dependencies (native Win32 + Direct2D + DirectWrite + WinHTTP + Windows BCrypt). Includes live GPU telemetry strip, Play &amp;amp; Launch tab (Auto / Direct3D 12 / Vulkan 1.4 backend + adapter selector + live CallTelemetry + 1-click demo launch), integrated 60-second Hardware Self-Test with privacy sanitization &amp;amp; 1-click GitHub reporting, drag-and-drop PE32+ Binary Inspector (showing shim routing &amp;amp; missing exports), and an opt-in BCrypt SHA-256 verified updater (never silent, preserves S:\ saves &amp;amp; user config).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Direct d3d12_xs → Vulkan 1.4 Command-List Routing &amp;amp; Cross-Vendor Edge Cases&lt;/strong&gt;: Routes DeviceX/CommandQueueX/CommandListX draws, compute dispatches, mesh dispatches, resource uploads/copies, barriers, and PresentX directly through our zero-SDK Vulkan 1.4 backend on --backend=vulkan / OPENSCARLETT_BACKEND=vulkan (�.0000 MAE vs native D3D12 on GTX 1650 Ti &amp;amp; WARP). Adds Wave32-on-Wave64 compute execution, staged BC1–BC7 block-compressed texture copies, device push-constant byte-budget guards, OPENSCARLETT_VK_DEVICE substring GPU selection, mixed-heap colliding buffer/image descriptor slot separation, and decoupled PresentX fence signaling vs DXGI presentation timings.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;RDNA2 Single-Wave Lockstep LDS Barriers, Explicit No-Op Opcodes &amp;amp; Differential ISA Verification&lt;/strong&gt;: Detects 1-wave console compute shaders (&amp;lt;=64 threads, honoring PSV0 threadgroup dimensions) relying on implicit Wave64 lockstep LDS visibility and emits explicit GroupMemoryBarrierWithGroupSync / OpControlBarrier for bit-exact results on 32-lane NVIDIA/Intel GPUs; adds clean no-op lowering for s_icache_inv, s_ttracedata, s_ttracedata_imm, s_code_end, and s_version; adds CPU-vs-live-GPU differential tests for s_bfe, �_cvt_(pk)norm, and image_load edge cases.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;PE / Loader Hardening &amp;amp; Overnight Ecosystem Parity (30 Routed DLLs)&lt;/strong&gt;: System32-first KnownDLL resolution, PE base relocation RVA 0 handling, section-bounded raw export name reading, fault-free section protection transitions, .xdata UWOP_ALLOC_LARGE + v2/v3 chained unwind validation, XMemVirtualQuery + ERA allocation attribute decoding, Minecraft-GDK surface (XGameStreaming, XTaskQueue monitors/process queue, XSystem), 6 new fixed-return stub DLLs (mflnmhelp, mfhevcdec, gamecoreclient, minuserx, xtfpix, xtfdebugmonitor), lossless Win32 Raw Input mouse deltas in GameInput, versioned→legacy D3D12 root-signature round-trip, and 1,000-case deterministic XGEncodeDCC fuzzing.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Larger 3D Multi-Mesh Shadowed/Skinned GDK Title (gdk_3d_scene.exe)&lt;/strong&gt;: Clean-room MIT 3D DirectXTK12-style Xbox-ABI title with D32_FLOAT depth buffer, 1024² PCF directional shadow pass, 3-bone GPU vertex skinning, procedural BC1/BC3 textures, XAudio2_9 synth cues, GameInput, and S:\ checkpoints — verified from an isolated zero-DLL package via openscarlett run on BOTH D3D12 and --backend=vulkan (&lt;br&gt;
+ot_impl = 0, 42/42 CTest).&lt;/li&gt;
+&lt;/ul&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;Clean-Room Policy:&lt;/strong&gt; 100% MIT open-source code. Contains bundled open-source Microsoft &lt;code&gt;dxc.exe&lt;/code&gt;/&lt;code&gt;dxcompiler.dll&lt;/code&gt;/&lt;code&gt;dxil.dll&lt;/code&gt; so no Windows SDK is required. Never decrypts retail &lt;code&gt;.xvc&lt;/code&gt;/&lt;code&gt;.xvd&lt;/code&gt; packages.&lt;/p&gt;
+&lt;/blockquote&gt;</content>
+    <author>
+      <name>github-actions[bot]</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/1466630994/v0.4.0-alpha</id>
+    <updated>2026-11-22T05:56:43Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/californiaAlmonds/OpenScarlett/releases/tag/v0.4.0-alpha"/>
+    <title>OpenScarlett v0.4.0-alpha (Early Portable Hardware Test Bundle)</title>
+    <content type="html">&lt;h2&gt;OpenScarlett v0.4.0-alpha — All-in-One Native GUI + Portable Windows x64 Hardware Test Bundle&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;Zero coding or Visual Studio required!&lt;/strong&gt; Launch unpacked Xbox GDK packages, inspect PE32+ binaries, or run the 60-second hardware compatibility suite right from our brand-new native Windows GUI:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Download &lt;strong&gt;$zipName&lt;/strong&gt; below and extract it anywhere.&lt;/li&gt;
+&lt;li&gt;Double-click &lt;strong&gt;OpenScarlettLauncher.exe&lt;/strong&gt; (dark native Win32/Direct2D GUI with live GPU telemetry strip, Play &amp;amp; Launch tab, integrated 60-second Hardware Self-Test tab, PE32+ Binary Inspector tab, and opt-in SHA-256 verified GitHub updater) — &lt;strong&gt;OR&lt;/strong&gt; run **&lt;br&gt;
+un_hardware_test.bat** / **&lt;br&gt;
+un_hardware_test.ps1** for CLI/headless testing.&lt;/li&gt;
+&lt;li&gt;Click &lt;strong&gt;Run 60s Hardware Test&lt;/strong&gt; → &lt;strong&gt;Open Pre-Filled GitHub Hardware Report&lt;/strong&gt; (usernames &amp;amp; local paths are automatically stripped before saving or sharing) and click &lt;strong&gt;Create&lt;/strong&gt;!&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h3&gt;What&#39;s New in v0.4.0-alpha (Sprint 7)&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;All-in-One Native Windows GUI (OpenScarlettLauncher.exe)&lt;/strong&gt;: Zero external dependencies (native Win32 + Direct2D + DirectWrite + WinHTTP + Windows BCrypt). Includes live GPU telemetry strip, Play &amp;amp; Launch tab (Auto / Direct3D 12 / Vulkan 1.4 backend + adapter selector + live CallTelemetry + 1-click demo launch), integrated 60-second Hardware Self-Test with privacy sanitization &amp;amp; 1-click GitHub reporting, drag-and-drop PE32+ Binary Inspector (showing shim routing &amp;amp; missing exports), and an opt-in BCrypt SHA-256 verified updater (never silent, preserves S:\ saves &amp;amp; user config).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Direct d3d12_xs → Vulkan 1.4 Command-List Routing &amp;amp; Cross-Vendor Edge Cases&lt;/strong&gt;: Routes DeviceX/CommandQueueX/CommandListX draws, compute dispatches, mesh dispatches, resource uploads/copies, barriers, and PresentX directly through our zero-SDK Vulkan 1.4 backend on --backend=vulkan / OPENSCARLETT_BACKEND=vulkan (�.0000 MAE vs native D3D12 on GTX 1650 Ti &amp;amp; WARP). Adds Wave32-on-Wave64 compute execution, staged BC1–BC7 block-compressed texture copies, device push-constant byte-budget guards, OPENSCARLETT_VK_DEVICE substring GPU selection, mixed-heap colliding buffer/image descriptor slot separation, and decoupled PresentX fence signaling vs DXGI presentation timings.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;RDNA2 Single-Wave Lockstep LDS Barriers, Explicit No-Op Opcodes &amp;amp; Differential ISA Verification&lt;/strong&gt;: Detects 1-wave console compute shaders (&amp;lt;=64 threads, honoring PSV0 threadgroup dimensions) relying on implicit Wave64 lockstep LDS visibility and emits explicit GroupMemoryBarrierWithGroupSync / OpControlBarrier for bit-exact results on 32-lane NVIDIA/Intel GPUs; adds clean no-op lowering for s_icache_inv, s_ttracedata, s_ttracedata_imm, s_code_end, and s_version; adds CPU-vs-live-GPU differential tests for s_bfe, �_cvt_(pk)norm, and image_load edge cases.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;PE / Loader Hardening &amp;amp; Overnight Ecosystem Parity (30 Routed DLLs)&lt;/strong&gt;: System32-first KnownDLL resolution, PE base relocation RVA 0 handling, section-bounded raw export name reading, fault-free section protection transitions, .xdata UWOP_ALLOC_LARGE + v2/v3 chained unwind validation, XMemVirtualQuery + ERA allocation attribute decoding, Minecraft-GDK surface (XGameStreaming, XTaskQueue monitors/process queue, XSystem), 6 new fixed-return stub DLLs (mflnmhelp, mfhevcdec, gamecoreclient, minuserx, xtfpix, xtfdebugmonitor), lossless Win32 Raw Input mouse deltas in GameInput, versioned→legacy D3D12 root-signature round-trip, and 1,000-case deterministic XGEncodeDCC fuzzing.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Larger 3D Multi-Mesh Shadowed/Skinned GDK Title (gdk_3d_scene.exe)&lt;/strong&gt;: Clean-room MIT 3D DirectXTK12-style Xbox-ABI title with D32_FLOAT depth buffer, 1024² PCF directional shadow pass, 3-bone GPU vertex skinning, procedural BC1/BC3 textures, XAudio2_9 synth cues, GameInput, and S:\ checkpoints — verified from an isolated zero-DLL package via openscarlett run on BOTH D3D12 and --backend=vulkan (&lt;br&gt;
+ot_impl = 0, 42/42 CTest).&lt;/li&gt;
+&lt;/ul&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;Clean-Room Policy:&lt;/strong&gt; 100% MIT open-source code. Contains bundled open-source Microsoft &lt;code&gt;dxc.exe&lt;/code&gt;/&lt;code&gt;dxcompiler.dll&lt;/code&gt;/&lt;code&gt;dxil.dll&lt;/code&gt; so no Windows SDK is required. Never decrypts retail &lt;code&gt;.xvc&lt;/code&gt;/&lt;code&gt;.xvd&lt;/code&gt; packages.&lt;/p&gt;
+&lt;/blockquote&gt;</content>
+    <author>
+      <name>github-actions[bot]</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/1466630994/v0.3.1-alpha</id>
+    <updated>2026-11-22T00:43:23Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/californiaAlmonds/OpenScarlett/releases/tag/v0.3.1-alpha"/>
+    <title>OpenScarlett v0.3.1-alpha (Early Portable Hardware Test Bundle)</title>
+    <content type="html">&lt;h2&gt;OpenScarlett v0.3.1-alpha — Portable Windows x64 Hardware Test Bundle&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;Zero coding or Visual Studio required!&lt;/strong&gt; Help us test OpenScarlett across real PC GPUs (NVIDIA RTX, AMD RDNA2/3/4, Intel Arc/iGPU) and Windows 10/11 builds:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Download &lt;strong&gt;$zipName&lt;/strong&gt; below and extract it anywhere.&lt;/li&gt;
+&lt;li&gt;Right-click **&lt;br&gt;
+un_hardware_test.ps1** → &lt;strong&gt;Run with PowerShell&lt;/strong&gt; (or run &lt;code&gt;powershell -ExecutionPolicy Bypass -File .\run_hardware_test.ps1&lt;/code&gt;) — it probes your GPU(s) and runs the full automated suite (zero-SDK Vulkan 1.4 graphics &amp;amp; &lt;code&gt;VK_EXT_mesh_shader&lt;/code&gt;, HDR10 ST.2084 &amp;amp; scRGB &lt;code&gt;PresentX&lt;/code&gt;, D3D12 COM proxies, Mesh Shaders, FSR 1.0, &lt;code&gt;VirtualAlloc2&lt;/code&gt; aliasing, RDNA2 shader lifting &amp;amp; ISA catches, DXR 1.1, &lt;code&gt;XDisplay&lt;/code&gt;/&lt;code&gt;X3DAudio&lt;/code&gt;/&lt;code&gt;XAudio2FX&lt;/code&gt;, and live Xbox GDK workloads including &lt;code&gt;SimpleLighting&lt;/code&gt;, &lt;code&gt;HDRCubeMap&lt;/code&gt;, and &lt;code&gt;VulkanMeshShowcase&lt;/code&gt;).&lt;/li&gt;
+&lt;li&gt;Press &lt;strong&gt;Enter&lt;/strong&gt; when prompted to open a &lt;strong&gt;pre-filled GitHub Hardware Report&lt;/strong&gt; (with personal paths/usernames automatically stripped) and click &lt;strong&gt;Create&lt;/strong&gt;!&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h3&gt;What&#39;s New in v0.3.1-alpha&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;100% Real-GDK Thunk Parity (292/292 &lt;code&gt;xgameruntime&lt;/code&gt; + 16/16 &lt;code&gt;XCurl&lt;/code&gt;, Zero &lt;code&gt;E_NOINTERFACE&lt;/code&gt;)&lt;/strong&gt;: Added all final 31 &lt;code&gt;XAppBroadcast*&lt;/code&gt;/&lt;code&gt;XAppCapture*&lt;/code&gt;/&lt;code&gt;XSpeech*&lt;/code&gt; exports and all 24 real shipping 3-arg COM &lt;code&gt;QueryApiImpl&lt;/code&gt; interfaces (288 vtable slots), verified live against commercial &lt;code&gt;XGamingRuntimeThunks.dll&lt;/code&gt; + &lt;code&gt;Microsoft.Xbox.Services.141.GDK.C.Thunks.dll&lt;/code&gt;, plus headless &lt;code&gt;XStore&lt;/code&gt;/PLS &amp;amp; &lt;code&gt;XTaskQueue&lt;/code&gt;/&lt;code&gt;XAsync&lt;/code&gt; stress tests.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;First Playable Scarlett Game Stack (Live 60 FPS via &lt;code&gt;openscarlett run&lt;/code&gt;)&lt;/strong&gt;: Full zero-DLL Xbox Series X|S game bring-up running &lt;strong&gt;Freedoom: Phase 1&lt;/strong&gt; (&lt;code&gt;ScarlettDoom&lt;/code&gt;) &amp;amp; 100% MIT &lt;code&gt;ScarlettArena&lt;/code&gt; across &lt;code&gt;d3d12_xs&lt;/code&gt; + &lt;code&gt;PresentX&lt;/code&gt; + &lt;code&gt;kernelx&lt;/code&gt; + &lt;code&gt;xgameruntime&lt;/code&gt; + &lt;code&gt;GameInput&lt;/code&gt; + &lt;code&gt;XAudio2_9&lt;/code&gt; + &lt;code&gt;S:\&lt;/code&gt; saves + read-only &lt;code&gt;G:\&lt;/code&gt; CoW VFS (&lt;code&gt;not_impl = 0&lt;/code&gt; on both HW GPU &amp;amp; WARP).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;RDNA2 / GFX10.3 Corpus Parity &amp;amp; DXIL Re-Signing&lt;/strong&gt;: Clamped bit-shift UB guards, &lt;code&gt;v_cmpx&lt;/code&gt;, split &lt;code&gt;f16&lt;/code&gt; compares, MTBUF &lt;code&gt;d16&lt;/code&gt;, NaN quieting &amp;amp; denorm &lt;code&gt;floor&lt;/code&gt;/&lt;code&gt;ceil&lt;/code&gt;, active-mask IR pruning, &lt;code&gt;PSV0&lt;/code&gt; wave lane bounds, Wave32-on-64 isolation, &lt;code&gt;merged_wave_info&lt;/code&gt;/&lt;code&gt;GS_ALLOC_REQ&lt;/code&gt;/&lt;code&gt;NumThreads&lt;/code&gt;, &lt;code&gt;CullPrimitiveEXT&lt;/code&gt; Block+bool, FSSM/vertex-fetch contracts, and clean-room DXIL MD5 container re-signing.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;code&gt;d3d12_xs&lt;/code&gt;, Vulkan Sparse/Reserved &amp;amp; &lt;code&gt;xg_xs&lt;/code&gt; Metadata Parity&lt;/strong&gt;: &lt;code&gt;R9G9B9E5&lt;/code&gt;→&lt;code&gt;RGBA16F&lt;/code&gt; UAV fallback (unblocks FidelityFX on NVIDIA), &lt;code&gt;CommandQueueX&lt;/code&gt;/&lt;code&gt;CommandListX&lt;/code&gt; Xbox methods (&lt;code&gt;KickoffX&lt;/code&gt;, &lt;code&gt;Wait32/64BitValueX&lt;/code&gt;, &lt;code&gt;RSSetDepthBiasX&lt;/code&gt;), xmem desktop GPU VA binding, MSVC x64 &lt;code&gt;sret&lt;/code&gt; COM ABI tests, Vulkan sparse/reserved resources + &lt;code&gt;GetResourceTiling&lt;/code&gt; + &lt;code&gt;S#&lt;/code&gt;/&lt;code&gt;T#&lt;/code&gt; mip parity, and &lt;code&gt;xg_xs&lt;/code&gt; &lt;code&gt;HTILE&lt;/code&gt;/&lt;code&gt;DCC&lt;/code&gt;/&lt;code&gt;CMASK&lt;/code&gt; metadata planes &amp;amp; Scarlett pipe config.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;24-DLL Routing, Multi-Process Child-Hook Propagation, &lt;code&gt;dstorage_xs&lt;/code&gt; &amp;amp; BCPack/BVH4&lt;/strong&gt;: 5 new clean-room DLLs (&lt;code&gt;mfplat_xs&lt;/code&gt;, &lt;code&gt;advapi32legacy&lt;/code&gt;, &lt;code&gt;KernelTraceControl&lt;/code&gt;, &lt;code&gt;hix_xs&lt;/code&gt;, &lt;code&gt;xbtp&lt;/code&gt;), &lt;code&gt;dstorage_xs&lt;/code&gt; request cancellation + physical-page decompression, deterministic XMem/XThread &amp;amp; all Windows MMDevice WASAPI endpoint formats, &lt;code&gt;CreateProcessW/A&lt;/code&gt; child-process APC hook propagation with per-PID telemetry, hardened BCPack BC1–BC7 entropy codecs, and clean-room RDNA2 BVH4 header/node-pointer decoder paired with &lt;code&gt;XboxBvhBuilder&lt;/code&gt; SAH BVH (&lt;code&gt;37/37&lt;/code&gt; tests).&lt;/li&gt;
+&lt;/ul&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;Clean-Room Policy:&lt;/strong&gt; 100% MIT open-source code. Contains bundled open-source Microsoft &lt;code&gt;dxc.exe&lt;/code&gt;/&lt;code&gt;dxcompiler.dll&lt;/code&gt;/&lt;code&gt;dxil.dll&lt;/code&gt; so no Windows SDK is required. Never decrypts retail &lt;code&gt;.xvc&lt;/code&gt;/&lt;code&gt;.xvd&lt;/code&gt; packages.&lt;/p&gt;
+&lt;/blockquote&gt;</content>
+    <author>
+      <name>github-actions[bot]</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/1466630994/v0.3.0-alpha</id>
+    <updated>2026-11-21T23:06:40Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/californiaAlmonds/OpenScarlett/releases/tag/v0.3.0-alpha"/>
+    <title>OpenScarlett v0.3.0-alpha (Early Portable Hardware Test Bundle)</title>
+    <content type="html">&lt;h2&gt;OpenScarlett v0.3.0-alpha — Portable Windows x64 Hardware Test Bundle&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;Zero coding or Visual Studio required!&lt;/strong&gt; Help us test OpenScarlett across real PC GPUs (NVIDIA RTX, AMD RDNA2/3/4, Intel Arc/iGPU) and Windows 10/11 builds:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Download &lt;strong&gt;$zipName&lt;/strong&gt; below and extract it anywhere.&lt;/li&gt;
+&lt;li&gt;Right-click **&lt;br&gt;
+un_hardware_test.ps1** → &lt;strong&gt;Run with PowerShell&lt;/strong&gt; (or run &lt;code&gt;powershell -ExecutionPolicy Bypass -File .\run_hardware_test.ps1&lt;/code&gt;) — it probes your GPU(s) and runs the full automated suite (zero-SDK Vulkan 1.4 graphics &amp;amp; &lt;code&gt;VK_EXT_mesh_shader&lt;/code&gt;, HDR10 ST.2084 &amp;amp; scRGB &lt;code&gt;PresentX&lt;/code&gt;, D3D12 COM proxies, Mesh Shaders, FSR 1.0, &lt;code&gt;VirtualAlloc2&lt;/code&gt; aliasing, RDNA2 shader lifting &amp;amp; ISA catches, DXR 1.1, &lt;code&gt;XDisplay&lt;/code&gt;/&lt;code&gt;X3DAudio&lt;/code&gt;/&lt;code&gt;XAudio2FX&lt;/code&gt;, and live Xbox GDK workloads including &lt;code&gt;SimpleLighting&lt;/code&gt;, &lt;code&gt;HDRCubeMap&lt;/code&gt;, and &lt;code&gt;VulkanMeshShowcase&lt;/code&gt;).&lt;/li&gt;
+&lt;li&gt;Press &lt;strong&gt;Enter&lt;/strong&gt; when prompted to open a &lt;strong&gt;pre-filled GitHub Hardware Report&lt;/strong&gt; (with personal paths/usernames automatically stripped) and click &lt;strong&gt;Create&lt;/strong&gt;!&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h3&gt;What&#39;s New in v0.3.0-alpha&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Full Zero-SDK Vulkan 1.2/1.4 Graphics Backend&lt;/strong&gt;: Graphics queue, &lt;code&gt;RGBA8&lt;/code&gt;/&lt;code&gt;FP16&lt;/code&gt;/&lt;code&gt;D32F&lt;/code&gt;, 4x MSAA resolve, native &lt;code&gt;VK_EXT_mesh_shader&lt;/code&gt; (&lt;code&gt;Task+Mesh+PS&lt;/code&gt;), mipmapped 2D &amp;amp; 3D volume textures, Win32 swapchain + &lt;code&gt;VK_EXT_swapchain_colorspace&lt;/code&gt; HDR10 probe, and &lt;code&gt;openscarlett run --backend=vulkan&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;5 RDNA2 / GFX10.3 ISA &amp;amp; Wave64 Catches&lt;/strong&gt;: Zero-initialized LDS at shader entry, exact &lt;code&gt;f16&lt;/code&gt; FMA vs unfused denormal-flushing MAD, encoding-size 16-bit &lt;code&gt;VOP3&lt;/code&gt; classification, &lt;code&gt;s_bcnt1_i32_b32&lt;/code&gt; vs &lt;code&gt;b64&lt;/code&gt; high-word fix, helper-lane quad &lt;code&gt;ddx&lt;/code&gt;/&lt;code&gt;ddy&lt;/code&gt; derivatives, bounded &lt;code&gt;wave64&lt;/code&gt;-on-&lt;code&gt;wave32&lt;/code&gt; mesh dispatcher, and WARP &lt;code&gt;1.0.22&lt;/code&gt; guard.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;HDR10 ST.2084 &amp;amp; D3D12 Proxy Hardening&lt;/strong&gt;: HDR10 (&lt;code&gt;R10G10B10A2&lt;/code&gt; + &lt;code&gt;G2084_P2020&lt;/code&gt;) &amp;amp; scRGB (&lt;code&gt;FP16&lt;/code&gt;) &lt;code&gt;PresentX&lt;/code&gt; swapchains with ACES/Reinhard SDR tone-map fallback, default &lt;code&gt;Texture2DArray&lt;/code&gt; SRV slice preservation, unified-memory placed texture remap tracking, and fail-closed &lt;code&gt;E_NOTIMPL&lt;/code&gt; stubs.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Extended GDK, Spatial Audio &amp;amp; Topological Loader&lt;/strong&gt;: &lt;code&gt;XDisplay&lt;/code&gt; HDR, &lt;code&gt;XLauncher&lt;/code&gt;/&lt;code&gt;XGameUI&lt;/code&gt;, &lt;code&gt;XGameInvite&lt;/code&gt;, &lt;code&gt;XAccessibility&lt;/code&gt;, &lt;code&gt;XSpeechSynthesizer&lt;/code&gt;, &lt;code&gt;X3DAudio&lt;/code&gt; (panning/Doppler) &amp;amp; &lt;code&gt;XAudio2FX&lt;/code&gt; (Reverb/VolumeMeter), and Kahn topological DLL initialization ordering.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;3 New Real-Binary Cross-API GDK Workloads&lt;/strong&gt;: &lt;code&gt;SimpleLighting&lt;/code&gt; (&lt;code&gt;0.0000&lt;/code&gt; MAE Vulkan 1.4 vs D3D12), &lt;code&gt;HDRCubeMap&lt;/code&gt; (FP16 Cube + Default Array SRV + ST.2084), and &lt;code&gt;VulkanMeshShowcase&lt;/code&gt; (raw &lt;code&gt;XS2\0&lt;/code&gt; &lt;code&gt;AS&lt;/code&gt;+&lt;code&gt;MS&lt;/code&gt;+&lt;code&gt;PS&lt;/code&gt; + 32x32x32 3D LUT with &lt;code&gt;0.0000&lt;/code&gt; MAE Vulkan 1.4 vs D3D12 &lt;code&gt;MeshTier=10&lt;/code&gt;).&lt;/li&gt;
+&lt;/ul&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;Clean-Room Policy:&lt;/strong&gt; 100% MIT open-source code. Contains bundled open-source Microsoft &lt;code&gt;dxc.exe&lt;/code&gt;/&lt;code&gt;dxcompiler.dll&lt;/code&gt;/&lt;code&gt;dxil.dll&lt;/code&gt; so no Windows SDK is required. Never decrypts retail &lt;code&gt;.xvc&lt;/code&gt;/&lt;code&gt;.xvd&lt;/code&gt; packages.&lt;/p&gt;
+&lt;/blockquote&gt;</content>
+    <author>
+      <name>github-actions[bot]</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/1466630994/v0.2.1-alpha</id>
+    <updated>2026-11-21T17:13:51Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/californiaAlmonds/OpenScarlett/releases/tag/v0.2.1-alpha"/>
+    <title>OpenScarlett v0.2.1-alpha (Early Portable Hardware Test Bundle)</title>
+    <content type="html">&lt;h2&gt;OpenScarlett v0.2.1-alpha — Portable Windows x64 Hardware Test Bundle&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;Zero coding or Visual Studio required!&lt;/strong&gt; Help us test OpenScarlett across real PC GPUs (NVIDIA RTX, AMD RDNA2/3, Intel Arc/iGPU) and Windows 10/11 builds:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Download &lt;strong&gt;$zipName&lt;/strong&gt; below and extract it anywhere.&lt;/li&gt;
+&lt;li&gt;Double-click **&lt;br&gt;
+un_hardware_test.bat** — it probes your GPU(s), runs all automated tests (Vulkan, D3D12 COM proxies, Mesh Shaders, FSR 1.0, &lt;code&gt;VirtualAlloc2&lt;/code&gt; aliasing, RDNA2 shader lifting, DXR 1.1, and live Xbox GDK samples), and displays live results.&lt;/li&gt;
+&lt;li&gt;Press &lt;strong&gt;Enter&lt;/strong&gt; when prompted to open a &lt;strong&gt;pre-filled GitHub Hardware Report&lt;/strong&gt; (with personal paths/usernames automatically stripped) and click &lt;strong&gt;Create&lt;/strong&gt;!&lt;/li&gt;
+&lt;/ol&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;Clean-Room Policy:&lt;/strong&gt; 100% MIT open-source code. Contains bundled open-source Microsoft &lt;code&gt;dxc.exe&lt;/code&gt;/&lt;code&gt;dxcompiler.dll&lt;/code&gt;/&lt;code&gt;dxil.dll&lt;/code&gt; so no Windows SDK is required. Never decrypts retail &lt;code&gt;.xvc&lt;/code&gt;/&lt;code&gt;.xvd&lt;/code&gt; packages.&lt;/p&gt;
+&lt;/blockquote&gt;</content>
+    <author>
+      <name>github-actions[bot]</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/1466630994/v0.2.0-alpha</id>
+    <updated>2026-11-21T16:35:55Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/californiaAlmonds/OpenScarlett/releases/tag/v0.2.0-alpha"/>
+    <title>OpenScarlett v0.2.0-alpha (Early Portable Hardware Test Bundle)</title>
+    <content type="html">&lt;h2&gt;OpenScarlett v0.2.0-alpha — Portable Windows x64 Hardware Test Bundle&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;Zero coding or Visual Studio required!&lt;/strong&gt; Help us test OpenScarlett across real PC GPUs (NVIDIA RTX, AMD RDNA2/3, Intel Arc/iGPU) and Windows 10/11 builds:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Download &lt;strong&gt;$zipName&lt;/strong&gt; below and extract it anywhere.&lt;/li&gt;
+&lt;li&gt;Double-click **&lt;br&gt;
+un_hardware_test.bat** — it probes your GPU(s), runs all automated tests (Vulkan, D3D12 COM proxies, Mesh Shaders, FSR 1.0, &lt;code&gt;VirtualAlloc2&lt;/code&gt; aliasing, RDNA2 shader lifting, DXR 1.1, and live Xbox GDK samples), and displays live results.&lt;/li&gt;
+&lt;li&gt;Press &lt;strong&gt;Enter&lt;/strong&gt; when prompted to open a &lt;strong&gt;pre-filled GitHub Hardware Report&lt;/strong&gt; (with personal paths/usernames automatically stripped) and click &lt;strong&gt;Create&lt;/strong&gt;!&lt;/li&gt;
+&lt;/ol&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;Clean-Room Policy:&lt;/strong&gt; 100% MIT open-source code. Contains bundled open-source Microsoft &lt;code&gt;dxc.exe&lt;/code&gt;/&lt;code&gt;dxcompiler.dll&lt;/code&gt;/&lt;code&gt;dxil.dll&lt;/code&gt; so no Windows SDK is required. Never decrypts retail &lt;code&gt;.xvc&lt;/code&gt;/&lt;code&gt;.xvd&lt;/code&gt; packages.&lt;/p&gt;
+&lt;/blockquote&gt;</content>
+    <author>
+      <name>github-actions[bot]</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4"/>
+  </entry>
+</feed>

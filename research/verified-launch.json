@@ -1,0 +1,385 @@
+{
+  "version": 1,
+  "note": "启动契约：每个条目都是在一台真实机器上看着它跑起来之后记下来的。tools/gen-adapters.js 会把这些直接写进随包的 resources/adapters.json，优先级高于手写清单与自动探测 —— 这样别人拿到启动器时不需要先探测一遍就能启动正确的程序。preload 为 null 表示该端口没有可用的预编译命令（宁可没有，也不要写一条不落盘的假命令）。",
+  "ports": {
+    "trustno1-coder/VIctory-NVIDIA": {
+      "exe": "victory.exe",
+      "argsTemplate": [
+        "play",
+        "{gameExe}",
+        "--res",
+        "{res}",
+        "--dlss",
+        "{dlss}",
+        {
+          "when": "framegen>0",
+          "args": [
+            "--framegen",
+            "{framegen}"
+          ]
+        },
+        {
+          "when": "fgType!=auto",
+          "args": [
+            "--fg-type",
+            "{fgType}"
+          ]
+        },
+        "--fps",
+        "{fps}",
+        {
+          "when": "seriesS",
+          "args": [
+            "--series-s"
+          ]
+        }
+      ],
+      "seriesArgs": [
+        "--series-s"
+      ],
+      "supportsSet": true,
+      "cacheEnvKeys": [
+        "VICTORY_CACHE_DIR"
+      ],
+      "envParams": {
+        "VICTORY_DLSS_MODE": "{dlss}",
+        "VICTORY_FRAME_INTERVAL_US": "{fpsIntervalUs}"
+      },
+      "preload": {
+        "exe": "victory.exe",
+        "argsTemplate": [
+          "shaders",
+          "{gameDir}",
+          "--jobs",
+          "{jobs}"
+        ],
+        "cacheEnvKeys": [
+          "VICTORY_CACHE_DIR"
+        ],
+        "supportsMode": false,
+        "notes": "shaders <游戏目录> --jobs N：把着色器预翻译进 VICTORY_CACHE_DIR。"
+      },
+      "notes": "victory.exe play <游戏主程序>：新版的完整命令行，画面参数走 --res/--dlss/--framegen。",
+      "evidence": "真机启动成功，日志出现 shader translated 与稳定帧循环"
+    },
+    "DoubleGhosty/cool_fox": {
+      "exe": "target/release/victory.exe",
+      "argsTemplate": [
+        "run",
+        "{gameExe}",
+        "--execute",
+        {
+          "when": "seriesS",
+          "args": [
+            "--console",
+            "series-s"
+          ]
+        }
+      ],
+      "seriesArgs": [
+        "--console",
+        "series-s"
+      ],
+      "supportsSet": false,
+      "cacheEnvKeys": [
+        "VICTORY_CACHE_DIR"
+      ],
+      "envParams": {},
+      "preload": {
+        "exe": "target/release/victory.exe",
+        "argsTemplate": [
+          "shaders",
+          "{gameDir}",
+          "--jobs",
+          "{jobs}"
+        ],
+        "cacheEnvKeys": [
+          "VICTORY_CACHE_DIR"
+        ],
+        "supportsMode": false,
+        "notes": "这一版的 victory 只认 run，没有 play；shaders 子命令用来预热缓存。"
+      },
+      "notes": "这个版本比较旧，只有 run 子命令（没有 play，也没有 --res/--dlss），画面参数请在它自己的配置里调。",
+      "evidence": "真机 run 启动成功；声明 play 时报 unrecognized subcommand"
+    },
+    "rpatty-dev/PercyScarlett": {
+      "exe": "PercyScarlett-runtime/victory.exe",
+      "argsTemplate": [
+        "run",
+        "{gameExe}",
+        "--execute",
+        {
+          "when": "seriesS",
+          "args": [
+            "--console",
+            "series-s"
+          ]
+        }
+      ],
+      "seriesArgs": [
+        "--console",
+        "series-s"
+      ],
+      "supportsSet": false,
+      "cacheEnvKeys": [
+        "VICTORY_CACHE_DIR"
+      ],
+      "envParams": {},
+      "preload": null,
+      "notes": "这个版本只有 run 子命令，没有 play；它的 translate 需要 hash 列表而且不写缓存，所以不提供预编译。",
+      "evidence": "真机 run 启动成功；translate --pipelines 跑完不落盘"
+    },
+    "ProjectLeonidaL/leonida": {
+      "exe": "leonida/leonida.exe",
+      "argsTemplate": [
+        "run",
+        "{gameExe}",
+        "--execute",
+        {
+          "when": "seriesS",
+          "args": [
+            "--console",
+            "series-s"
+          ]
+        }
+      ],
+      "seriesArgs": [
+        "--console",
+        "series-s"
+      ],
+      "supportsSet": false,
+      "cacheEnvKeys": [
+        "LEONIDA_CACHE_DIR"
+      ],
+      "env": {
+        "LEONIDA_GAME_DIR": "{gameDir}",
+        "LAUNCHER_GAME_DIR": "{gameDir}"
+      },
+      "envParams": {
+        "LEONIDA_FULLSCREEN_RES": "{resLeonida}",
+        "LEONIDA_DLSS": "{dlssLeonida}",
+        "LEONIDA_FRAMEGEN": "{framegenOn}",
+        "LEONIDA_FSR_FRAMEGEN": "{fsrFramegenOn}",
+        "LEONIDA_FRAMEGEN_X": "{framegen}",
+        "LEONIDA_FRAME_INTERVAL_US": "{fpsIntervalUs}"
+      },
+      "preload": {
+        "exe": "leonida/leonida.exe",
+        "argsTemplate": [
+          "translate",
+          "--warm",
+          "all",
+          "{gameDir}",
+          "--jobs",
+          "{jobs}"
+        ],
+        "cacheEnvKeys": [
+          "LEONIDA_CACHE_DIR"
+        ],
+        "supportsMode": false,
+        "notes": "translate --warm all <游戏目录>：把全部着色器预翻译进 LEONIDA_CACHE_DIR（约 900 MB / 3 分钟）。"
+      },
+      "notes": "显式把游戏主程序传给 leonida，它就不会再问游戏目录；画面参数走 LEONIDA_* 环境变量。",
+      "evidence": "真机 50 秒稳定运行；translate --warm all 实测 25992 个着色器、缓存 900 MB"
+    },
+    "ZigZagBoi1/ScarlettPort": {
+      "exe": "runtime/ScarlettPort-Runtime.exe",
+      "argsTemplate": [
+        "run",
+        "{gameExe}",
+        "--execute"
+      ],
+      "supportsSet": false,
+      "cacheEnvKeys": [
+        "SCARLETT_CACHE_DIR"
+      ],
+      "preload": {
+        "exe": "runtime/ScarlettPort-Runtime.exe",
+        "argsTemplate": [
+          "prepare",
+          "--jobs",
+          "{jobs}",
+          "--all"
+        ],
+        "cacheEnvKeys": [
+          "SCARLETT_CACHE_DIR"
+        ],
+        "supportsMode": false,
+        "notes": "prepare 不接受位置参数：游戏目录通过 SCARLETT_GAME_DIR 传入；--all 连未用过的管线一起预建，缓存写入 SCARLETT_CACHE_DIR。",
+        "env": {
+          "SCARLETT_GAME_DIR": "{gameDir}"
+        }
+      },
+      "notes": "ScarlettPort.exe 只是图形外壳，真正启动游戏的是 runtime/ScarlettPort-Runtime.exe。",
+      "evidence": "真机 run 启动成功，日志 image mapped / imports bound hle=9 host=48 missing=0"
+    },
+    "fablinoo/kelvaroq": {
+      "exe": "kelvaroq-cli.exe",
+      "argsTemplate": [
+        "play",
+        "{gameExe}",
+        {
+          "when": "seriesS",
+          "args": [
+            "--console",
+            "series-s"
+          ]
+        }
+      ],
+      "seriesArgs": [
+        "--console",
+        "series-s"
+      ],
+      "supportsSet": false,
+      "cacheEnvKeys": [],
+      "preload": null,
+      "notes": "Kelvaroq.exe 是桌面工作区（把 play 当成文件路径），启动器用同目录的 kelvaroq-cli.exe play <游戏主程序>。",
+      "evidence": "真机 kelvaroq-cli play 启动成功、窗口出现帧循环；Kelvaroq.exe play 报 Choose an existing .exe file."
+    },
+    "PastiiJay/klbf-lab": {
+      "exe": "play.ps1",
+      "argsTemplate": [
+        "-Game",
+        "{gameDir}",
+        "-NoMenu"
+      ],
+      "supportsSet": false,
+      "cacheEnvKeys": [
+        "VICTORY_CACHE_DIR"
+      ],
+      "preload": {
+        "exe": "victory.exe",
+        "argsTemplate": [
+          "shaders",
+          "{gameDir}",
+          "--jobs",
+          "{jobs}"
+        ],
+        "cacheEnvKeys": [
+          "VICTORY_CACHE_DIR"
+        ],
+        "supportsMode": false,
+        "notes": "KLBF 自带的 victory.exe 用 shaders 子命令预热它自己的缓存。"
+      },
+      "notes": "KLBF 只允许从自己的启动脚本启动（它要先准备着色器与设置），所以走 play.ps1 -Game <游戏目录> -NoMenu。",
+      "evidence": "真机 play.ps1 启动成功；直接跑 victory.exe 被拒绝：KLBF Lab starts only from its own launcher"
+    },
+    "sammwyy/xvalkyrie": {
+      "exe": "xvalkyrie.exe",
+      "argsTemplate": [
+        "{gameExe}"
+      ],
+      "supportsSet": false,
+      "cacheEnvKeys": [],
+      "preload": null,
+      "notes": "游戏主程序作为位置参数传入：xvalkyrie.exe <游戏主程序>。",
+      "evidence": "真机 xvalkyrie.exe <exe> 启动成功，日志 [Boot] Grand Theft Auto VI [7952987A]"
+    },
+    "OnlyMoisties/GTA6-BootTest": {
+      "exe": "GTA6-BootTest/go.ps1",
+      "argsTemplate": [
+        "-Game",
+        "{gameExe}",
+        "-NoBuild"
+      ],
+      "supportsSet": false,
+      "cacheEnvKeys": [],
+      "preload": null,
+      "notes": "harness.exe 需要 6 个位置参数，直接用 go.ps1 -Game <游戏主程序> -NoBuild 更稳妥。",
+      "evidence": "真机 go.ps1 启动成功并拉起游戏窗口"
+    },
+    "jadeowaowa/scarlett-layer": {
+      "exe": "loader.exe",
+      "argsTemplate": [
+        "{gameExe}"
+      ],
+      "supportsSet": false,
+      "cacheEnvKeys": [
+        "SCARLETT_CACHE_DIR"
+      ],
+      "preload": null,
+      "notes": "scarlett_studio.exe 是图形工作室，真正加载游戏的是 loader.exe <游戏主程序>。",
+      "caveat": "实测注入后仍报 0xC0000135（缺 DLL），属于该端口对当前游戏版本的支持问题。",
+      "evidence": "真机 loader.exe <exe> 进入注入流程后 0xC0000135"
+    },
+    "californiaAlmonds/OpenScarlett": {
+      "exe": "OpenScarlett-v0.6.0-alpha-win64/openscarlett.exe",
+      "argsTemplate": [
+        "run",
+        "{gameExe}"
+      ],
+      "supportsSet": false,
+      "cacheEnvKeys": [
+        "SCARLETT_CACHE_DIR"
+      ],
+      "preload": null,
+      "notes": "OpenScarlettLauncher.exe 是图形外壳，命令行入口是 openscarlett.exe run <游戏主程序>。",
+      "caveat": "实测 APC 注入后仍报 0xC0000135（缺 DLL），属于该端口对当前游戏版本的支持问题。",
+      "evidence": "真机解析出 TitleId 7952987A 与 Target EXE 后 0xC0000135"
+    },
+    "zortos293/XSEmu": {
+      "exe": "XSEmu.exe",
+      "argsTemplate": [],
+      "guiOnly": true,
+      "supportsSet": false,
+      "cacheEnvKeys": [],
+      "preload": null,
+      "notes": "该仓库只发布 XSEmu.exe 一个图形程序（没有 XSEmuLauncher 目录），游戏目录通过环境变量传进去。",
+      "evidence": "端口目录里只有 XSEmu.exe；清单声明的 XSEmuLauncher/bin/XSEmuLauncher.exe 不存在"
+    },
+    "edupode/anyxboxseries": {
+      "exe": "bin/wsx_bootstrap.exe",
+      "argsTemplate": [
+        "--build",
+        "{gameDir}"
+      ],
+      "alwaysArgs": [],
+      "seriesArgs": [],
+      "envParams": {},
+      "supportsSet": false,
+      "guiOnly": false,
+      "cacheEnvKeys": [],
+      "env": {
+        "SCARLETT_GAME_DIR": "{gameDir}",
+        "LAUNCHER_GAME_DIR": "{gameDir}"
+      },
+      "preload": null,
+      "notes": "启动时把游戏包目录交给 wsx_bootstrap --build：它会读取 MicrosoftGame.Config、初始化 D3D12 设备、验证 d3d12_xs 根签名桥接并渲染一帧自检画面，然后退出。",
+      "caveat": "注意：这个端口跑不了 GTA VI —— 上游 README 与 docs/COMPATIBILITY.md 都写明标题仍卡在启动前（游戏依赖 xmem.dll 等 6 个 Xbox 运行时 DLL，没有对应 shim，实测 wsx_startup_trace 启动游戏即 0xC0000135 STATUS_DLL_NOT_FOUND）。它只能验证转译工具链，想真正进游戏请用 VIctory / leonida / ScarlettPort。",
+      "evidence": "真机 wsx_bootstrap.exe --build G:\\GTA6 → Build directory / Direct3D 12 initialized (RTX 4060 Laptop) / Module opened the package manifest / Frame verified 160x120, exit 0；wsx_startup_trace.exe -- G:\\GTA6\\game_scarlett_master.exe → 0xC0000135",
+      "selfTest": true
+    },
+    "LooperSalty/AnyXboxX": {
+      "exe": "anyxboxx-launcher.exe",
+      "argsTemplate": [],
+      "guiOnly": true,
+      "supportsSet": false,
+      "cacheEnvKeys": [
+        "VICTORY_CACHE_DIR"
+      ],
+      "preload": null,
+      "env": {
+        "VICTORY_GAME_DIR": "{gameDir}",
+        "LAUNCHER_GAME_DIR": "{gameDir}"
+      },
+      "notes": "只发布启动器外壳，必须放在自己的源码仓库（clone）里；启动器的「clone 目录」卡片可以选文件夹或解压 zip，选定后会通过 ANYXBOXX_REPO 告诉它仓库在哪。",
+      "caveat": "clone 里有编译好的引擎时，启动器会直接运行它，不用再点外壳里的 PLAY。",
+      "evidence": "真机 clone 内 third_party/victory/target/release/victory.exe run <exe> --execute 4 秒出画面"
+    },
+    "DesignWithTommy/Neonbridge": {
+      "exe": "i95/i95.exe",
+      "argsTemplate": [],
+      "guiOnly": true,
+      "supportsSet": false,
+      "cacheEnvKeys": [],
+      "preload": null,
+      "env": {
+        "VICTORY_GAME_DIR": "{gameDir}",
+        "LAUNCHER_GAME_DIR": "{gameDir}"
+      },
+      "notes": "图形界面端口，游戏目录通过环境变量传入；首次启动会自己下载依赖，网络不通时会一直转圈。",
+      "caveat": "它自己访问 GitHub，网络需要能通；启动器现在会先直连、失败再走系统代理。",
+      "evidence": "清单声明入口，未在本机实测启动"
+    }
+  }
+}

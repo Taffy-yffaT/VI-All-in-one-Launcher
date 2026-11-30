@@ -1,0 +1,408 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" xml:lang="en-US">
+  <id>tag:github.com,2008:https://github.com/PastiiJay/klbf-lab/releases</id>
+  <link type="text/html" rel="alternate" href="https://github.com/PastiiJay/klbf-lab/releases"/>
+  <link type="application/atom+xml" rel="self" href="https://github.com/PastiiJay/klbf-lab/releases.atom"/>
+  <title>Release notes from klbf-lab</title>
+  <updated>2026-11-29T08:09:29Z</updated>
+  <entry>
+    <id>tag:github.com,2008:Repository/1471488371/v26.11.10</id>
+    <updated>2026-11-29T08:15:27Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/PastiiJay/klbf-lab/releases/tag/v26.11.10"/>
+    <title>KLBF Lab v26.11.10 (Pre-release, for testing)</title>
+    <content type="html">&lt;h1&gt;KLBF Lab v26.11.10 (Pre-release, for testing)&lt;/h1&gt;
+&lt;p&gt;&lt;strong&gt;This is a pre-release for testers.&lt;/strong&gt; It carries everything we worked on in the last day, most of it not yet measured in real play. The stable version stays v26.11.9 and the automatic update keeps offering only the stable one. &lt;strong&gt;We&#39;ll keep what works for you and fix or drop what doesn&#39;t, so your reports decide what goes into the next stable.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Download &lt;strong&gt;KLBF-Lab.zip&lt;/strong&gt; below and extract it into a NEW folder (keep your v26.11.9 folder if you want to compare). The first start prepares the shaders again, once: the shader translator changed. Let it run to the end.&lt;/p&gt;
+&lt;h3&gt;Highlights&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Crash while driving / around many characters:&lt;/strong&gt; found and fixed on our side (our layer could overwrite a bit of the game&#39;s memory). On by default; &lt;code&gt;KLBF_TITLE_WINS=0&lt;/code&gt; brings the old behaviour back. Please tell us if it still happens.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;FPS lost since v26.11.7 on 32 GB PCs:&lt;/strong&gt; the memory-saving settings meant for 16 GB PCs now only turn on with 16 GB of RAM or less (or Memory Light). Bigger PCs should get their v26.11.6 speed back.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;CPU:&lt;/strong&gt; multi-core recording of the game&#39;s command lists works again with FSR (off by default, &lt;code&gt;VICTORY_THIN=1&lt;/code&gt;, the biggest lever to try), better thread placement on Ryzen with two core complexes, less waiting between threads.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Memory / 16 GB:&lt;/strong&gt; Memory Light rebuilt from a tester&#39;s first clean 16 GB run, two leaks over long sessions fixed, the graphics card kept under its memory budget, textures moved out first when the card is full (8 GB cards).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;NVIDIA:&lt;/strong&gt; the driver&#39;s shader cache works again from the second start (no more long slow minutes at 2 fps), DLSS fix. On by themselves on NVIDIA.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Intel Arc:&lt;/strong&gt; fixes against the device hang and the black picture, on by themselves on an Intel card. Arc testers wanted!&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Linux / Proton (in progress):&lt;/strong&gt; the launcher gets past its first checks under Proton, pipelines are kept from one run to the next. See the new Linux section in the README.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;PlayStation controllers:&lt;/strong&gt; DualShock 4 and DualSense work without DS4Windows or Steam (no vibration yet).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Launcher:&lt;/strong&gt; &lt;strong&gt;Reset settings&lt;/strong&gt; and &lt;strong&gt;Force close the game&lt;/strong&gt; (Options tab), a fourth preset &lt;strong&gt;Low performance&lt;/strong&gt; (lower quality, for weak PCs), a clear message when the game closes in its first minute, borderless fullscreen without bars, 16:9 sizes on ultrawide screens, the big graphics card picked first on laptops, no game left running after its window closes, a short 2-minute bench (&lt;code&gt;-BenchLength test&lt;/code&gt;) for quick comparisons.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Starting the game:&lt;/strong&gt; the title&#39;s files read through the system cache (some second disks), an incomplete game folder is said clearly, the title&#39;s DLLs found one folder down.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;What to try (one at a time, in Settings &amp;gt; Launch options)&lt;/h2&gt;
+&lt;p&gt;First play a bit with the defaults. Then, if you have time, one of these per run, same place, and tell us the fps and anything odd:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;The big CPU one:&lt;/strong&gt; &lt;code&gt;VICTORY_THIN=1&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Low performance&lt;/strong&gt; preset against Console S (fps, and how the picture looks)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;While driving:&lt;/strong&gt; &lt;code&gt;VICTORY_TEXTURE_STAGE_MS=8&lt;/code&gt;, then &lt;code&gt;KLBF_HEAP_PASS_ASYNC=1&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;CPU, smaller:&lt;/strong&gt; &lt;code&gt;KLBF_PAGE_PROTECT=1&lt;/code&gt;, &lt;code&gt;KLBF_FAST_RECORD=1&lt;/code&gt;, &lt;code&gt;KLBF_WC_HOST_SKIP=1&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Audio hitches:&lt;/strong&gt; &lt;code&gt;KLBF_APU_ASYNC=1&lt;/code&gt;, &lt;code&gt;KLBF_XMA_PASS_BLOCKS=4&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Stutters:&lt;/strong&gt; &lt;code&gt;KLBF_BURY_ASIDE=1&lt;/code&gt;, &lt;code&gt;KLBF_BUFFER_POOL=1&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Empty signs, wrong-colour far trees:&lt;/strong&gt; &lt;code&gt;KLBF_TEXTURE_SHARE=40&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Something broke?&lt;/strong&gt; Set back the one you changed, or use &lt;strong&gt;Reset settings&lt;/strong&gt; (keeps your saves).&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Every report helps: the zip from the &lt;strong&gt;Report a bug&lt;/strong&gt; tab in a new GitHub issue, or a bench card (Run benchmark).&lt;/p&gt;
+&lt;h2&gt;To check&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;NVIDIA:&lt;/strong&gt; two starts in a row at the same spot after the shader preparation: is the second one free of slow minutes? Faces OK?&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Intel Arc:&lt;/strong&gt; past the menu without a device hang? Picture at the first cutscene?&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;16 GB of RAM:&lt;/strong&gt; Memory Light for 20-30 minutes with some driving.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;32 GB PCs:&lt;/strong&gt; fps back to the v26.11.6 level?&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Linux / Proton:&lt;/strong&gt; does the launcher reach Settings, and is the second start faster?&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Long sessions:&lt;/strong&gt; 40 minutes with driving and on-foot chases: any crash?&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Thanks&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/HandshakeHackin/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/HandshakeHackin&quot;&gt;@HandshakeHackin&lt;/a&gt;: Proton/Wine launcher fix (&lt;a class=&quot;issue-link js-issue-link&quot; data-error-text=&quot;Failed to load title&quot; data-id=&quot;6674295086&quot; data-permission-text=&quot;Title is private&quot; data-url=&quot;https://github.com/PastiiJay/klbf-lab/issues/233&quot; data-hovercard-type=&quot;issue&quot; data-hovercard-url=&quot;/PastiiJay/klbf-lab/issues/233/hovercard&quot; href=&quot;https://github.com/PastiiJay/klbf-lab/issues/233&quot;&gt;#233&lt;/a&gt;), borderless fullscreen (&lt;a class=&quot;issue-link js-issue-link&quot; data-error-text=&quot;Failed to load title&quot; data-id=&quot;6673574585&quot; data-permission-text=&quot;Title is private&quot; data-url=&quot;https://github.com/PastiiJay/klbf-lab/issues/224&quot; data-hovercard-type=&quot;issue&quot; data-hovercard-url=&quot;/PastiiJay/klbf-lab/issues/224/hovercard&quot; href=&quot;https://github.com/PastiiJay/klbf-lab/issues/224&quot;&gt;#224&lt;/a&gt;), 16:9 sizes on ultrawide (&lt;a class=&quot;issue-link js-issue-link&quot; data-error-text=&quot;Failed to load title&quot; data-id=&quot;6673141562&quot; data-permission-text=&quot;Title is private&quot; data-url=&quot;https://github.com/PastiiJay/klbf-lab/issues/218&quot; data-hovercard-type=&quot;issue&quot; data-hovercard-url=&quot;/PastiiJay/klbf-lab/issues/218/hovercard&quot; href=&quot;https://github.com/PastiiJay/klbf-lab/issues/218&quot;&gt;#218&lt;/a&gt;), the privacy fix and archive sizes in Report a bug, the bench pipeline count (&lt;a class=&quot;issue-link js-issue-link&quot; data-error-text=&quot;Failed to load title&quot; data-id=&quot;6673273404&quot; data-permission-text=&quot;Title is private&quot; data-url=&quot;https://github.com/PastiiJay/klbf-lab/issues/219&quot; data-hovercard-type=&quot;issue&quot; data-hovercard-url=&quot;/PastiiJay/klbf-lab/issues/219/hovercard&quot; href=&quot;https://github.com/PastiiJay/klbf-lab/issues/219&quot;&gt;#219&lt;/a&gt;), and many log reviews.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/Joly0/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/Joly0&quot;&gt;@Joly0&lt;/a&gt;: six PRs (&lt;a class=&quot;issue-link js-issue-link&quot; data-error-text=&quot;Failed to load title&quot; data-id=&quot;6674866486&quot; data-permission-text=&quot;Title is private&quot; data-url=&quot;https://github.com/PastiiJay/klbf-lab/issues/239&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/PastiiJay/klbf-lab/pull/239/hovercard&quot; href=&quot;https://github.com/PastiiJay/klbf-lab/pull/239&quot;&gt;#239&lt;/a&gt;-&lt;a class=&quot;issue-link js-issue-link&quot; data-error-text=&quot;Failed to load title&quot; data-id=&quot;6674867941&quot; data-permission-text=&quot;Title is private&quot; data-url=&quot;https://github.com/PastiiJay/klbf-lab/issues/244&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/PastiiJay/klbf-lab/pull/244/hovercard&quot; href=&quot;https://github.com/PastiiJay/klbf-lab/pull/244&quot;&gt;#244&lt;/a&gt;): audio decoding on its own thread, locks off the hot paths, less work on the recording threads, the short bench and diagnostics.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/imribiy/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/imribiy&quot;&gt;@imribiy&lt;/a&gt;: the launcher started from PowerShell 7 (PR &lt;a class=&quot;issue-link js-issue-link&quot; data-error-text=&quot;Failed to load title&quot; data-id=&quot;6674209313&quot; data-permission-text=&quot;Title is private&quot; data-url=&quot;https://github.com/PastiiJay/klbf-lab/issues/232&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/PastiiJay/klbf-lab/pull/232/hovercard&quot; href=&quot;https://github.com/PastiiJay/klbf-lab/pull/232&quot;&gt;#232&lt;/a&gt;).&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/culturalize/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/culturalize&quot;&gt;@culturalize&lt;/a&gt;: the 16 GB runs behind the new Memory Light (&lt;a class=&quot;issue-link js-issue-link&quot; data-error-text=&quot;Failed to load title&quot; data-id=&quot;6673655898&quot; data-permission-text=&quot;Title is private&quot; data-url=&quot;https://github.com/PastiiJay/klbf-lab/issues/226&quot; data-hovercard-type=&quot;issue&quot; data-hovercard-url=&quot;/PastiiJay/klbf-lab/issues/226/hovercard&quot; href=&quot;https://github.com/PastiiJay/klbf-lab/issues/226&quot;&gt;#226&lt;/a&gt;).&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/darktower872/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/darktower872&quot;&gt;@darktower872&lt;/a&gt;: the clean before/after that found the fps lost since v26.11.7 (&lt;a class=&quot;issue-link js-issue-link&quot; data-error-text=&quot;Failed to load title&quot; data-id=&quot;6675881633&quot; data-permission-text=&quot;Title is private&quot; data-url=&quot;https://github.com/PastiiJay/klbf-lab/issues/246&quot; data-hovercard-type=&quot;issue&quot; data-hovercard-url=&quot;/PastiiJay/klbf-lab/issues/246/hovercard&quot; href=&quot;https://github.com/PastiiJay/klbf-lab/issues/246&quot;&gt;#246&lt;/a&gt;).&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/dxlegend17/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/dxlegend17&quot;&gt;@dxlegend17&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/BeegYoshiSaxman/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/BeegYoshiSaxman&quot;&gt;@BeegYoshiSaxman&lt;/a&gt;: the crash reports and dumps behind the driving crash fix (&lt;a class=&quot;issue-link js-issue-link&quot; data-error-text=&quot;Failed to load title&quot; data-id=&quot;6673967371&quot; data-permission-text=&quot;Title is private&quot; data-url=&quot;https://github.com/PastiiJay/klbf-lab/issues/231&quot; data-hovercard-type=&quot;issue&quot; data-hovercard-url=&quot;/PastiiJay/klbf-lab/issues/231/hovercard&quot; href=&quot;https://github.com/PastiiJay/klbf-lab/issues/231&quot;&gt;#231&lt;/a&gt;, &lt;a class=&quot;issue-link js-issue-link&quot; data-error-text=&quot;Failed to load title&quot; data-id=&quot;6673574585&quot; data-permission-text=&quot;Title is private&quot; data-url=&quot;https://github.com/PastiiJay/klbf-lab/issues/224&quot; data-hovercard-type=&quot;issue&quot; data-hovercard-url=&quot;/PastiiJay/klbf-lab/issues/224/hovercard&quot; href=&quot;https://github.com/PastiiJay/klbf-lab/issues/224&quot;&gt;#224&lt;/a&gt;, &lt;a class=&quot;issue-link js-issue-link&quot; data-error-text=&quot;Failed to load title&quot; data-id=&quot;6674853080&quot; data-permission-text=&quot;Title is private&quot; data-url=&quot;https://github.com/PastiiJay/klbf-lab/issues/238&quot; data-hovercard-type=&quot;issue&quot; data-hovercard-url=&quot;/PastiiJay/klbf-lab/issues/238/hovercard&quot; href=&quot;https://github.com/PastiiJay/klbf-lab/issues/238&quot;&gt;#238&lt;/a&gt;).&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/krava3250/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/krava3250&quot;&gt;@krava3250&lt;/a&gt;: the Intel Arc fixes (B580 build).&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/fxceless/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/fxceless&quot;&gt;@fxceless&lt;/a&gt;: the card memory gate and the static sampler order.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/trustno1-coder/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/trustno1-coder&quot;&gt;@trustno1-coder&lt;/a&gt; (with &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/0xkn0wh3r3/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/0xkn0wh3r3&quot;&gt;@0xkn0wh3r3&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/Yorivel/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/Yorivel&quot;&gt;@Yorivel&lt;/a&gt; and &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/ballsimulation/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/ballsimulation&quot;&gt;@ballsimulation&lt;/a&gt;&#39;s PR #501, reviewed by &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/Machad3x/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/Machad3x&quot;&gt;@Machad3x&lt;/a&gt;): long-session memory, hitch and compare work.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/vix0e0e/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/vix0e0e&quot;&gt;@vix0e0e&lt;/a&gt; (VIctory-LITE): the faster ambient light pass and the long-session memory fix.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/Machad3x/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/Machad3x&quot;&gt;@Machad3x&lt;/a&gt;: residency priority.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/LibsMQG/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/LibsMQG&quot;&gt;@LibsMQG&lt;/a&gt; (after &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/motioncsgo/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/motioncsgo&quot;&gt;@motioncsgo&lt;/a&gt;&#39;s patch): threads on Ryzen with two core complexes.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/kyokyotosh/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/kyokyotosh&quot;&gt;@kyokyotosh&lt;/a&gt;: shared lock for placed textures, and the thread count for list recording.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/kroeeee-eeee/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/kroeeee-eeee&quot;&gt;@kroeeee-eeee&lt;/a&gt;: texture room on big cards and Proton pipeline library (with &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/datingesp-hash/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/datingesp-hash&quot;&gt;@datingesp-hash&lt;/a&gt;).&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/Beqren/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/Beqren&quot;&gt;@Beqren&lt;/a&gt; (with &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/avatarmanz/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/avatarmanz&quot;&gt;@avatarmanz&lt;/a&gt;): early pipeline list on Proton.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/oreo1298/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/oreo1298&quot;&gt;@oreo1298&lt;/a&gt;: NVIDIA cards reported as AMD under Proton.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/GromX0/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/GromX0&quot;&gt;@GromX0&lt;/a&gt;: the ideas behind texture share and bigger view heaps.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/ToLIManl/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/ToLIManl&quot;&gt;@ToLIManl&lt;/a&gt;: the idea behind the Low performance preset.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/Marvisak/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/Marvisak&quot;&gt;@Marvisak&lt;/a&gt;: the AMD 64-bit compare fix.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/Habluer/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/Habluer&quot;&gt;@Habluer&lt;/a&gt;: the CPU profile behind this version&#39;s processor work (&lt;a class=&quot;issue-link js-issue-link&quot; data-error-text=&quot;Failed to load title&quot; data-id=&quot;6673273404&quot; data-permission-text=&quot;Title is private&quot; data-url=&quot;https://github.com/PastiiJay/klbf-lab/issues/219&quot; data-hovercard-type=&quot;issue&quot; data-hovercard-url=&quot;/PastiiJay/klbf-lab/issues/219/hovercard&quot; href=&quot;https://github.com/PastiiJay/klbf-lab/issues/219&quot;&gt;#219&lt;/a&gt;).&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;New here since v26.11.9, thank you for your reports: &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/cheeems42/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/cheeems42&quot;&gt;@cheeems42&lt;/a&gt; &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/Chelevera-1/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/Chelevera-1&quot;&gt;@Chelevera-1&lt;/a&gt; &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/Danco3/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/Danco3&quot;&gt;@Danco3&lt;/a&gt; &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/darktower872/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/darktower872&quot;&gt;@darktower872&lt;/a&gt; &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/deermanofdarkwoods/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/deermanofdarkwoods&quot;&gt;@deermanofdarkwoods&lt;/a&gt; &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/dxlegend17/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/dxlegend17&quot;&gt;@dxlegend17&lt;/a&gt; &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/fabox-os/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/fabox-os&quot;&gt;@fabox-os&lt;/a&gt; &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/ferfrits/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/ferfrits&quot;&gt;@ferfrits&lt;/a&gt; &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/ghostday05/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/ghostday05&quot;&gt;@ghostday05&lt;/a&gt; &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/greasygaijin/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/greasygaijin&quot;&gt;@greasygaijin&lt;/a&gt; &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/HarveyLegacy/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/HarveyLegacy&quot;&gt;@HarveyLegacy&lt;/a&gt; &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/hbeb9786/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/hbeb9786&quot;&gt;@hbeb9786&lt;/a&gt; &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/imribiy/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/imribiy&quot;&gt;@imribiy&lt;/a&gt; &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/Joly0/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/Joly0&quot;&gt;@Joly0&lt;/a&gt; &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/Landfall9029/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/Landfall9029&quot;&gt;@Landfall9029&lt;/a&gt; &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/mxneyy/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/mxneyy&quot;&gt;@mxneyy&lt;/a&gt; &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/Ultixa/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/Ultixa&quot;&gt;@Ultixa&lt;/a&gt;.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;And everyone who opened an issue, a pull request or commented: the full list (110) is at the bottom of the README.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Everything: CHANGELOG.md. GPL-3.0.&lt;/p&gt;
+&lt;h3&gt;Check your download&lt;/h3&gt;
+&lt;p&gt;In PowerShell, in the folder of the zip: &lt;code&gt;Get-FileHash .\KLBF-Lab-win64.zip -Algorithm SHA256&lt;/code&gt;. Already extracted? &lt;code&gt;SHA256SUMS.txt&lt;/code&gt; inside lists every file: &lt;a href=&quot;https://github.com/PastiiJay/klbf-lab/blob/main/docs/klbf/VERIFY.md&quot;&gt;docs/klbf/VERIFY.md&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;SHA-256 of the zip: 76abb89ccd8386290a7bab8a4018af5929052f0914eb1caa3f30d8e58f8c745d (KLBF-Lab-win64.zip: the line the automatic update reads, keep it as is)&lt;/p&gt;</content>
+    <author>
+      <name>github-actions[bot]</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/1471488371/v26.11.9</id>
+    <updated>2026-11-29T00:49:44Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/PastiiJay/klbf-lab/releases/tag/v26.11.9"/>
+    <title>KLBF Lab v26.11.9</title>
+    <content type="html">&lt;h2&gt;v26.11.9: shaders always fully prepared, and a folder zip again&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Shader preparation can&#39;t be skipped by accident any more:&lt;/strong&gt; closing its window counts as Cancel. Before, closing it mid-way started the game on half-prepared shaders (black screens, missing effects). Play goes on where it stopped.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;KLBF Lab starts only from its own launcher.&lt;/strong&gt; Started from another launcher, it now shows where to get KLBF Lab instead of a black screen.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Download KLBF-Lab.zip:&lt;/strong&gt; everything is inside a &quot;KLBF Lab&quot; folder, so extracting it on your desktop no longer spills files everywhere. (KLBF-Lab-win64.zip is only for the launcher&#39;s automatic update.)&lt;/li&gt;
+&lt;li&gt;Memory: &quot;Very light&quot; no longer says &quot;8 GB of RAM&quot;: the game still takes far more with it. Light (16 GB of RAM) is unchanged.&lt;/li&gt;
+&lt;li&gt;From v26.11.8: the launcher window fits laptop screens.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Already installed? Click &lt;strong&gt;Update&lt;/strong&gt; in the launcher.&lt;/p&gt;
+&lt;h2&gt;Thanks&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;New here since v26.11.7, thank you: &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/Habluer/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/Habluer&quot;&gt;@Habluer&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;Everyone who opened an issue, a pull request or commented (92), thank you: 2badforyou, a15106479638-hub, Adiker, Aphantasiac, b4ssem, badcookie66, BeegYoshiSaxman, BlackBu7let, BrokeAsh, Catnip202X, Cdeshan1, clems206, culturalize, d0dev, deydey103, diafebus, efsebayern, elliot155, Emaxoso, esduo11, Ethan-Hill, Evan-Lowry, Exorion1er, Fast-Lopez, fivionHi, Floh2802, Gabfrem, GamingEnding, Gatossss, GiovanniFadanelli, Git-Uzair, gmankab, GrandtheUK, Habluer, HandshakeHackin, Headache3318, hellknight0000, henryhugh098-ops, HishamMuhammed, Hollidayyy, HvKThibaut, idkwtftonamemyself, JappertjeV, jeemailtrevor22-cmy, jstrong0530, Kal0s-design, KingKaom, Kurizek27, kzrts, leahcornelius, MalarkZA, mayauxpaul8-droid, meshahid973, MesrineNathanael, MevlutCanToraman, MilkManJackal, MiniKula, MoNoland19, narimantos, NicolaasZA, NitroHZjays, offixprogramacionweb, oneosixx, ParaNyx, percyjjfoster197-del, Proudnoob4, robzombie91, RXplasm, SBR-04, seth1295, Sgt-Ente, SousaTrashBin, spooksX, spy0eye-beep, TaynanGT, TG0000, thatok576-gif, TheExe21, tywri3922, v3xti, Vladimir-Human, vShotv, welisonzika14-jpg, wilsonwilsonlg, WyrchikDev, xmichi2000, XxSolarrxX, yochucho, ZepRot, Zjbs1989, zocram4cc, ZutphenAu. The full list with links is at the bottom of the README.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr&gt;
+&lt;p&gt;Download KLBF-Lab.zip, extract it, open the &quot;KLBF Lab&quot; folder, double-click &quot;KLBF Lab&quot;, choose your own game folder. No game files are included.&lt;/p&gt;
+&lt;h3&gt;Check your download&lt;/h3&gt;
+&lt;p&gt;Two zips, two different fingerprints (SHA-256). Compare the one &lt;strong&gt;you downloaded&lt;/strong&gt;:&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;File&lt;/th&gt;
+&lt;th&gt;For&lt;/th&gt;
+&lt;th&gt;SHA-256&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;code&gt;KLBF-Lab.zip&lt;/code&gt;&lt;/td&gt;
+&lt;td&gt;people (files in a &quot;KLBF Lab&quot; folder)&lt;/td&gt;
+&lt;td&gt;&lt;code&gt;791007f4d2dc12e9f711b339530b1826563699a8bd363d5ddc19c467ba038fdc&lt;/code&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;code&gt;KLBF-Lab-win64.zip&lt;/code&gt;&lt;/td&gt;
+&lt;td&gt;the launcher&#39;s automatic update only, no need to download it (same files, no folder)&lt;/td&gt;
+&lt;td&gt;&lt;code&gt;d457e0dc59317960bc14621e24a608673b29c4554132dd428a41e6d1b01324b3&lt;/code&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;In PowerShell, in the folder of the zip: &lt;code&gt;Get-FileHash .\KLBF-Lab.zip -Algorithm SHA256&lt;/code&gt;. Already extracted? &lt;code&gt;SHA256SUMS.txt&lt;/code&gt; inside lists every file: &lt;a href=&quot;https://github.com/PastiiJay/klbf-lab/blob/main/docs/klbf/VERIFY.md&quot;&gt;docs/klbf/VERIFY.md&lt;/a&gt; (also how to build it yourself).&lt;/p&gt;
+&lt;p&gt;SHA-256 of the zip: d457e0dc59317960bc14621e24a608673b29c4554132dd428a41e6d1b01324b3 (KLBF-Lab-win64.zip: the line the automatic update reads, keep it as is)&lt;/p&gt;</content>
+    <author>
+      <name>github-actions[bot]</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/1471488371/v26.11.8</id>
+    <updated>2026-11-29T00:31:37Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/PastiiJay/klbf-lab/releases/tag/v26.11.8"/>
+    <title>KLBF Lab v26.11.8</title>
+    <content type="html">&lt;h2&gt;v26.11.8: the launcher fits laptop screens&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;The settings window fits your screen: on a screen too short for it (laptops, display scaling at 125-150 %), it is as tall as the screen and scrolls, so &lt;strong&gt;Play&lt;/strong&gt; and &lt;strong&gt;Prepare shaders&lt;/strong&gt; are no longer hidden under the taskbar.&lt;/li&gt;
+&lt;li&gt;Everything else is v26.11.7: see its notes for the full list of what&#39;s new.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Already installed? Click &lt;strong&gt;Update&lt;/strong&gt; in the launcher.&lt;/p&gt;
+&lt;p&gt;Download KLBF-Lab-win64.zip, extract it, double-click &quot;KLBF Lab&quot; in the extracted folder, choose your own game folder. No game files are included.&lt;/p&gt;
+&lt;h3&gt;Check your download&lt;/h3&gt;
+&lt;p&gt;In PowerShell, in the folder of the zip: &lt;code&gt;Get-FileHash .\KLBF-Lab-win64.zip -Algorithm SHA256&lt;/code&gt;, then compare with the line below. Already extracted? &lt;code&gt;SHA256SUMS.txt&lt;/code&gt; inside lists every file: &lt;a href=&quot;https://github.com/PastiiJay/klbf-lab/blob/main/docs/klbf/VERIFY.md&quot;&gt;docs/klbf/VERIFY.md&lt;/a&gt; (also how to build it yourself).&lt;/p&gt;
+&lt;p&gt;SHA-256 of the zip: a93940d2e189722aeb484931c2429389fafa109cc52de6ef3ece2ed92d83339c (the line the automatic update reads, keep it as is)&lt;/p&gt;</content>
+    <author>
+      <name>github-actions[bot]</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/1471488371/v26.11.7</id>
+    <updated>2026-11-28T23:54:38Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/PastiiJay/klbf-lab/releases/tag/v26.11.7"/>
+    <title>KLBF Lab v26.11.7</title>
+    <content type="html">&lt;h1&gt;KLBF Lab v26.11.7 (Stable)&lt;/h1&gt;
+&lt;p&gt;&lt;strong&gt;40 FPS with FG&lt;/strong&gt; in real play on our PC, on foot in the open world, with the new default settings.&lt;br&gt;
+Profile S · frame generation x2 · RX 9070 XT&lt;/p&gt;
+&lt;p&gt;Download: &lt;strong&gt;KLBF-Lab-win64.zip&lt;/strong&gt; below (one zip now). Already installed? Click &lt;strong&gt;Update&lt;/strong&gt; in the launcher.&lt;/p&gt;
+&lt;h3&gt;Highlights&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;AMD:&lt;/strong&gt; FSR 4 / 3.1 / 2, steadier shadows (anti-flicker on by default), fewer vanishing objects, our deepest round of AMD fixes yet.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;NVIDIA:&lt;/strong&gt; DLSS and DLAA, DLSS frame generation x2 on RTX 40 and multi frame generation up to x6 on RTX 50.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Intel:&lt;/strong&gt; XeSS upscaling and XeSS frame generation, x3 / x4 on Intel Arc.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Low spec PCs:&lt;/strong&gt; Low spec preset with Memory Light, 8 GB VRAM safe mode, 16 GB memory pool and emergency memory reclaim in the options.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;New&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;A rebuilt launcher: clearer settings, presets in one click, Intel Arc cards handled like AMD and NVIDIA ones.&lt;/li&gt;
+&lt;li&gt;Frame generation from every brand: AMD FSR x2, NVIDIA DLSS x2 on RTX 40 and up to multi frame generation (x3, x4, x6) on RTX 50, Intel XeSS x2 on every card and x3 / x4 on Intel Arc.&lt;/li&gt;
+&lt;li&gt;Three presets in the launcher: &lt;strong&gt;Console S&lt;/strong&gt; (new default: Profile S, the title&#39;s own upscaler, AMD FSR x2 frame generation), &lt;strong&gt;Console X&lt;/strong&gt; and &lt;strong&gt;Low spec&lt;/strong&gt;.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Memory Light&lt;/strong&gt; (experimental, in Low spec): for 16 GB of RAM; it mostly avoids out-of-memory crashes, not a fps boost.&lt;/li&gt;
+&lt;li&gt;Every upscaler a card runs in one list: built-in, AMD FSR 4 / 3.1 / 2, Intel XeSS, NVIDIA DLSS (DLAA too); upscaler and frame generation picked apart.&lt;/li&gt;
+&lt;li&gt;Graphics card and display picked freely; settings in the order you choose them.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Play in real ultrawide and super ultrawide:&lt;/strong&gt; the game rendered at 21:9 (2560x1080, 3440x1440) or 32:9 (3840x1080, 5120x1440), the whole screen used; or keep 16:9 with black bars, your choice. &lt;strong&gt;Profile X only, for now:&lt;/strong&gt; Profile S and the Console X / Console S presets stay 16:9, so pick Profile X and a 21:9 or 32:9 Output yourself. The game&#39;s HUD can look stretched or too big in ultrawide (known issue).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Fullscreen with Alt+Enter, or a maximized window:&lt;/strong&gt; the picture keeps its shape, frame generation included (the output resolution itself is set in the launcher).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Save manager:&lt;/strong&gt; see your saves, start from the one you pick, copies kept safe.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Benchmark from the save of your choice.&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Start straight into the game from a save,&lt;/strong&gt; skipping the menus, with a reliable auto-start (no stray button presses).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Much shorter shader preparation:&lt;/strong&gt; shaders prepared before are kept between updates; only a new shader translator prepares them again.&lt;/li&gt;
+&lt;li&gt;Frame rate cap from 30 up to your display&#39;s refresh rate.&lt;/li&gt;
+&lt;li&gt;Memory stack on from the launcher: trees and bushes no longer vanish and come back.&lt;/li&gt;
+&lt;li&gt;Three anti-flicker switches on by default.&lt;/li&gt;
+&lt;li&gt;Stale texture copies refreshed: steadier play.&lt;/li&gt;
+&lt;li&gt;DirectStorage cache for repeated decompressing requests.&lt;/li&gt;
+&lt;li&gt;A refused memory allocation is retried for a few seconds instead of closing the game.&lt;/li&gt;
+&lt;li&gt;Report a bug tab: one zip with system info, logs and the last crash, personal paths hidden.&lt;/li&gt;
+&lt;li&gt;Play shows the exit code and the run log when the game stops with an error.&lt;/li&gt;
+&lt;li&gt;Saves from other launchers found and copied on the first start, never moved.&lt;/li&gt;
+&lt;li&gt;CPU use and the frame generation multiplier in the title bar.&lt;/li&gt;
+&lt;li&gt;The controller stops rumbling after a crash.&lt;/li&gt;
+&lt;li&gt;The launcher comes back when you close the game, ready for the next run.&lt;/li&gt;
+&lt;li&gt;Option to turn off the update check at start (Options tab, with your saved profiles): no connection at all (thanks for the suggestion on our community).&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;To check&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Spotty clothes and skin, and cars losing their paint: fixed in earlier versions but not confirmed in our last check, and they may still show with Low spec. Tell us if you see them.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Known issues&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Some vehicles show the wrong colour (green, yellow, black); it changes from one session to the next.&lt;/li&gt;
+&lt;li&gt;Indoors: rooms too dark and floors too shiny (no indirect light without ray tracing).&lt;/li&gt;
+&lt;li&gt;Profile X with FSR Performance: tree shadows flicker.&lt;/li&gt;
+&lt;li&gt;AMD FSR 4: black planes can still flash on water and in low sun (not with the default upscaler).&lt;/li&gt;
+&lt;li&gt;NVIDIA DLSS and Intel XeSS not seen on a real RTX or Arc card yet: reports welcome.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;For a bench, load your own save at the spot of your choice.&lt;/p&gt;
+&lt;h2&gt;Thanks&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/HandshakeHackin/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/HandshakeHackin&quot;&gt;@HandshakeHackin&lt;/a&gt;: Play shows the error instead of closing (&lt;a class=&quot;commit-link&quot; data-hovercard-type=&quot;commit&quot; data-hovercard-url=&quot;https://github.com/PastiiJay/klbf-lab/commit/5c503fbd5ded76aaf1a8a7569b2ee6f1639f6093/hovercard&quot; href=&quot;https://github.com/PastiiJay/klbf-lab/commit/5c503fbd5ded76aaf1a8a7569b2ee6f1639f6093&quot;&gt;&lt;tt&gt;5c503fb&lt;/tt&gt;&lt;/a&gt;), the release name in bug reports and the frame generation fallback (&lt;a class=&quot;issue-link js-issue-link&quot; data-error-text=&quot;Failed to load title&quot; data-id=&quot;6668487103&quot; data-permission-text=&quot;Title is private&quot; data-url=&quot;https://github.com/PastiiJay/klbf-lab/issues/169&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/PastiiJay/klbf-lab/pull/169/hovercard&quot; href=&quot;https://github.com/PastiiJay/klbf-lab/pull/169&quot;&gt;#169&lt;/a&gt;, &lt;a class=&quot;issue-link js-issue-link&quot; data-error-text=&quot;Failed to load title&quot; data-id=&quot;6668499948&quot; data-permission-text=&quot;Title is private&quot; data-url=&quot;https://github.com/PastiiJay/klbf-lab/issues/170&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/PastiiJay/klbf-lab/pull/170/hovercard&quot; href=&quot;https://github.com/PastiiJay/klbf-lab/pull/170&quot;&gt;#170&lt;/a&gt;).&lt;/li&gt;
+&lt;li&gt;Op-lite (FilipGra24/OP-lite): stale-copy refresh and shadow compare.&lt;/li&gt;
+&lt;li&gt;skornuta and &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/trustno1-coder/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/trustno1-coder&quot;&gt;@trustno1-coder&lt;/a&gt;: the memory stack; trustno1-coder also the tearing and wave switches.&lt;/li&gt;
+&lt;li&gt;readmet3xt-lab/foxhound: the anti-flicker switches.&lt;/li&gt;
+&lt;li&gt;vix0e0e (VIctory-LITE), with crossducking, Dathinel, ad3lre and LITE&#39;s testers: Memory Light.&lt;/li&gt;
+&lt;li&gt;&lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/kroeeee-eeee/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/kroeeee-eeee&quot;&gt;@kroeeee-eeee&lt;/a&gt; (DirectStorage cache), &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/kyokyotosh/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/kyokyotosh&quot;&gt;@kyokyotosh&lt;/a&gt; (room for render targets), computermakeme…6 (allocation retry).&lt;/li&gt;
+&lt;li&gt;New here since v26.11.6, thank you for your reports: &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/2badforyou/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/2badforyou&quot;&gt;@2badforyou&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/b4ssem/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/b4ssem&quot;&gt;@b4ssem&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/culturalize/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/culturalize&quot;&gt;@culturalize&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/esduo11/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/esduo11&quot;&gt;@esduo11&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/Fast-Lopez/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/Fast-Lopez&quot;&gt;@Fast-Lopez&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/Floh2802/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/Floh2802&quot;&gt;@Floh2802&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/hellknight0000/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/hellknight0000&quot;&gt;@hellknight0000&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/Hollidayyy/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/Hollidayyy&quot;&gt;@Hollidayyy&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/MevlutCanToraman/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/MevlutCanToraman&quot;&gt;@MevlutCanToraman&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/MoNoland19/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/MoNoland19&quot;&gt;@MoNoland19&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/NitroHZjays/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/NitroHZjays&quot;&gt;@NitroHZjays&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/offixprogramacionweb/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/offixprogramacionweb&quot;&gt;@offixprogramacionweb&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/oneosixx/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/oneosixx&quot;&gt;@oneosixx&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/SBR-04/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/SBR-04&quot;&gt;@SBR-04&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/thatok576-gif/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/thatok576-gif&quot;&gt;@thatok576-gif&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/xmichi2000/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/xmichi2000&quot;&gt;@xmichi2000&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/yochucho/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/yochucho&quot;&gt;@yochucho&lt;/a&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Everything: CHANGELOG.md. GPL-3.0.&lt;/p&gt;
+&lt;h3&gt;Check your download&lt;/h3&gt;
+&lt;p&gt;In PowerShell, in the folder of the zip: &lt;code&gt;Get-FileHash .\KLBF-Lab-win64.zip -Algorithm SHA256&lt;/code&gt;. Already extracted? &lt;code&gt;SHA256SUMS.txt&lt;/code&gt; inside lists every file: &lt;a href=&quot;https://github.com/PastiiJay/klbf-lab/blob/main/docs/klbf/VERIFY.md&quot;&gt;docs/klbf/VERIFY.md&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;SHA-256 of the zip: 0bbd46b9f58facfa0a316ef1861b732722ae5a69f1a565748a09fb0f0f622f45 (KLBF-Lab-win64.zip: the line the automatic update reads, keep it as is)&lt;/p&gt;</content>
+    <author>
+      <name>github-actions[bot]</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/1471488371/v26.11.6</id>
+    <updated>2026-11-28T16:20:03Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/PastiiJay/klbf-lab/releases/tag/v26.11.6"/>
+    <title>KLBF Lab v26.11.6</title>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Stable.&lt;/strong&gt; NVIDIA DLSS (never run on an RTX card yet: NVIDIA testers wanted), KLBF Lab.exe, Start modes, better frame rate, the built-in upscaler by default. Known issues and everything else: &lt;a href=&quot;https://github.com/PastiiJay/klbf-lab/blob/v26.11.6/CHANGELOG.md#v26116-28-nov-2026&quot;&gt;CHANGELOG.md&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Thanks to everyone who reported, tested or fixed something for this build: &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/Aphantasiac/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/Aphantasiac&quot;&gt;@Aphantasiac&lt;/a&gt; &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/BeegYoshiSaxman/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/BeegYoshiSaxman&quot;&gt;@BeegYoshiSaxman&lt;/a&gt; &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/Cdeshan1/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/Cdeshan1&quot;&gt;@Cdeshan1&lt;/a&gt; &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/Gabfrem/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/Gabfrem&quot;&gt;@Gabfrem&lt;/a&gt; &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/HandshakeHackin/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/HandshakeHackin&quot;&gt;@HandshakeHackin&lt;/a&gt; &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/RXplasm/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/RXplasm&quot;&gt;@RXplasm&lt;/a&gt; &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/Zjbs1989/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/Zjbs1989&quot;&gt;@Zjbs1989&lt;/a&gt; &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/ZutphenAu/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/ZutphenAu&quot;&gt;@ZutphenAu&lt;/a&gt; &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/fivionHi/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/fivionHi&quot;&gt;@fivionHi&lt;/a&gt; &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/percyjjfoster197-del/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/percyjjfoster197-del&quot;&gt;@percyjjfoster197-del&lt;/a&gt; &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/wilsonwilsonlg/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/wilsonwilsonlg&quot;&gt;@wilsonwilsonlg&lt;/a&gt; 🙏&lt;/p&gt;
+&lt;p&gt;Download KLBF-Lab.zip, extract it, open the &quot;KLBF Lab&quot; folder, double-click &quot;KLBF Lab&quot;, choose your own game folder. No game files are included.&lt;/p&gt;
+&lt;h3&gt;Check your download&lt;/h3&gt;
+&lt;p&gt;Two zips, two different fingerprints (SHA-256). Compare the one &lt;strong&gt;you downloaded&lt;/strong&gt;:&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;File&lt;/th&gt;
+&lt;th&gt;For&lt;/th&gt;
+&lt;th&gt;SHA-256&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;code&gt;KLBF-Lab.zip&lt;/code&gt;&lt;/td&gt;
+&lt;td&gt;people (files in a &quot;KLBF Lab&quot; folder)&lt;/td&gt;
+&lt;td&gt;&lt;code&gt;4ed4327c4a14912dfd4a1667c8885f8ca919aa1ddd2580cd809738a174f7d19a&lt;/code&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;code&gt;KLBF-Lab-win64.zip&lt;/code&gt;&lt;/td&gt;
+&lt;td&gt;the automatic update (same files, no folder)&lt;/td&gt;
+&lt;td&gt;&lt;code&gt;18c845e9005ac0229d580d190cd6137c8ed92021d82da932215d0508b10a36ac&lt;/code&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;In PowerShell, in the folder of the zip: &lt;code&gt;Get-FileHash .\KLBF-Lab.zip -Algorithm SHA256&lt;/code&gt;. Already extracted? &lt;code&gt;SHA256SUMS.txt&lt;/code&gt; inside lists every file: &lt;a href=&quot;https://github.com/PastiiJay/klbf-lab/blob/main/docs/klbf/VERIFY.md&quot;&gt;docs/klbf/VERIFY.md&lt;/a&gt; (also how to build it yourself).&lt;/p&gt;
+&lt;p&gt;SHA-256 of the zip: 18c845e9005ac0229d580d190cd6137c8ed92021d82da932215d0508b10a36ac (KLBF-Lab-win64.zip: the line the automatic update reads, keep it as is)&lt;/p&gt;</content>
+    <author>
+      <name>github-actions[bot]</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/1471488371/v26.11.5</id>
+    <updated>2026-11-28T13:59:11Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/PastiiJay/klbf-lab/releases/tag/v26.11.5"/>
+    <title>KLBF Lab v26.11.5</title>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Stable.&lt;/strong&gt; v26.11.5 is now the stable version: the automatic update offers it to everyone on v26.11.1 to v26.11.4 (one click on &lt;strong&gt;Update&lt;/strong&gt; in the launcher, saves and settings kept). Played in the open world on our PC before release.&lt;/p&gt;
+&lt;p&gt;What&#39;s new since v26.11.4:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;trees, foliage, fences and posts no longer vanish or turn black (&lt;a class=&quot;issue-link js-issue-link&quot; data-error-text=&quot;Failed to load title&quot; data-id=&quot;6655974051&quot; data-permission-text=&quot;Title is private&quot; data-url=&quot;https://github.com/PastiiJay/klbf-lab/issues/142&quot; data-hovercard-type=&quot;issue&quot; data-hovercard-url=&quot;/PastiiJay/klbf-lab/issues/142/hovercard&quot; href=&quot;https://github.com/PastiiJay/klbf-lab/issues/142&quot;&gt;#142&lt;/a&gt;, &lt;a class=&quot;issue-link js-issue-link&quot; data-error-text=&quot;Failed to load title&quot; data-id=&quot;6656286894&quot; data-permission-text=&quot;Title is private&quot; data-url=&quot;https://github.com/PastiiJay/klbf-lab/issues/145&quot; data-hovercard-type=&quot;issue&quot; data-hovercard-url=&quot;/PastiiJay/klbf-lab/issues/145/hovercard&quot; href=&quot;https://github.com/PastiiJay/klbf-lab/issues/145&quot;&gt;#145&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;a crash fix in memory remapping&lt;/li&gt;
+&lt;li&gt;after a bench, Play starts a normal game again (&lt;a class=&quot;issue-link js-issue-link&quot; data-error-text=&quot;Failed to load title&quot; data-id=&quot;6656706553&quot; data-permission-text=&quot;Title is private&quot; data-url=&quot;https://github.com/PastiiJay/klbf-lab/issues/147&quot; data-hovercard-type=&quot;issue&quot; data-hovercard-url=&quot;/PastiiJay/klbf-lab/issues/147/hovercard&quot; href=&quot;https://github.com/PastiiJay/klbf-lab/issues/147&quot;&gt;#147&lt;/a&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;new experimental switches, all off by default&lt;/strong&gt; (Settings, Experimental tab): memory, stutter and pipeline options, an 8 GB VRAM safe mode. Try them one at a time and tell us what changes on your PC.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Credits: Op-lite (via FilipGra24/OP-lite), crossducking (RAZDA4A-XEN), nathanbzrr, fxceless, CHECK6960, LibsMQG, HandshakeHackin. Everything: &lt;a href=&quot;https://github.com/PastiiJay/klbf-lab/blob/v26.11.5/CHANGELOG.md#v26115-28-nov-2026&quot;&gt;CHANGELOG.md&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Download &lt;strong&gt;KLBF-Lab.zip&lt;/strong&gt;, extract it, open the &quot;KLBF Lab&quot; folder, double-click &quot;KLBF Lab.cmd&quot;, choose your own game folder. No game files are included.&lt;/p&gt;
+&lt;h3&gt;Check your download&lt;/h3&gt;
+&lt;p&gt;Two zips, two different fingerprints (SHA-256). Compare the one &lt;strong&gt;you downloaded&lt;/strong&gt;:&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;File&lt;/th&gt;
+&lt;th&gt;For&lt;/th&gt;
+&lt;th&gt;SHA-256&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;code&gt;KLBF-Lab.zip&lt;/code&gt;&lt;/td&gt;
+&lt;td&gt;people (files in a &quot;KLBF Lab&quot; folder)&lt;/td&gt;
+&lt;td&gt;&lt;code&gt;0b2bc044fb2f787533ce6e3fd6fea01507de54dc82a005916a1d0ae9c1d60770&lt;/code&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;code&gt;KLBF-Lab-win64.zip&lt;/code&gt;&lt;/td&gt;
+&lt;td&gt;the automatic update (same files, no folder)&lt;/td&gt;
+&lt;td&gt;&lt;code&gt;4a12a4616807891e90cc686ee0c1d8f6326c79ed8509b09d0ad7cee2b13ef1c3&lt;/code&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;In PowerShell, in the folder of the zip:&lt;/p&gt;
+&lt;div class=&quot;snippet-clipboard-content notranslate position-relative overflow-auto&quot; data-snippet-clipboard-copy-content=&quot;Get-FileHash .\KLBF-Lab.zip -Algorithm SHA256&quot;&gt;&lt;pre class=&quot;notranslate&quot;&gt;&lt;code&gt;Get-FileHash .\KLBF-Lab.zip -Algorithm SHA256
+&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;p&gt;Already extracted? &lt;code&gt;SHA256SUMS.txt&lt;/code&gt; inside lists every file. How to check, and how to build it yourself: &lt;a href=&quot;https://github.com/PastiiJay/klbf-lab/blob/main/docs/klbf/VERIFY.md&quot;&gt;docs/klbf/VERIFY.md&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;SHA-256 of the zip: 4a12a4616807891e90cc686ee0c1d8f6326c79ed8509b09d0ad7cee2b13ef1c3 (KLBF-Lab-win64.zip: the line the automatic update reads, keep it as is)&lt;/p&gt;</content>
+    <author>
+      <name>github-actions[bot]</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/1471488371/v26.11.3</id>
+    <updated>2026-11-27T21:52:21Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/PastiiJay/klbf-lab/releases/tag/v26.11.3"/>
+    <title>KLBF Lab v26.11.3</title>
+    <content type="html">&lt;p&gt;Hotfix: the launcher now starts from KLBF Lab.cmd instead of KLBF Lab.vbs, which Windows Defender cloud check flagged as a trojan (a false positive). An existing desktop shortcut is fixed automatically.&lt;/p&gt;
+&lt;p&gt;Download KLBF-Lab-win64.zip, extract it, double-click KLBF Lab.cmd, choose your own game folder. No game files are included. SHA-256 of the zip: c8b152bfba473d7dfeb2f727eb1ce1c49c79c2292211d1f35f31f206feedaba2&lt;/p&gt;</content>
+    <author>
+      <name>PastiiJay</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/34892884?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/1471488371/v26.11.2</id>
+    <updated>2026-11-27T21:26:20Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/PastiiJay/klbf-lab/releases/tag/v26.11.2"/>
+    <title>KLBF Lab v26.11.2</title>
+    <content type="html">&lt;p&gt;Hotfix: the launcher now opens on PCs where the small screen helper is blocked (antivirus, restricted Windows). Thanks to INGLIP, deydey103, Solar and every tester who sent the error.&lt;/p&gt;
+&lt;p&gt;Download KLBF-Lab-win64.zip, extract it, double-click &quot;KLBF Lab.vbs&quot;, choose your own game folder. No game files are included. SHA-256 of the zip: 1b458726a1503966c3f9ed79ee49eb35cb4179fe3a5227ff169c13bdb5d42df7&lt;/p&gt;</content>
+    <author>
+      <name>github-actions[bot]</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/1471488371/v26.11.1</id>
+    <updated>2026-11-27T20:25:08Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/PastiiJay/klbf-lab/releases/tag/v26.11.1"/>
+    <title>KLBF Lab v26.11.1</title>
+    <content type="html">&lt;p&gt;Download KLBF-Lab-win64.zip, extract it, double-click &quot;KLBF Lab.vbs&quot;, choose your own game folder. No game files are included. SHA-256 of the zip: 2f98adcddbeb8f00c64784ec2dcabc488a30742c7bbdb9270b295687f15c6fd0&lt;/p&gt;</content>
+    <author>
+      <name>github-actions[bot]</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/1471488371/v12-stable</id>
+    <updated>2026-11-27T13:22:40Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/PastiiJay/klbf-lab/releases/tag/v12-stable"/>
+    <title>v12-stable</title>
+    <content type="html">&lt;p&gt;Pipelines: one never made is waited for 5 s in all, not 500 ms of eve…&lt;/p&gt;</content>
+    <author>
+      <name>PastiiJay</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/34892884?s=60&amp;v=4"/>
+  </entry>
+</feed>

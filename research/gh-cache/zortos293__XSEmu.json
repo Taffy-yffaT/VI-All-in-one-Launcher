@@ -1,0 +1,47 @@
+{
+ "repo": "zortos293/XSEmu",
+ "realRepo": "zortos293/XSEmu",
+ "tag": "v0.2.2",
+ "releaseName": "XSEmu 0.2.2",
+ "updated": "2026-11-28T22:42:57Z",
+ "releaseUrl": "https://github.com/zortos293/XSEmu/releases/tag/v0.2.2",
+ "assets": [
+  {
+   "name": "xsemu-manifest.json",
+   "url": "https://github.com/zortos293/XSEmu/releases/download/v0.2.2/xsemu-manifest.json",
+   "icon": "",
+   "sizeText": "854 Bytes",
+   "sha256": "ad142f78f0b594a09cf03f205f690f6a14ce1d36d6af948f345622ada2844e9a"
+  },
+  {
+   "name": "XSEmu.exe",
+   "url": "https://github.com/zortos293/XSEmu/releases/download/v0.2.2/XSEmu.exe",
+   "icon": "",
+   "sizeText": "20.1 MB",
+   "sha256": "e3344ebd3df75488468edd33da49f9055949fed9bb561a0f01f4ce9500438eae"
+  },
+  {
+   "name": "XSEmuCore-windows.zip",
+   "url": "https://github.com/zortos293/XSEmu/releases/download/v0.2.2/XSEmuCore-windows.zip",
+   "icon": "",
+   "sizeText": "15 MB",
+   "sha256": "3a863b5a1128570d347a43022b7e9d90b89a3c585a54d8dc2e1fa344dcbdc14d"
+  },
+  {
+   "name": "XSEmuLauncher-windows.zip",
+   "url": "https://github.com/zortos293/XSEmu/releases/download/v0.2.2/XSEmuLauncher-windows.zip",
+   "icon": "",
+   "sizeText": "58.8 MB",
+   "sha256": "fc8b92ea47a50a0385e0960f21fd80003681e1cfa3cea2f720fffc38938b8164"
+  }
+ ],
+ "allTags": [
+  "v0.2.2",
+  "v0.2.1",
+  "v0.2.0",
+  "v0.1.1-pre.3",
+  "v0.1.1-pre.2",
+  "v0.1.1-pre.1",
+  "v0.1.0-pre.1"
+ ]
+}
